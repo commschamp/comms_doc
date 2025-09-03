@@ -95,49 +95,51 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &quot;comms/details/ReadIteratorHelper.h&quot;</span></div>
 <div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &quot;comms/details/WriteIteratorHelper.h&quot;</span></div>
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacecomms.html">comms</a></div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>{</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TMessage, <span class="keyword">typename</span> TIter&gt;</div>
-<div class="foldopen" id="foldopen00024" data-start="{" data-end="}">
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="namespacecomms.html#a3fe9279fa541d5bd8d91368a65dc8e52">   24</a></span><span class="keyword">auto</span> <a class="code hl_function" href="namespacecomms.html#a3fe9279fa541d5bd8d91368a65dc8e52">readIteratorFor</a>(TIter&amp;&amp; iter) -&gt; <span class="keyword">decltype</span>(details::ReadIteratorHelper&lt;&gt;::template get&lt;TMessage&gt;(std::forward&lt;TIter&gt;(iter)))</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>{</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <span class="keywordflow">return</span> details::ReadIteratorHelper&lt;&gt;::template get&lt;TMessage&gt;(std::forward&lt;TIter&gt;(iter));</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>}</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &lt;utility&gt;</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacecomms.html">comms</a></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>{</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span> </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TMessage, <span class="keyword">typename</span> TIter&gt;</div>
+<div class="foldopen" id="foldopen00026" data-start="{" data-end="}">
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="namespacecomms.html#a3fe9279fa541d5bd8d91368a65dc8e52">   26</a></span><span class="keyword">auto</span> <a class="code hl_function" href="namespacecomms.html#a3fe9279fa541d5bd8d91368a65dc8e52">readIteratorFor</a>(TIter&amp;&amp; iter) -&gt; <span class="keyword">decltype</span>(details::ReadIteratorHelper&lt;&gt;::template get&lt;TMessage&gt;(std::forward&lt;TIter&gt;(iter)))</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>{</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <span class="keywordflow">return</span> details::ReadIteratorHelper&lt;&gt;::template get&lt;TMessage&gt;(std::forward&lt;TIter&gt;(iter));</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>}</div>
 </div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span> </div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TMessage, <span class="keyword">typename</span> TIter&gt;</div>
-<div class="foldopen" id="foldopen00035" data-start="{" data-end="}">
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="namespacecomms.html#a68d878e6b08584d5fb215f20ecae0681">   35</a></span><span class="keyword">auto</span> <a class="code hl_function" href="namespacecomms.html#a3fe9279fa541d5bd8d91368a65dc8e52">readIteratorFor</a>(TMessage&amp;&amp; msg, TIter&amp;&amp; iter) -&gt;</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keyword">decltype</span>(details::ReadIteratorHelper&lt;&gt;::template get&lt;<span class="keyword">typename</span> std::decay&lt;<span class="keyword">decltype</span>(msg)&gt;::type&gt;(std::forward&lt;TIter&gt;(iter)))</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>{</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(msg);</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <span class="keywordflow">return</span> details::ReadIteratorHelper&lt;&gt;::template get&lt;<span class="keyword">typename</span> std::decay&lt;<span class="keyword">decltype</span>(msg)&gt;::type&gt;(std::forward&lt;TIter&gt;(iter));</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>}</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TMessage, <span class="keyword">typename</span> TIter&gt;</div>
+<div class="foldopen" id="foldopen00037" data-start="{" data-end="}">
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="namespacecomms.html#a68d878e6b08584d5fb215f20ecae0681">   37</a></span><span class="keyword">auto</span> <a class="code hl_function" href="namespacecomms.html#a3fe9279fa541d5bd8d91368a65dc8e52">readIteratorFor</a>(TMessage&amp;&amp; msg, TIter&amp;&amp; iter) -&gt;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="keyword">decltype</span>(details::ReadIteratorHelper&lt;&gt;::template get&lt;<span class="keyword">typename</span> std::decay&lt;<span class="keyword">decltype</span>(msg)&gt;::type&gt;(std::forward&lt;TIter&gt;(iter)))</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>{</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(msg);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="keywordflow">return</span> details::ReadIteratorHelper&lt;&gt;::template get&lt;<span class="keyword">typename</span> std::decay&lt;<span class="keyword">decltype</span>(msg)&gt;::type&gt;(std::forward&lt;TIter&gt;(iter));</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>}</div>
 </div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TMessage, <span class="keyword">typename</span> TIter&gt;</div>
-<div class="foldopen" id="foldopen00047" data-start="{" data-end="}">
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="namespacecomms.html#abc9bde48100a84b880ef17d4ad02076b">   47</a></span><span class="keyword">auto</span> <a class="code hl_function" href="namespacecomms.html#abc9bde48100a84b880ef17d4ad02076b">writeIteratorFor</a>(TIter&amp;&amp; iter) -&gt; <span class="keyword">decltype</span>(details::WriteIteratorHelper&lt;&gt;::template get&lt;TMessage&gt;(std::forward&lt;TIter&gt;(iter)))</div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>{</div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keywordflow">return</span> details::WriteIteratorHelper&lt;&gt;::template get&lt;TMessage&gt;(std::forward&lt;TIter&gt;(iter));</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>}</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TMessage, <span class="keyword">typename</span> TIter&gt;</div>
+<div class="foldopen" id="foldopen00049" data-start="{" data-end="}">
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="namespacecomms.html#abc9bde48100a84b880ef17d4ad02076b">   49</a></span><span class="keyword">auto</span> <a class="code hl_function" href="namespacecomms.html#abc9bde48100a84b880ef17d4ad02076b">writeIteratorFor</a>(TIter&amp;&amp; iter) -&gt; <span class="keyword">decltype</span>(details::WriteIteratorHelper&lt;&gt;::template get&lt;TMessage&gt;(std::forward&lt;TIter&gt;(iter)))</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>{</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <span class="keywordflow">return</span> details::WriteIteratorHelper&lt;&gt;::template get&lt;TMessage&gt;(std::forward&lt;TIter&gt;(iter));</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>}</div>
 </div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TMessage, <span class="keyword">typename</span> TIter&gt;</div>
-<div class="foldopen" id="foldopen00058" data-start="{" data-end="}">
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="namespacecomms.html#a3983c2d4181f7c74d2cab5a3d1405db3">   58</a></span><span class="keyword">auto</span> <a class="code hl_function" href="namespacecomms.html#abc9bde48100a84b880ef17d4ad02076b">writeIteratorFor</a>(TMessage&amp;&amp; msg, TIter&amp;&amp; iter) -&gt;</div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <span class="keyword">decltype</span>(details::WriteIteratorHelper&lt;&gt;::template get&lt;<span class="keyword">typename</span> std::decay&lt;<span class="keyword">decltype</span>(msg)&gt;::type&gt;(std::forward&lt;TIter&gt;(iter)))</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>{</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(msg);</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <span class="keywordflow">return</span> details::WriteIteratorHelper&lt;&gt;::template get&lt;<span class="keyword">typename</span> std::decay&lt;<span class="keyword">decltype</span>(msg)&gt;::type&gt;(std::forward&lt;TIter&gt;(iter));</div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>}</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TMessage, <span class="keyword">typename</span> TIter&gt;</div>
+<div class="foldopen" id="foldopen00060" data-start="{" data-end="}">
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="namespacecomms.html#a3983c2d4181f7c74d2cab5a3d1405db3">   60</a></span><span class="keyword">auto</span> <a class="code hl_function" href="namespacecomms.html#abc9bde48100a84b880ef17d4ad02076b">writeIteratorFor</a>(TMessage&amp;&amp; msg, TIter&amp;&amp; iter) -&gt;</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keyword">decltype</span>(details::WriteIteratorHelper&lt;&gt;::template get&lt;<span class="keyword">typename</span> std::decay&lt;<span class="keyword">decltype</span>(msg)&gt;::type&gt;(std::forward&lt;TIter&gt;(iter)))</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>{</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(msg);</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <span class="keywordflow">return</span> details::WriteIteratorHelper&lt;&gt;::template get&lt;<span class="keyword">typename</span> std::decay&lt;<span class="keyword">decltype</span>(msg)&gt;::type&gt;(std::forward&lt;TIter&gt;(iter));</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>}</div>
 </div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span> </div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>} <span class="comment">// namespace comms</span></div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span> </div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>} <span class="comment">// namespace comms</span></div>
 <div class="ttc" id="anamespacecomms_html"><div class="ttname"><a href="namespacecomms.html">comms</a></div><div class="ttdoc">Main namespace for all classes / functions of COMMS library.</div></div>
-<div class="ttc" id="anamespacecomms_html_a3fe9279fa541d5bd8d91368a65dc8e52"><div class="ttname"><a href="namespacecomms.html#a3fe9279fa541d5bd8d91368a65dc8e52">comms::readIteratorFor</a></div><div class="ttdeci">auto readIteratorFor(TIter &amp;&amp;iter) -&gt; decltype(details::ReadIteratorHelper&lt;&gt;::template get&lt; TMessage &gt;(std::forward&lt; TIter &gt;(iter)))</div><div class="ttdoc">Create and initialise iterator for message read.</div><div class="ttdef"><b>Definition</b> iterator.h:24</div></div>
-<div class="ttc" id="anamespacecomms_html_abc9bde48100a84b880ef17d4ad02076b"><div class="ttname"><a href="namespacecomms.html#abc9bde48100a84b880ef17d4ad02076b">comms::writeIteratorFor</a></div><div class="ttdeci">auto writeIteratorFor(TIter &amp;&amp;iter) -&gt; decltype(details::WriteIteratorHelper&lt;&gt;::template get&lt; TMessage &gt;(std::forward&lt; TIter &gt;(iter)))</div><div class="ttdoc">Create and initialise iterator for message write.</div><div class="ttdef"><b>Definition</b> iterator.h:47</div></div>
+<div class="ttc" id="anamespacecomms_html_a3fe9279fa541d5bd8d91368a65dc8e52"><div class="ttname"><a href="namespacecomms.html#a3fe9279fa541d5bd8d91368a65dc8e52">comms::readIteratorFor</a></div><div class="ttdeci">auto readIteratorFor(TIter &amp;&amp;iter) -&gt; decltype(details::ReadIteratorHelper&lt;&gt;::template get&lt; TMessage &gt;(std::forward&lt; TIter &gt;(iter)))</div><div class="ttdoc">Create and initialise iterator for message read.</div><div class="ttdef"><b>Definition</b> iterator.h:26</div></div>
+<div class="ttc" id="anamespacecomms_html_abc9bde48100a84b880ef17d4ad02076b"><div class="ttname"><a href="namespacecomms.html#abc9bde48100a84b880ef17d4ad02076b">comms::writeIteratorFor</a></div><div class="ttdeci">auto writeIteratorFor(TIter &amp;&amp;iter) -&gt; decltype(details::WriteIteratorHelper&lt;&gt;::template get&lt; TMessage &gt;(std::forward&lt; TIter &gt;(iter)))</div><div class="ttdoc">Create and initialise iterator for message write.</div><div class="ttdef"><b>Definition</b> iterator.h:49</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

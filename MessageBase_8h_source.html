@@ -115,7 +115,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00098" name="l00098"></a><span class="lineno"><a class="line" href="classcomms_1_1MessageBase.html#a7d293caf507f4087866e7d0a1d0cf02b">   98</a></span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classcomms_1_1MessageBase.html#a7d293caf507f4087866e7d0a1d0cf02b">hasStaticMsgId</a>()</div>
 <div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    {</div>
 <div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>        <span class="keywordflow">return</span> ImplOptions::HasStaticMsgId;</div>
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    }    </div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    }</div>
 </div>
 <div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span> </div>
 <div class="foldopen" id="foldopen00107" data-start="{" data-end="}">
@@ -157,7 +157,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00144" name="l00144"></a><span class="lineno"><a class="line" href="classcomms_1_1MessageBase.html#a2ee6721a82c8016d232bc8197bc72f6a">  144</a></span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classcomms_1_1MessageBase.html#a2ee6721a82c8016d232bc8197bc72f6a">hasPolymorphicWrite</a>()</div>
 <div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>    {</div>
 <div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>        <span class="keywordflow">return</span> BaseImpl::hasWrite() &amp;&amp; (!ImplOptions::HasNoWriteImpl);</div>
-<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>    }    </div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>    }</div>
 </div>
 <div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span> </div>
 <div class="foldopen" id="foldopen00152" data-start="{" data-end="}">
@@ -185,21 +185,21 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00176" name="l00176"></a><span class="lineno"><a class="line" href="classcomms_1_1MessageBase.html#a22302eba124acc42fa523ec20a717136">  176</a></span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classcomms_1_1MessageBase.html#a22302eba124acc42fa523ec20a717136">hasCustomRefresh</a>()</div>
 <div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>    {</div>
 <div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>        <span class="keywordflow">return</span> ImplOptions::HasCustomRefresh;</div>
-<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>    }    </div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>    }</div>
 </div>
 <div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span> </div>
 <div class="foldopen" id="foldopen00184" data-start="{" data-end="}">
 <div class="line"><a id="l00184" name="l00184"></a><span class="lineno"><a class="line" href="classcomms_1_1MessageBase.html#a43886fa7545a5dffdf8573983c694a2b">  184</a></span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classcomms_1_1MessageBase.html#a43886fa7545a5dffdf8573983c694a2b">hasCustomName</a>()</div>
 <div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>    {</div>
 <div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>        <span class="keywordflow">return</span> ImplOptions::HasName;</div>
-<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>    }  </div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>    }</div>
 </div>
-<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>    </div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span> </div>
 <div class="foldopen" id="foldopen00190" data-start="{" data-end="}">
 <div class="line"><a id="l00190" name="l00190"></a><span class="lineno"><a class="line" href="classcomms_1_1MessageBase.html#a26ed00688661cb14e1a59cc626ca93c5">  190</a></span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classcomms_1_1MessageBase.html#a26ed00688661cb14e1a59cc626ca93c5">hasDoGetId</a>()</div>
 <div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>    {</div>
 <div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>        <span class="keywordflow">return</span> ImplOptions::HasStaticMsgId || ImplOptions::HasDoGetId;</div>
-<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>    }        </div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>    }</div>
 </div>
 <div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span> </div>
 <div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span><span class="preprocessor">#ifdef FOR_DOXYGEN_DOC_ONLY</span></div>

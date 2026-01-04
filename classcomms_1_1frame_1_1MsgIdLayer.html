@@ -90,7 +90,7 @@ $(function() {
 <p><code>#include &quot;<a class="el" href="frame_2MsgIdLayer_8h_source.html">comms/frame/MsgIdLayer.h</a>&quot;</code></p>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename TField, typename TMessage, typename TAllMessages, typename TNextLayer, typename... TOptions&gt;<br />
-class comms::frame::MsgIdLayer&lt; TField, TMessage, TAllMessages, TNextLayer, TOptions &gt;</div><p>Protocol layer that uses uses message ID field as a prefix to all the subsequent data written by other (next) layers. </p>
+class comms::frame::MsgIdLayer&lt; TField, TMessage, TAllMessages, TNextLayer, TOptions &gt;</div><p>Frame layer that uses uses message ID field as a prefix to all the subsequent data written by other (next) layers. </p>
 <p>The main purpose of this layer is to process the message ID information. Holds instance of <a class="el" href="classcomms_1_1MsgFactory.html">comms::MsgFactory</a> as its private member and uses it to create message(s) with the required ID. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">TField</td><td><a class="el" href="classcomms_1_1Field.html" title="Base class to all the field classes.">Field</a> type that contains message ID. </td></tr>
@@ -130,9 +130,6 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>AllMessages</b> = TA
 using&#160;</td><td class="memItemRight" valign="bottom"><b>CreateFailureReason</b> = typename <a class="el" href="namespacecomms.html#af61c1bae7a9edbfb7928fc2aed04c55c">MsgFactory::CreateFailureReason</a></td></tr>
 <tr class="memdesc:aaf0c58e20d12c6fc5a5c8fbabc3b72c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reason for message creation failure. <br /></td></tr>
 <tr class="separator:aaf0c58e20d12c6fc5a5c8fbabc3b72c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae6d3a688a8dd2a5ba727dae5e84f29de" id="r_ae6d3a688a8dd2a5ba727dae5e84f29de"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcomms_1_1frame_1_1MsgIdLayer.html#ae6d3a688a8dd2a5ba727dae5e84f29de">ExtendingClass</a> = typename ParsedOptionsInternal::ExtendingClass</td></tr>
-<tr class="memdesc:ae6d3a688a8dd2a5ba727dae5e84f29de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Type of real extending class.  <br /></td></tr>
-<tr class="separator:ae6d3a688a8dd2a5ba727dae5e84f29de"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaaa220eabd27947c4b6baa3fa60b560c" id="r_aaaa220eabd27947c4b6baa3fa60b560c"><td class="memItemLeft" align="right" valign="top"><a id="aaaa220eabd27947c4b6baa3fa60b560c" name="aaaa220eabd27947c4b6baa3fa60b560c"></a>
 using&#160;</td><td class="memItemRight" valign="bottom"><b>Field</b> = typename BaseImpl::Field</td></tr>
 <tr class="memdesc:aaaa220eabd27947c4b6baa3fa60b560c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Type of the field object used to read/write message ID value. <br /></td></tr>
@@ -307,8 +304,9 @@ static constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>canS
 <tr class="memitem:a6389cc74c40f60c95850a0090bb8a6dc"><td class="memTemplItemLeft" align="right" valign="top">static constexpr std::size_t&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a6389cc74c40f60c95850a0090bb8a6dc">doFieldLength</a> (const TMsg &amp;)</td></tr>
 <tr class="memdesc:a6389cc74c40f60c95850a0090bb8a6dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default implementation of field length retrieval when message is known.  <br /></td></tr>
 <tr class="separator:a6389cc74c40f60c95850a0090bb8a6dc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a51718f093cfbdae3ab08300a87e6900d" id="r_a51718f093cfbdae3ab08300a87e6900d"><td class="memItemLeft" align="right" valign="top">static constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcomms_1_1frame_1_1MsgIdLayer.html#a51718f093cfbdae3ab08300a87e6900d">hasExtendingClass</a> ()</td></tr>
-<tr class="memdesc:a51718f093cfbdae3ab08300a87e6900d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time inquiry of whether this class was extended via <a class="el" href="namespacecomms_1_1option.html#a36cef7e87cf2288100d2a497f7960ac9">comms::option::ExtendingClass</a> option.  <br /></td></tr>
+<tr class="memitem:a51718f093cfbdae3ab08300a87e6900d" id="r_a51718f093cfbdae3ab08300a87e6900d"><td class="memItemLeft" align="right" valign="top"><a id="a51718f093cfbdae3ab08300a87e6900d" name="a51718f093cfbdae3ab08300a87e6900d"></a>
+static constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>hasExtendingClass</b> ()</td></tr>
+<tr class="memdesc:a51718f093cfbdae3ab08300a87e6900d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time inquiry of whether this class was extended via <a class="el" href="namespacecomms_1_1option.html#a36cef7e87cf2288100d2a497f7960ac9">comms::option::ExtendingClass</a> option. <br /></td></tr>
 <tr class="separator:a51718f093cfbdae3ab08300a87e6900d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8bd9acf36454aad667fcfe9992afefdb" id="r_a8bd9acf36454aad667fcfe9992afefdb"><td class="memItemLeft" align="right" valign="top"><a id="a8bd9acf36454aad667fcfe9992afefdb" name="a8bd9acf36454aad667fcfe9992afefdb"></a>
 static constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>hasMsgFactory</b> ()</td></tr>
@@ -450,25 +448,6 @@ template&lt;typename TField , typename TNextLayer , typename TDerived , typename
 
 <p>Type of all the fields of all the transport layers wrapped in std::tuple. </p>
 <p>The <a class="el" href="classcomms_1_1Field.html">Field</a> type is prepended to the <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a8ad1f0f0aa396ce943b4ec390b3ed7f2">AllFields</a> type of the <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ae5e7cf7de9dc3d68ab6680376b5984fd">NextLayer</a> and reported as <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a8ad1f0f0aa396ce943b4ec390b3ed7f2">AllFields</a> of this one. </p>
-
-</div>
-</div>
-<a id="ae6d3a688a8dd2a5ba727dae5e84f29de" name="ae6d3a688a8dd2a5ba727dae5e84f29de"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae6d3a688a8dd2a5ba727dae5e84f29de">&#9670;&#160;</a></span>ExtendingClass</h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;typename TField , typename TMessage , typename TAllMessages , typename TNextLayer , typename... TOptions&gt; </div>
-      <table class="memname">
-        <tr>
-          <td class="memname">using <a class="el" href="classcomms_1_1frame_1_1MsgIdLayer.html">comms::frame::MsgIdLayer</a>&lt; TField, TMessage, TAllMessages, TNextLayer, TOptions &gt;::ExtendingClass =  typename ParsedOptionsInternal::ExtendingClass</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Type of real extending class. </p>
-<p>Updated when <a class="el" href="namespacecomms_1_1option.html#a36cef7e87cf2288100d2a497f7960ac9">comms::option::ExtendingClass</a> extension option us used, aliasing <b>void</b> if the options is not used. </p>
 
 </div>
 </div>
@@ -670,7 +649,7 @@ template&lt;typename TId &gt; </div>
 </div><div class="memdoc">
 
 <p>Create message object given the ID. </p>
-<p>The default implementation is to forwards this call to the next layer. One of the layers (usually <a class="el" href="classcomms_1_1frame_1_1MsgIdLayer.html" title="Protocol layer that uses uses message ID field as a prefix to all the subsequent data written by othe...">comms::frame::MsgIdLayer</a>) hides and overrides this implementation. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
+<p>The default implementation is to forwards this call to the next layer. One of the layers (usually <a class="el" href="classcomms_1_1frame_1_1MsgIdLayer.html" title="Frame layer that uses uses message ID field as a prefix to all the subsequent data written by other (...">comms::frame::MsgIdLayer</a>) hides and overrides this implementation. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">TMsg</td><td>Type of message ID. </td></tr>
   </table>
@@ -748,8 +727,7 @@ template&lt;typename TMsg &gt; </div>
 
 <p>Default implementation of field length retrieval when message is known. </p>
 <p>Default implementation returns </p><div class="fragment"><div class="line">Field::minLength();</div>
-</div><!-- fragment --> <dl class="section note"><dt>Note</dt><dd>Can be overriden by the extending class. <br  />
- </dd></dl>
+</div><!-- fragment --> <dl class="section note"><dt>Note</dt><dd>Can be overriden by the extending class. </dd></dl>
 
 </div>
 </div>
@@ -1265,36 +1243,6 @@ template&lt;typename TField , typename TMessage , typename TAllMessages , typena
 
 </div>
 </div>
-<a id="a51718f093cfbdae3ab08300a87e6900d" name="a51718f093cfbdae3ab08300a87e6900d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a51718f093cfbdae3ab08300a87e6900d">&#9670;&#160;</a></span>hasExtendingClass()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;typename TField , typename TMessage , typename TAllMessages , typename TNextLayer , typename... TOptions&gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">static constexpr bool <a class="el" href="classcomms_1_1frame_1_1MsgIdLayer.html">comms::frame::MsgIdLayer</a>&lt; TField, TMessage, TAllMessages, TNextLayer, TOptions &gt;::hasExtendingClass </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Compile time inquiry of whether this class was extended via <a class="el" href="namespacecomms_1_1option.html#a36cef7e87cf2288100d2a497f7960ac9">comms::option::ExtendingClass</a> option. </p>
-<p>If <b>true</b> is returned, the <a class="el" href="classcomms_1_1frame_1_1SyncPrefixLayer.html#a2f0927559d9a49c5c4fd98d662b91b0c">ExtendingClass</a> type aliasing the real layer type. </p>
-
-</div>
-</div>
 <a id="afb7a4edd007cd796ce28399afd7fb145" name="afb7a4edd007cd796ce28399afd7fb145"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afb7a4edd007cd796ce28399afd7fb145">&#9670;&#160;</a></span>isMessageObjRef()</h2>
 
@@ -1533,8 +1481,8 @@ template&lt;typename TMsg , typename TIter , typename... TExtraValues&gt; </div>
 <div class="line">    ... <span class="comment">// internal logic after next layer read if applicable</span></div>
 <div class="line">    <span class="keywordflow">return</span> es;</div>
 <div class="line">};</div>
-<div class="ttc" id="aclasscomms_1_1frame_1_1MsgIdLayer_html_a9a2c93ea26a313fa1d0d4e8ebd107cdd"><div class="ttname"><a href="classcomms_1_1frame_1_1MsgIdLayer.html#a9a2c93ea26a313fa1d0d4e8ebd107cdd">comms::frame::MsgIdLayer::doRead</a></div><div class="ttdeci">comms::ErrorStatus doRead(Field &amp;field, TMsg &amp;msg, TIter &amp;iter, std::size_t size, TNextLayerReader &amp;&amp;nextLayerReader, TExtraValues... extraValues)</div><div class="ttdoc">Customized read functionality, invoked by read().</div><div class="ttdef"><b>Definition</b> MsgIdLayer.h:187</div></div>
-<div class="ttc" id="aclasscomms_1_1frame_1_1MsgIdLayer_html_aaaa220eabd27947c4b6baa3fa60b560c"><div class="ttname"><a href="classcomms_1_1frame_1_1MsgIdLayer.html#aaaa220eabd27947c4b6baa3fa60b560c">comms::frame::MsgIdLayer::Field</a></div><div class="ttdeci">typename BaseImpl::Field Field</div><div class="ttdoc">Type of the field object used to read/write message ID value.</div><div class="ttdef"><b>Definition</b> MsgIdLayer.h:108</div></div>
+<div class="ttc" id="aclasscomms_1_1frame_1_1MsgIdLayer_html_a9a2c93ea26a313fa1d0d4e8ebd107cdd"><div class="ttname"><a href="classcomms_1_1frame_1_1MsgIdLayer.html#a9a2c93ea26a313fa1d0d4e8ebd107cdd">comms::frame::MsgIdLayer::doRead</a></div><div class="ttdeci">comms::ErrorStatus doRead(Field &amp;field, TMsg &amp;msg, TIter &amp;iter, std::size_t size, TNextLayerReader &amp;&amp;nextLayerReader, TExtraValues... extraValues)</div><div class="ttdoc">Customized read functionality, invoked by read().</div><div class="ttdef"><b>Definition</b> MsgIdLayer.h:181</div></div>
+<div class="ttc" id="aclasscomms_1_1frame_1_1MsgIdLayer_html_aaaa220eabd27947c4b6baa3fa60b560c"><div class="ttname"><a href="classcomms_1_1frame_1_1MsgIdLayer.html#aaaa220eabd27947c4b6baa3fa60b560c">comms::frame::MsgIdLayer::Field</a></div><div class="ttdeci">typename BaseImpl::Field Field</div><div class="ttdoc">Type of the field object used to read/write message ID value.</div><div class="ttdef"><b>Definition</b> MsgIdLayer.h:104</div></div>
 <div class="ttc" id="anamespacecomms_html_a0a259a03d68bce98b4a129fb34aaa2e1"><div class="ttname"><a href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1">comms::ErrorStatus</a></div><div class="ttdeci">ErrorStatus</div><div class="ttdoc">Error statuses reported by the Communication module.</div><div class="ttdef"><b>Definition</b> ErrorStatus.h:17</div></div>
 </div><!-- fragment --><p> The signature of the <b>nextLayerReader.read()</b> function is the same as the signature of this <b><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#acba89d4affe6bec7637ee8c0b82b358d" title="Deserialise message from the input data sequence.">read()</a></b> member function. The implemented <b><a class="el" href="classcomms_1_1frame_1_1MsgIdLayer.html#a9a2c93ea26a313fa1d0d4e8ebd107cdd" title="Customized read functionality, invoked by read().">doRead()</a></b> member function also may use the following inherited protected member to set values of variadic parameters in case they are provided. </p><ul>
 <li><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a8e2375d4960ee9b59f0b059ccb43a31e">updateMissingSize()</a> - to calculate update missing size if such is requested. </li>
@@ -2629,7 +2577,7 @@ template&lt;typename TMsg , typename TIter &gt; </div>
 <div class="line">    ... <span class="comment">// internal logic after next layer write if applicable</span></div>
 <div class="line">    <span class="keywordflow">return</span> es;</div>
 <div class="line">};</div>
-<div class="ttc" id="aclasscomms_1_1frame_1_1MsgIdLayer_html_ab4a651311ff44324d042014586e2b7cc"><div class="ttname"><a href="classcomms_1_1frame_1_1MsgIdLayer.html#ab4a651311ff44324d042014586e2b7cc">comms::frame::MsgIdLayer::doWrite</a></div><div class="ttdeci">ErrorStatus doWrite(Field &amp;field, const TMsg &amp;msg, TIter &amp;iter, std::size_t size, TNextLayerWriter &amp;&amp;nextLayerWriter) const</div><div class="ttdoc">Customized write functionality, invoked by write().</div><div class="ttdef"><b>Definition</b> MsgIdLayer.h:255</div></div>
+<div class="ttc" id="aclasscomms_1_1frame_1_1MsgIdLayer_html_ab4a651311ff44324d042014586e2b7cc"><div class="ttname"><a href="classcomms_1_1frame_1_1MsgIdLayer.html#ab4a651311ff44324d042014586e2b7cc">comms::frame::MsgIdLayer::doWrite</a></div><div class="ttdeci">ErrorStatus doWrite(Field &amp;field, const TMsg &amp;msg, TIter &amp;iter, std::size_t size, TNextLayerWriter &amp;&amp;nextLayerWriter) const</div><div class="ttdoc">Customized write functionality, invoked by write().</div><div class="ttdef"><b>Definition</b> MsgIdLayer.h:249</div></div>
 </div><!-- fragment --><p> The signature of the <b>nextLayerWriter.write()</b> function is the same as the signature of this <b><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a13f74156f9545929fb01967ff9e10da2" title="Serialise message into output data sequence.">write()</a></b> member function. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">TMsg</td><td>Type of the message being written. </td></tr>

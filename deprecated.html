@@ -75,15 +75,13 @@ $(function() {
 <div class="contents">
 <div class="textblock"><dl class="reflist">
 <dt>Member <a class="el" href="classcomms_1_1frame_1_1ChecksumLayer.html#a97d4499a4ec736ab34eba83a1958bbd5">comms::frame::ChecksumLayer&lt; TField, TCalc, TNextLayer, TOptions &gt;::readField</a>  (const TMsg *msgPtr, <a class="el" href="classcomms_1_1Field.html" title="Base class to all the field classes.">Field</a> &amp;field, TIter &amp;iter, std::size_t len)</dt>
-<dd><a class="anchor" id="_deprecated000003"></a>Override <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac4c4e7ddfbadca13b1fb358dfce0c25a">doReadField()</a> instead  </dd>
+<dd><a class="anchor" id="_deprecated000004"></a>Override <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac4c4e7ddfbadca13b1fb358dfce0c25a">doReadField()</a> instead  </dd>
 <dt>Member <a class="el" href="classcomms_1_1frame_1_1ChecksumLayer.html#a82b443b7d2c41bddf39e1a15cca53c5a">comms::frame::ChecksumLayer&lt; TField, TCalc, TNextLayer, TOptions &gt;::writeField</a>  (const TMsg *msgPtr, const <a class="el" href="classcomms_1_1Field.html" title="Base class to all the field classes.">Field</a> &amp;field, TIter &amp;iter, std::size_t len) const</dt>
-<dd><a class="anchor" id="_deprecated000004"></a>Override <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a7022da54d93eb0dcaca71c525e899a3c">doWriteField()</a> instead <br  />
-  </dd>
+<dd><a class="anchor" id="_deprecated000006"></a>Override <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a7022da54d93eb0dcaca71c525e899a3c">doWriteField()</a> instead  </dd>
 <dt>Member <a class="el" href="classcomms_1_1frame_1_1ChecksumPrefixLayer.html#a7682a89b072ba6262ccaa6e4f7193fff">comms::frame::ChecksumPrefixLayer&lt; TField, TCalc, TNextLayer, TOptions &gt;::readField</a>  (const TMsg *msgPtr, <a class="el" href="classcomms_1_1Field.html" title="Base class to all the field classes.">Field</a> &amp;field, TIter &amp;iter, std::size_t len)</dt>
-<dd><a class="anchor" id="_deprecated000005"></a>Override <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac4c4e7ddfbadca13b1fb358dfce0c25a">doReadField()</a> instead  </dd>
+<dd><a class="anchor" id="_deprecated000003"></a>Override <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac4c4e7ddfbadca13b1fb358dfce0c25a">doReadField()</a> instead  </dd>
 <dt>Member <a class="el" href="classcomms_1_1frame_1_1ChecksumPrefixLayer.html#aea088e4e13f11f1640d690351fce3cbd">comms::frame::ChecksumPrefixLayer&lt; TField, TCalc, TNextLayer, TOptions &gt;::writeField</a>  (const TMsg *msgPtr, const <a class="el" href="classcomms_1_1Field.html" title="Base class to all the field classes.">Field</a> &amp;field, TIter &amp;iter, std::size_t len) const</dt>
-<dd><a class="anchor" id="_deprecated000006"></a>Override <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a7022da54d93eb0dcaca71c525e899a3c">doWriteField()</a> instead <br  />
-  </dd>
+<dd><a class="anchor" id="_deprecated000005"></a>Override <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a7022da54d93eb0dcaca71c525e899a3c">doWriteField()</a> instead  </dd>
 <dt>Member <a class="el" href="classcomms_1_1frame_1_1TransportValueLayer.html#a4e8e35332a9756e6db716f0829ad16e6">comms::frame::TransportValueLayer&lt; TField, TIdx, TNextLayer, TOptions &gt;::reassignFieldValue</a>  (TMsg &amp;msg, const <a class="el" href="classcomms_1_1Field.html" title="Base class to all the field classes.">Field</a> &amp;field)</dt>
 <dd><a class="anchor" id="_deprecated000007"></a>Use <a class="el" href="classcomms_1_1frame_1_1TransportValueLayer.html#ab4cafa9ea4cddd024b6b6f777cbf614c">reassignFieldValueToMsg()</a> instead.  </dd>
 <dt>Member <a class="el" href="namespacecomms_1_1option.html#a136e55fc823fc05410f0febd2e330b87">comms::option::AssumeFieldsExistence</a>  </dt>
@@ -92,20 +90,24 @@ $(function() {
 <dd><a class="anchor" id="_deprecated000035"></a>Use <a class="el" href="namespacecomms_1_1option_1_1def.html#a606d8afcd788b9c39088709e9be2f546">comms::option::def::BigEndian</a> instead.  </dd>
 <dt>Member <a class="el" href="namespacecomms_1_1option.html#ae8856ea0c82cda2bf0ff1f024c524093">comms::option::BitmaskReservedBits</a>  </dt>
 <dd><a class="anchor" id="_deprecated000120"></a>Use <a class="el" href="namespacecomms_1_1option_1_1def.html#ab250f5104df4cfe83741d63e6db70505">comms::option::def::BitmaskReservedBits</a> instead.  </dd>
-<dt>Member <a class="el" href="namespacecomms_1_1option.html#a737cf992804e15b7b72de3ba7b8755e5">comms::option::ChecksumLayerVerifyBeforeRead</a>  </dt>
-<dd><a class="anchor" id="_deprecated000127"></a>Use <a class="el" href="structcomms_1_1option_1_1def_1_1ChecksumLayerVerifyBeforeRead.html">comms::option::def::ChecksumLayerVerifyBeforeRead</a> instead.  </dd>
+<dt>Member <a class="el" href="namespacecomms_1_1option.html#a2c70fd286aef36eff3a92ad4474429a1">comms::option::ChecksumLayerVerifyBeforeRead</a>  </dt>
+<dd><a class="anchor" id="_deprecated000127"></a>Use <a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerVerifyBeforeRead.html">comms::option::def::FrameLayerVerifyBeforeRead</a> instead.  </dd>
 <dt>Member <a class="el" href="namespacecomms_1_1option.html#ad5985379c19124ac48082850c891b73e">comms::option::CustomStorageType</a>  </dt>
 <dd><a class="anchor" id="_deprecated000164"></a>Use <a class="el" href="structcomms_1_1option_1_1app_1_1CustomStorageType.html">comms::option::app::CustomStorageType</a> instead.  </dd>
+<dt>Member <a class="el" href="namespacecomms_1_1option_1_1def.html#a2706ac2226516daab3e95257e883ff0d">comms::option::def::ChecksumLayerVerifyBeforeRead</a>  </dt>
+<dd><p class="startdd"><a class="anchor" id="_deprecated000176"></a>Use <a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerVerifyBeforeRead.html">comms::option::def::FrameLayerVerifyBeforeRead</a> instead.</p>
+<p class="enddd"></p>
+</dd>
 <dt>Member <a class="el" href="namespacecomms_1_1option_1_1def.html#a75cee42a909aca04d1f153a126eae695">comms::option::def::HasDoRefresh</a>  </dt>
-<dd><p class="startdd"><a class="anchor" id="_deprecated000179"></a>Use <a class="el" href="structcomms_1_1option_1_1def_1_1HasCustomRefresh.html">HasCustomRefresh</a> instead.</p>
+<dd><p class="startdd"><a class="anchor" id="_deprecated000180"></a>Use <a class="el" href="structcomms_1_1option_1_1def_1_1HasCustomRefresh.html">HasCustomRefresh</a> instead.</p>
 <p class="enddd"></p>
 </dd>
 <dt>Member <a class="el" href="namespacecomms_1_1option_1_1def.html#a08540e99e2382f44597664fce8ff853c">comms::option::def::ProtocolLayerDisallowReadUntilDataSplit</a>  </dt>
-<dd><a class="anchor" id="_deprecated000178"></a>Use <a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerDisallowReadUntilDataSplit.html">comms::option::def::FrameLayerDisallowReadUntilDataSplit</a> instead.  </dd>
+<dd><a class="anchor" id="_deprecated000179"></a>Use <a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerDisallowReadUntilDataSplit.html">comms::option::def::FrameLayerDisallowReadUntilDataSplit</a> instead.  </dd>
 <dt>Member <a class="el" href="namespacecomms_1_1option_1_1def.html#a6ff20ac4c4c96451bce75c89dc9537b4">comms::option::def::ProtocolLayerForceReadUntilDataSplit</a>  </dt>
-<dd><a class="anchor" id="_deprecated000176"></a>Use <a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerForceReadUntilDataSplit.html">comms::option::def::FrameLayerForceReadUntilDataSplit</a> instead.  </dd>
+<dd><a class="anchor" id="_deprecated000177"></a>Use <a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerForceReadUntilDataSplit.html">comms::option::def::FrameLayerForceReadUntilDataSplit</a> instead.  </dd>
 <dt>Member <a class="el" href="namespacecomms_1_1option_1_1def.html#adb8eff69574e08e164f9ea01301c261b">comms::option::def::ProtocolLayerSuppressReadUntilDataSplitForcing</a>  </dt>
-<dd><a class="anchor" id="_deprecated000177"></a>Use <a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerSuppressReadUntilDataSplitForcing.html">comms::option::def::FrameLayerSuppressReadUntilDataSplitForcing</a> instead.  </dd>
+<dd><a class="anchor" id="_deprecated000178"></a>Use <a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerSuppressReadUntilDataSplitForcing.html">comms::option::def::FrameLayerSuppressReadUntilDataSplitForcing</a> instead.  </dd>
 <dt>Member <a class="el" href="namespacecomms_1_1option_1_1def.html#aedf1cfc6f1113482b6bdc98cfaf53a0b">comms::option::def::ValidBigUnsignedNumValueOverride</a>  </dt>
 <dd><a class="anchor" id="_deprecated000175"></a>Use <a class="el" href="structcomms_1_1option_1_1def_1_1ValidRangesClear.html">ValidRangesClear</a> instead.  </dd>
 <dt>Member <a class="el" href="namespacecomms_1_1option_1_1def.html#a0616202b4169c7deb2bea18643247002">comms::option::def::ValidBigUnsignedNumValueRangeOverride</a>  </dt>
@@ -391,13 +393,13 @@ $(function() {
 <dt>Member <a class="el" href="namespacecomms_1_1protocol_1_1checksum.html#a002635d4d0715a779587ea3a870d7fae">comms::protocol::checksum::Crc</a>  </dt>
 <dd><a class="anchor" id="_deprecated000010"></a>Use <a class="el" href="classcomms_1_1frame_1_1checksum_1_1Crc.html">comms::frame::checksum::Crc</a> class instead  </dd>
 <dt>Member <a class="el" href="namespacecomms_1_1protocol_1_1checksum.html#ac73eab67f780036b91e095fdf4c722b1">comms::protocol::checksum::Crc_16</a>  </dt>
-<dd><a class="anchor" id="_deprecated000013"></a>Use <a class="el" href="namespacecomms_1_1frame_1_1checksum.html#ae8e68695bc0a4cf2cde46cca4520ab91">comms::frame::checksum::Crc_16</a> class instead  </dd>
+<dd><a class="anchor" id="_deprecated000012"></a>Use <a class="el" href="namespacecomms_1_1frame_1_1checksum.html#ae8e68695bc0a4cf2cde46cca4520ab91">comms::frame::checksum::Crc_16</a> class instead  </dd>
 <dt>Member <a class="el" href="namespacecomms_1_1protocol_1_1checksum.html#afe845d1db89e2a9d0216be00db4d5b9c">comms::protocol::checksum::Crc_32</a>  </dt>
-<dd><a class="anchor" id="_deprecated000014"></a>Use <a class="el" href="namespacecomms_1_1frame_1_1checksum.html#af25193336557bede76b349e3adf0cebb">comms::frame::checksum::Crc_32</a> class instead  </dd>
+<dd><a class="anchor" id="_deprecated000013"></a>Use <a class="el" href="namespacecomms_1_1frame_1_1checksum.html#af25193336557bede76b349e3adf0cebb">comms::frame::checksum::Crc_32</a> class instead  </dd>
 <dt>Member <a class="el" href="namespacecomms_1_1protocol_1_1checksum.html#ae8178ed59dbe104ccdd049c348205670">comms::protocol::checksum::Crc_CCITT</a>  </dt>
 <dd><a class="anchor" id="_deprecated000011"></a>Use <a class="el" href="namespacecomms_1_1frame_1_1checksum.html#a0caebf8c043cbd37b99d2f291333f57d">comms::frame::checksum::Crc_CCITT</a> class instead  </dd>
 <dt>Member <a class="el" href="namespacecomms_1_1protocol.html#a2b6666ed69dbdf282b5debb7ca8f2c3f">comms::protocol::ChecksumLayer</a>  </dt>
-<dd><a class="anchor" id="_deprecated000012"></a>Use <a class="el" href="classcomms_1_1frame_1_1ChecksumLayer.html">comms::frame::ChecksumLayer</a> class instead  </dd>
+<dd><a class="anchor" id="_deprecated000014"></a>Use <a class="el" href="classcomms_1_1frame_1_1ChecksumLayer.html">comms::frame::ChecksumLayer</a> class instead  </dd>
 <dt>Member <a class="el" href="namespacecomms_1_1protocol.html#a2ea73ab03cdc4eb058b1c4ac16c48248">comms::protocol::ChecksumPrefixLayer</a>  </dt>
 <dd><a class="anchor" id="_deprecated000015"></a>Use <a class="el" href="classcomms_1_1frame_1_1ChecksumPrefixLayer.html">comms::frame::ChecksumPrefixLayer</a> class instead  </dd>
 <dt>Member <a class="el" href="namespacecomms_1_1protocol.html#a3246749329a179e8330a47f71f7b9761">comms::protocol::missingSize</a>  (std::size_t &amp;val) -&gt; decltype(comms::frame::missingSize(val))</dt>
@@ -423,9 +425,9 @@ $(function() {
 <dt>Member <a class="el" href="namespacecomms_1_1protocol.html#a81cbdf2dc92fb79082fd583315c8c8b2">comms::protocol::toProtocolLayerBase</a>  (ProtocolLayerBase&lt; TField, TNextLayer, TDerived, TOptions... &gt; &amp;layer) -&gt; decltype(comms::frame::toFrameLayerBase(layer))</dt>
 <dd><a class="anchor" id="_deprecated000028"></a>Use <a class="el" href="namespacecomms_1_1frame.html#aafe08121b276abbfa4530c7b1c896053">comms::frame::toFrameLayerBase()</a> instead  </dd>
 <dt>Member <a class="el" href="namespacecomms_1_1protocol.html#aaece12903295af0928a9b763cd156bab">comms::protocol::TransportValueLayer</a>  </dt>
-<dd><a class="anchor" id="_deprecated000020"></a>Use <a class="el" href="classcomms_1_1frame_1_1TransportValueLayer.html">comms::frame::TransportValueLayer</a> class instead  </dd>
+<dd><a class="anchor" id="_deprecated000021"></a>Use <a class="el" href="classcomms_1_1frame_1_1TransportValueLayer.html">comms::frame::TransportValueLayer</a> class instead  </dd>
 <dt>Member <a class="el" href="ProtocolLayerBase_8h.html#a7fb36c91416d5bbfd3434c164cc01692">COMMS_PROTOCOL_LAYERS_ACCESS</a>  (...)</dt>
-<dd><a class="anchor" id="_deprecated000021"></a>Use COMMS_FRAME_LAYERS_ACCESS() instead  </dd>
+<dd><a class="anchor" id="_deprecated000020"></a>Use COMMS_FRAME_LAYERS_ACCESS() instead  </dd>
 <dt>Member <a class="el" href="ProtocolLayerBase_8h.html#ad8fd385995c888a08f3c5c8647a3230f">COMMS_PROTOCOL_LAYERS_ACCESS_INNER</a>  (...)</dt>
 <dd><a class="anchor" id="_deprecated000023"></a>Use COMMS_FRAME_LAYERS_ACCESS_INNER() instead  </dd>
 <dt>Member <a class="el" href="ProtocolLayerBase_8h.html#a394d12f1394bc4c207a4734d75605c87">COMMS_PROTOCOL_LAYERS_ACCESS_OUTER</a>  (...)</dt>

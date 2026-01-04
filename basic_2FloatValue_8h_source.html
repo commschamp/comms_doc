@@ -154,7 +154,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    <span class="keywordtype">void</span> setValue(U&amp;&amp; val)</div>
 <div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    {</div>
 <div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>        value() = <span class="keyword">static_cast&lt;</span>ValueType<span class="keyword">&gt;</span>(std::forward&lt;U&gt;(val));</div>
-<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    }    </div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    }</div>
 <div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span> </div>
 <div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> std::size_t length()</div>
 <div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    {</div>
@@ -238,10 +238,9 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span> </div>
 <div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>}  <span class="comment">// namespace comms</span></div>
 <div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span> </div>
-<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span> </div>
 <div class="ttc" id="aErrorStatus_8h_html"><div class="ttname"><a href="ErrorStatus_8h.html">ErrorStatus.h</a></div><div class="ttdoc">This file contain definition of error statuses used by comms module.</div></div>
 <div class="ttc" id="afield_2tag_8h_html"><div class="ttname"><a href="field_2tag_8h.html">tag.h</a></div><div class="ttdoc">Contains definition of various tag classes.</div></div>
-<div class="ttc" id="anamespacecomms_1_1option_html_af8fd76238d43170fe2e2dfe514750feb"><div class="ttname"><a href="namespacecomms_1_1option.html#af8fd76238d43170fe2e2dfe514750feb">comms::option::ScalingRatio</a></div><div class="ttdeci">comms::option::def::ScalingRatio&lt; TNum, TDenom &gt; ScalingRatio</div><div class="ttdoc">Same as comms::option::def::ScalingRatio.</div><div class="ttdef"><b>Definition</b> options.h:1544</div></div>
+<div class="ttc" id="anamespacecomms_1_1option_html_af8fd76238d43170fe2e2dfe514750feb"><div class="ttname"><a href="namespacecomms_1_1option.html#af8fd76238d43170fe2e2dfe514750feb">comms::option::ScalingRatio</a></div><div class="ttdeci">comms::option::def::ScalingRatio&lt; TNum, TDenom &gt; ScalingRatio</div><div class="ttdoc">Same as comms::option::def::ScalingRatio.</div><div class="ttdef"><b>Definition</b> options.h:1555</div></div>
 <div class="ttc" id="anamespacecomms_html"><div class="ttname"><a href="namespacecomms.html">comms</a></div><div class="ttdoc">Main namespace for all classes / functions of COMMS library.</div></div>
 <div class="ttc" id="anamespacecomms_html_a0a259a03d68bce98b4a129fb34aaa2e1"><div class="ttname"><a href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1">comms::ErrorStatus</a></div><div class="ttdeci">ErrorStatus</div><div class="ttdoc">Error statuses reported by the Communication module.</div><div class="ttdef"><b>Definition</b> ErrorStatus.h:17</div></div>
 <div class="ttc" id="anamespacecomms_html_a0a259a03d68bce98b4a129fb34aaa2e1a505a83f220c02df2f85c3810cd9ceb38"><div class="ttname"><a href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1a505a83f220c02df2f85c3810cd9ceb38">comms::ErrorStatus::Success</a></div><div class="ttdeci">@ Success</div><div class="ttdoc">Used to indicate successful outcome of the operation.</div></div>

@@ -106,7 +106,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
 <div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="preprocessor">#if COMMS_IS_GCC_14 &amp;&amp; defined(NDEBUG) &amp;&amp; (COMMS_IS_CPP20 || COMMS_IS_CPP23)</span></div>
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="comment">// Bug in gcc-14, reporting &quot;free-nonheap-object&quot; error when working with vectors and using C++20/23, but only in Release mode</span></div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>COMMS_GNU_WARNING_DISABLE(<span class="stringliteral">&quot;-Wfree-nonheap-object&quot;</span>) </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>COMMS_GNU_WARNING_DISABLE(<span class="stringliteral">&quot;-Wfree-nonheap-object&quot;</span>)</div>
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor">#endif </span><span class="comment">// #if COMMS_IS_GCC_14 &amp;&amp; defined(NDEBUG) &amp;&amp; (COMMS_IS_CPP20 || COMMS_IS_CPP23)</span></div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacecomms.html">comms</a></div>
@@ -136,13 +136,13 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span><span class="keyword">using </span>AccessSelectTypeItself = <span class="keyword">typename</span> std::decay&lt;T&gt;::type;</div>
 <div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span> </div>
 <div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span><span class="keyword">using </span>AccessSelectIntType = </div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span><span class="keyword">using </span>AccessSelectIntType =</div>
 <div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="keyword">typename</span> <a class="code hl_struct" href="structcomms_1_1util_1_1Conditional.html">comms::util::Conditional</a>&lt;</div>
 <div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>        std::is_signed&lt;T&gt;::value</div>
 <div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    &gt;::template Type&lt;int, unsigned&gt;;</div>
 <div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span> </div>
 <div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="keyword">using </span>AccessOptimisedValueType = </div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="keyword">using </span>AccessOptimisedValueType =</div>
 <div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    <span class="keyword">typename</span> comms::util::LazyShallowConditional&lt;</div>
 <div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>        <span class="keyword">sizeof</span>(T) &gt;= <span class="keyword">sizeof</span>(<span class="keywordtype">int</span>)</div>
 <div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    &gt;::template Type&lt;</div>
@@ -178,14 +178,14 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    <span class="keyword">using </span>FullSize = comms::details::tag::Tag1&lt;&gt;;</div>
 <div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span> </div>
 <div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TParams&gt;</div>
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    <span class="keyword">using </span>PartialSize = comms::details::tag::Tag2&lt;&gt;;    </div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    <span class="keyword">using </span>PartialSize = comms::details::tag::Tag2&lt;&gt;;</div>
 <div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span> </div>
 <div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    <span class="keyword">template</span> &lt;std::<span class="keywordtype">size_t</span> TSize, <span class="keyword">typename</span> TByteType, <span class="keyword">typename</span> T&gt;</div>
 <div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>    <span class="keyword">static</span> <span class="keyword">typename</span> std::decay&lt;T&gt;::type value(T val)</div>
 <div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>    {</div>
 <div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>        <span class="keyword">using </span>ValueType = <span class="keyword">typename</span> std::decay&lt;T&gt;::type;</div>
-<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>        <span class="keyword">using </span>Tag = </div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>        <span class="keyword">using </span>Tag =</div>
 <div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>            <span class="keyword">typename</span> comms::util::LazyShallowConditional&lt;</div>
 <div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>                <span class="keyword">sizeof</span>(ValueType) == TSize</div>
 <div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>            &gt;::template Type&lt;</div>
@@ -246,11 +246,11 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>};</div>
 <div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span> </div>
 <div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TIter&gt;</div>
-<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span><span class="keyword">using </span>AccessContainerByteType = </div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span><span class="keyword">using </span>AccessContainerByteType =</div>
 <div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>    <span class="keyword">typename</span> AccessContainerByteTypeDetector&lt;typename std::decay&lt;TIter&gt;::type&gt;::Type;</div>
 <div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span> </div>
 <div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TIter&gt;</div>
-<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span><span class="keyword">using </span>AccessByteType = </div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span><span class="keyword">using </span>AccessByteType =</div>
 <div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>    <span class="keyword">typename</span> comms::util::LazyShallowConditional&lt;</div>
 <div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>        std::is_void&lt;AccessIteratorByteType&lt;TIter&gt; &gt;::value</div>
 <div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>    &gt;::template Type&lt;</div>
@@ -375,17 +375,17 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00295" name="l00295"></a><span class="lineno">  295</span>    <span class="keyword">using </span>RegularTag = comms::details::tag::Tag2&lt;&gt;;</div>
 <div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span> </div>
 <div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TIter&gt;</div>
-<div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span>    <span class="keyword">using </span>RandomAccessOrPointerTag = </div>
+<div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span>    <span class="keyword">using </span>RandomAccessOrPointerTag =</div>
 <div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>        <span class="keyword">typename</span> comms::util::LazyShallowConditional&lt;</div>
 <div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>            std::is_pointer&lt;TIter&gt;::value &amp;&amp;</div>
-<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>            std::is_unsigned&lt;AccessByteType&lt;TIter&gt; &gt;::value        </div>
+<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>            std::is_unsigned&lt;AccessByteType&lt;TIter&gt; &gt;::value</div>
 <div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>        &gt;::template Type&lt;</div>
 <div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span>            RegularTag,</div>
 <div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>            RandomAccessTag</div>
-<div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span>        &gt;;       </div>
+<div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span>        &gt;;</div>
 <div class="line"><a id="l00306" name="l00306"></a><span class="lineno">  306</span> </div>
 <div class="line"><a id="l00307" name="l00307"></a><span class="lineno">  307</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TIter&gt;</div>
-<div class="line"><a id="l00308" name="l00308"></a><span class="lineno">  308</span>    <span class="keyword">using </span>Tag = </div>
+<div class="line"><a id="l00308" name="l00308"></a><span class="lineno">  308</span>    <span class="keyword">using </span>Tag =</div>
 <div class="line"><a id="l00309" name="l00309"></a><span class="lineno">  309</span>        <span class="keyword">typename</span> comms::util::LazyShallowConditional&lt;</div>
 <div class="line"><a id="l00310" name="l00310"></a><span class="lineno">  310</span>            std::is_same&lt;</div>
 <div class="line"><a id="l00311" name="l00311"></a><span class="lineno">  311</span>                <span class="keyword">typename</span> std::iterator_traits&lt;TIter&gt;::iterator_category,</div>
@@ -407,7 +407,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span>    <span class="keyword">static</span> <span class="keywordtype">void</span> writeInternal(T value, std::size_t size, TIter&amp; iter, RegularTag&lt;TParams...&gt;)</div>
 <div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span>    {</div>
 <div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span>        details::write&lt;TEndian&gt;(value, size, iter);</div>
-<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span>    }        </div>
+<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span>    }</div>
 <div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span> </div>
 <div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l00333" name="l00333"></a><span class="lineno">  333</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TEndian, <span class="keyword">typename</span> T, <span class="keyword">typename</span> TIter&gt;</div>
@@ -417,7 +417,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00337" name="l00337"></a><span class="lineno">  337</span>        <span class="keyword">using </span>AccessOptimisedValueType = details::AccessOptimisedValueType&lt;ValueType&gt;;</div>
 <div class="line"><a id="l00338" name="l00338"></a><span class="lineno">  338</span> </div>
 <div class="line"><a id="l00339" name="l00339"></a><span class="lineno">  339</span>        <span class="keywordflow">return</span> writeInternal&lt;TEndian&gt;(<span class="keyword">static_cast&lt;</span>AccessOptimisedValueType<span class="keyword">&gt;</span>(value), size, iter, Tag&lt;TIter&gt;());</div>
-<div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span>    }    </div>
+<div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span>    }</div>
 <div class="line"><a id="l00341" name="l00341"></a><span class="lineno">  341</span>};</div>
 <div class="line"><a id="l00342" name="l00342"></a><span class="lineno">  342</span> </div>
 <div class="line"><a id="l00343" name="l00343"></a><span class="lineno">  343</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, <span class="keyword">typename</span> TIter&gt;</div>
@@ -542,7 +542,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00462" name="l00462"></a><span class="lineno">  462</span>    <span class="keyword">using </span>OtherTag = comms::details::tag::Tag2&lt;&gt;;</div>
 <div class="line"><a id="l00463" name="l00463"></a><span class="lineno">  463</span> </div>
 <div class="line"><a id="l00464" name="l00464"></a><span class="lineno">  464</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TIter&gt;</div>
-<div class="line"><a id="l00465" name="l00465"></a><span class="lineno">  465</span>    <span class="keyword">using </span>PointerCheckTag = </div>
+<div class="line"><a id="l00465" name="l00465"></a><span class="lineno">  465</span>    <span class="keyword">using </span>PointerCheckTag =</div>
 <div class="line"><a id="l00466" name="l00466"></a><span class="lineno">  466</span>        <span class="keyword">typename</span> comms::util::LazyShallowConditional&lt;</div>
 <div class="line"><a id="l00467" name="l00467"></a><span class="lineno">  467</span>            std::is_const&lt;AccessByteType&lt;TIter&gt; &gt;::value &amp;&amp;</div>
 <div class="line"><a id="l00468" name="l00468"></a><span class="lineno">  468</span>            std::is_unsigned&lt;AccessByteType&lt;TIter&gt; &gt;::value</div>
@@ -552,7 +552,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00472" name="l00472"></a><span class="lineno">  472</span>        &gt;;</div>
 <div class="line"><a id="l00473" name="l00473"></a><span class="lineno">  473</span> </div>
 <div class="line"><a id="l00474" name="l00474"></a><span class="lineno">  474</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TIter&gt;</div>
-<div class="line"><a id="l00475" name="l00475"></a><span class="lineno">  475</span>    <span class="keyword">using </span>Tag = </div>
+<div class="line"><a id="l00475" name="l00475"></a><span class="lineno">  475</span>    <span class="keyword">using </span>Tag =</div>
 <div class="line"><a id="l00476" name="l00476"></a><span class="lineno">  476</span>        <span class="keyword">typename</span> comms::util::LazyShallowConditional&lt;</div>
 <div class="line"><a id="l00477" name="l00477"></a><span class="lineno">  477</span>            std::is_pointer&lt;TIter&gt;::value</div>
 <div class="line"><a id="l00478" name="l00478"></a><span class="lineno">  478</span>        &gt;::template Type&lt;</div>
@@ -596,7 +596,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00516" name="l00516"></a><span class="lineno">  516</span>            retval = details::SignExt&lt;&gt;::template value&lt;TSize, ByteType&gt;(retval);</div>
 <div class="line"><a id="l00517" name="l00517"></a><span class="lineno">  517</span>        }</div>
 <div class="line"><a id="l00518" name="l00518"></a><span class="lineno">  518</span>        <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span>T<span class="keyword">&gt;</span>(retval);</div>
-<div class="line"><a id="l00519" name="l00519"></a><span class="lineno">  519</span>    }    </div>
+<div class="line"><a id="l00519" name="l00519"></a><span class="lineno">  519</span>    }</div>
 <div class="line"><a id="l00520" name="l00520"></a><span class="lineno">  520</span>};</div>
 <div class="line"><a id="l00521" name="l00521"></a><span class="lineno">  521</span> </div>
 <div class="line"><a id="l00522" name="l00522"></a><span class="lineno">  522</span>}  <span class="comment">// namespace details</span></div>
@@ -647,7 +647,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="foldopen" id="foldopen00609" data-start="{" data-end="}">
 <div class="line"><a id="l00609" name="l00609"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#a9d4e92db8acf078e6fec95ba882f2a15">  609</a></span>T <a class="code hl_function" href="namespacecomms_1_1util.html#a707c3bdbc93dcfad20d948da0ef936bf">readBig</a>(TIter&amp; iter, std::size_t size)</div>
 <div class="line"><a id="l00610" name="l00610"></a><span class="lineno">  610</span>{</div>
-<div class="line"><a id="l00611" name="l00611"></a><span class="lineno">  611</span>    <span class="keywordflow">return</span> details::ReadHelper&lt;&gt;::template read&lt;traits::endian::Big, T&gt;(size, iter);    </div>
+<div class="line"><a id="l00611" name="l00611"></a><span class="lineno">  611</span>    <span class="keywordflow">return</span> details::ReadHelper&lt;&gt;::template read&lt;traits::endian::Big, T&gt;(size, iter);</div>
 <div class="line"><a id="l00612" name="l00612"></a><span class="lineno">  612</span>}</div>
 </div>
 <div class="line"><a id="l00613" name="l00613"></a><span class="lineno">  613</span> </div>
@@ -697,7 +697,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="foldopen" id="foldopen00699" data-start="{" data-end="}">
 <div class="line"><a id="l00699" name="l00699"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#a1a54abc8421911db3f615c36fed12798">  699</a></span>T <a class="code hl_function" href="namespacecomms_1_1util.html#aec32de02b0289587813bd67654447c4b">readLittle</a>(TIter&amp; iter, std::size_t size)</div>
 <div class="line"><a id="l00700" name="l00700"></a><span class="lineno">  700</span>{</div>
-<div class="line"><a id="l00701" name="l00701"></a><span class="lineno">  701</span>    <span class="keywordflow">return</span> details::ReadHelper&lt;&gt;::template read&lt;traits::endian::Little, T&gt;(size, iter);    </div>
+<div class="line"><a id="l00701" name="l00701"></a><span class="lineno">  701</span>    <span class="keywordflow">return</span> details::ReadHelper&lt;&gt;::template read&lt;traits::endian::Little, T&gt;(size, iter);</div>
 <div class="line"><a id="l00702" name="l00702"></a><span class="lineno">  702</span>}</div>
 </div>
 <div class="line"><a id="l00703" name="l00703"></a><span class="lineno">  703</span> </div>
@@ -766,7 +766,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="foldopen" id="foldopen00762" data-start="{" data-end="}">
 <div class="line"><a id="l00762" name="l00762"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#aa557daf8c1bb5d232212aed45ae4dfe8">  762</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="namespacecomms_1_1util.html#a56f162522d64a3b1a48a2511b19b97c7">writeData</a>(</div>
 <div class="line"><a id="l00763" name="l00763"></a><span class="lineno">  763</span>    T value,</div>
-<div class="line"><a id="l00764" name="l00764"></a><span class="lineno">  764</span>    std::size_t size, </div>
+<div class="line"><a id="l00764" name="l00764"></a><span class="lineno">  764</span>    std::size_t size,</div>
 <div class="line"><a id="l00765" name="l00765"></a><span class="lineno">  765</span>    TIter&amp; iter,</div>
 <div class="line"><a id="l00766" name="l00766"></a><span class="lineno">  766</span>    <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1util_1_1traits_1_1endian_1_1Little.html">traits::endian::Little</a>&amp; endian)</div>
 <div class="line"><a id="l00767" name="l00767"></a><span class="lineno">  767</span>{</div>
@@ -829,12 +829,11 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00818" name="l00818"></a><span class="lineno">  818</span>}</div>
 </div>
 <div class="line"><a id="l00819" name="l00819"></a><span class="lineno">  819</span> </div>
-<div class="line"><a id="l00820" name="l00820"></a><span class="lineno">  820</span> </div>
-<div class="line"><a id="l00821" name="l00821"></a><span class="lineno">  821</span>}  <span class="comment">// namespace util</span></div>
-<div class="line"><a id="l00822" name="l00822"></a><span class="lineno">  822</span> </div>
-<div class="line"><a id="l00823" name="l00823"></a><span class="lineno">  823</span>}  <span class="comment">// namespace comms</span></div>
-<div class="line"><a id="l00824" name="l00824"></a><span class="lineno">  824</span> </div>
-<div class="line"><a id="l00825" name="l00825"></a><span class="lineno">  825</span>COMMS_GNU_WARNING_POP</div>
+<div class="line"><a id="l00820" name="l00820"></a><span class="lineno">  820</span>}  <span class="comment">// namespace util</span></div>
+<div class="line"><a id="l00821" name="l00821"></a><span class="lineno">  821</span> </div>
+<div class="line"><a id="l00822" name="l00822"></a><span class="lineno">  822</span>}  <span class="comment">// namespace comms</span></div>
+<div class="line"><a id="l00823" name="l00823"></a><span class="lineno">  823</span> </div>
+<div class="line"><a id="l00824" name="l00824"></a><span class="lineno">  824</span>COMMS_GNU_WARNING_POP</div>
 <div class="ttc" id="aCompileControl_8h_html"><div class="ttname"><a href="CompileControl_8h.html">CompileControl.h</a></div><div class="ttdoc">Contains various compiler related definitions.</div></div>
 <div class="ttc" id="anamespacecomms_1_1util_html_a208e984a12a58fcd3d0ec9bcd62af502"><div class="ttname"><a href="namespacecomms_1_1util.html#a208e984a12a58fcd3d0ec9bcd62af502">comms::util::writeLittle</a></div><div class="ttdeci">void writeLittle(T value, TIter &amp;iter)</div><div class="ttdoc">Write part of integral value into the output area using little endian notation.</div><div class="ttdef"><b>Definition</b> access.h:624</div></div>
 <div class="ttc" id="anamespacecomms_1_1util_html_a54e372f33dbb939e3d7eef06330c15dd"><div class="ttname"><a href="namespacecomms_1_1util.html#a54e372f33dbb939e3d7eef06330c15dd">comms::util::readData</a></div><div class="ttdeci">T readData(TIter &amp;iter, const traits::endian::Big &amp;endian)</div><div class="ttdoc">Same as readBig&lt;T, TIter&gt;()</div><div class="ttdef"><b>Definition</b> access.h:774</div></div>

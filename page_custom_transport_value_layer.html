@@ -127,7 +127,7 @@ $(function() {
 <div class="line">            std::tuple&lt;</div>
 <div class="line">                MessageVersion&lt;&gt;,</div>
 <div class="line">                MessageFlags&lt;&gt;</div>
-<div class="line">            &gt; </div>
+<div class="line">            &gt;</div>
 <div class="line">        &gt;,</div>
 <div class="line">        comms::option::VersionInExtraTransportFields&lt;0&gt; <span class="comment">// Make messages version dependent</span></div>
 <div class="line">    &gt;</div>
@@ -141,7 +141,7 @@ $(function() {
 <div class="line"> </div>
 <div class="line">} <span class="comment">// namespace my_prot</span></div>
 <div class="ttc" id="aclasscomms_1_1Message_html"><div class="ttname"><a href="classcomms_1_1Message.html">comms::Message</a></div><div class="ttdoc">Main interface class for all the messages.</div><div class="ttdef"><b>Definition</b> Message.h:79</div></div>
-<div class="ttc" id="aclasscomms_1_1field_1_1BitmaskValue_html"><div class="ttname"><a href="classcomms_1_1field_1_1BitmaskValue.html">comms::field::BitmaskValue</a></div><div class="ttdoc">Bitmask value field.</div><div class="ttdef"><b>Definition</b> BitmaskValue.h:106</div></div>
+<div class="ttc" id="aclasscomms_1_1field_1_1BitmaskValue_html"><div class="ttname"><a href="classcomms_1_1field_1_1BitmaskValue.html">comms::field::BitmaskValue</a></div><div class="ttdoc">Bitmask value field.</div><div class="ttdef"><b>Definition</b> BitmaskValue.h:105</div></div>
 <div class="ttc" id="aclasscomms_1_1field_1_1IntValue_html"><div class="ttname"><a href="classcomms_1_1field_1_1IntValue.html">comms::field::IntValue</a></div><div class="ttdoc">Field that represent integral value.</div><div class="ttdef"><b>Definition</b> IntValue.h:76</div></div>
 </div><!-- fragment --><p> Just to refresh the reader's memory: the usage of COMMS_MSG_TRANSPORT_FIELDS_NAMES() macro for the interface definition will generate <b>transportField_version()</b> and <b>transportField_flags()</b> convenience member functions to access the stored <b>version</b> and <b>flags</b> fields, while usage of COMMS_BITMASK_BITS_SEQ() in the flags field definition will genereate <b>getBitValue_X()</b> and <b>setBitValue_X()</b> convenience member functions to get / set values of the bits (where X is one of the defined names: <b>bit0</b>, <b>bit1</b>, <b>bit2</b>, and <b>bit3</b>).</p>
 <p>Now, let's define the <b>bitfield</b> field, that splits two bytes to store version (in lower 12 bits) as well as extra flags (in upper 4 bits) </p><div class="fragment"><div class="line"><span class="keyword">namespace </span>my_prot</div>
@@ -174,8 +174,8 @@ $(function() {
 <div class="line"><span class="keyword">class </span>VersionAndFlagsLayer : <span class="keyword">public</span></div>
 <div class="line">    <a class="code hl_class" href="classcomms_1_1frame_1_1TransportValueLayer.html">comms::frame::TransportValueLayer</a>&lt;</div>
 <div class="line">        VersionAndFlagsField,   <span class="comment">// Used field that contains version and flags</span></div>
-<div class="line">        std::numeric_limit&lt;std::size_t&gt;::max(), </div>
-<div class="line">                             <span class="comment">// Index inside the field inside message&#39;s transportFields(), </span></div>
+<div class="line">        std::numeric_limit&lt;std::size_t&gt;::max(),</div>
+<div class="line">                             <span class="comment">// Index inside the field inside message&#39;s transportFields(),</span></div>
 <div class="line">                             <span class="comment">// irrelevant for this situation, because the interface splits</span></div>
 <div class="line">                             <span class="comment">// the information into two separate fields.</span></div>
 <div class="line"> </div>
@@ -190,7 +190,7 @@ $(function() {
 <div class="line"><span class="keyword">public</span>:</div>
 <div class="line">    <span class="comment">// Repeat types defined in the base class (not visible by default)</span></div>
 <div class="line">    <span class="keyword">using </span>Field = <span class="keyword">typename</span> Base::Field; <span class="comment">// same as VersionAndFlagsField</span></div>
-<div class="line">    </div>
+<div class="line"> </div>
 <div class="line">    <span class="comment">// Re-assign the field&#39;s value to available message object.</span></div>
 <div class="line">    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TMsg&gt;</div>
 <div class="line">    <span class="keywordtype">bool</span> reassignFieldValueToMsg(<span class="keyword">const</span> Field&amp; field, TMsg* msgPtr)</div>
@@ -202,7 +202,7 @@ $(function() {
 <div class="line">        msgPtr-&gt;transportField_version().value() = field.field_version().value();</div>
 <div class="line">        msgPtr-&gt;transportField_flags().value() = field.field_flags().value();</div>
 <div class="line">        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line">    }  </div>
+<div class="line">    }</div>
 <div class="line"> </div>
 <div class="line">    <span class="comment">// Update the transport field values to be written when message is serialized.</span></div>
 <div class="line">    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TMsg&gt;</div>
@@ -210,11 +210,11 @@ $(function() {
 <div class="line">    {</div>
 <div class="line">        field.field_version().value() = msg.transportField_version().value();</div>
 <div class="line">        field.field_flags().value() = msg.transportField_flags().value();</div>
-<div class="line">    }    </div>
+<div class="line">    }</div>
 <div class="line">};</div>
 <div class="line"> </div>
 <div class="line">} <span class="comment">// namespace my_prot</span></div>
-<div class="ttc" id="aclasscomms_1_1frame_1_1TransportValueLayer_html"><div class="ttname"><a href="classcomms_1_1frame_1_1TransportValueLayer.html">comms::frame::TransportValueLayer</a></div><div class="ttdoc">Protocol layer that reads a value from transport wrapping and reassigns it to appropriate &quot;extra tran...</div><div class="ttdef"><b>Definition</b> TransportValueLayer.h:64</div></div>
+<div class="ttc" id="aclasscomms_1_1frame_1_1TransportValueLayer_html"><div class="ttname"><a href="classcomms_1_1frame_1_1TransportValueLayer.html">comms::frame::TransportValueLayer</a></div><div class="ttdoc">Frame layer that reads a value from transport wrapping and reassigns it to appropriate &quot;extra transpo...</div><div class="ttdef"><b>Definition</b> TransportValueLayer.h:66</div></div>
 </div><!-- fragment --><p> The <a class="el" href="classcomms_1_1frame_1_1TransportValueLayer.html">comms::frame::TransportValueLayer</a> doesn't have any virtual functions and as the result not able to provide any polymorphic behavior. In order to be able to extend its default functionality there is a need to use <a href="https://en.wikipedia.org/wiki/Curiously_recurring_template_pattern">Curiously Recurring Template Pattern</a>. It is done by passing <a class="el" href="structcomms_1_1option_1_1def_1_1ExtendingClass.html">comms::option::def::ExtendingClass</a> extension option with the type of the layer class being defined to the <a class="el" href="classcomms_1_1frame_1_1TransportValueLayer.html">comms::frame::TransportValueLayer</a>.</p>
 <p>The extending class can customize the default behavior by overriding the listed below functions. They do not necessarily need to be <b>static</b>, accessing inner private state of the layer object is also acceptable. </p><ul>
 <li><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac4c4e7ddfbadca13b1fb358dfce0c25a">doReadField()</a> - Member function that is invoked to read field's value. </li>
@@ -227,7 +227,7 @@ $(function() {
 <div class="line">{</div>
 <div class="line"> </div>
 <div class="line"><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TMessage, <span class="keyword">typename</span> TAllMessages&gt;</div>
-<div class="line"><span class="keyword">struct </span>Frame1 : <span class="keyword">public</span> </div>
+<div class="line"><span class="keyword">struct </span>Frame1 : <span class="keyword">public</span></div>
 <div class="line">    <a class="code hl_class" href="classcomms_1_1frame_1_1MsgSizeLayer.html">comms::frame::MsgSizeLayer</a>&lt;                   <span class="comment">// SIZE</span></div>
 <div class="line">        common::field::IntValue&lt;FieldBase, std::uint16_t&gt;,</div>
 <div class="line">        comms::frame::MsgIdLayer&lt;                 <span class="comment">// ID</span></div>
@@ -245,7 +245,7 @@ $(function() {
 <div class="line">};</div>
 <div class="line"> </div>
 <div class="line">} <span class="comment">// namespace my_prot</span></div>
-<div class="ttc" id="aclasscomms_1_1frame_1_1MsgSizeLayer_html"><div class="ttname"><a href="classcomms_1_1frame_1_1MsgSizeLayer.html">comms::frame::MsgSizeLayer</a></div><div class="ttdoc">Protocol layer that uses size field as a prefix to all the subsequent data written by other (next) la...</div><div class="ttdef"><b>Definition</b> MsgSizeLayer.h:50</div></div>
+<div class="ttc" id="aclasscomms_1_1frame_1_1MsgSizeLayer_html"><div class="ttname"><a href="classcomms_1_1frame_1_1MsgSizeLayer.html">comms::frame::MsgSizeLayer</a></div><div class="ttdoc">Frame layer that uses size field as a prefix to all the subsequent data written by other (next) layer...</div><div class="ttdef"><b>Definition</b> MsgSizeLayer.h:50</div></div>
 </div><!-- fragment --><p> <b>NOTE</b>, that the common <a class="el" href="page_define_prot.html#page_define_prot_interface">Common Interface Class</a> had to split the <b>version</b> + <b>flags</b> bitfield into two separate fields, because in order to properly support protocol versioning the <b>COMMS</b> library requires a version to reside in the separate extra transport field index to which is passed to the interface definition using <a class="el" href="namespacecomms_1_1option.html#acf92f65dd3a31ac8276e2d8a4140d02a">comms::option::VersionInExtraTransportFields</a> option. Otherwise automatic presence of the version dependent optional fields could not be detected. </p>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->

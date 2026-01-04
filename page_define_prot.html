@@ -149,7 +149,7 @@ Common Interface Class</h1>
 <div class="line">{</div>
 <div class="line"> </div>
 <div class="line"><span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TOptions&gt;</div>
-<div class="line"><span class="keyword">using </span>Message = </div>
+<div class="line"><span class="keyword">using </span>Message =</div>
 <div class="line">    <a class="code hl_class" href="classcomms_1_1Message.html">comms::Message</a>&lt;</div>
 <div class="line">        <a class="code hl_typedef" href="namespacecomms_1_1option_1_1def.html#a606d8afcd788b9c39088709e9be2f546">comms::option::def::BigEndian</a>,</div>
 <div class="line">        <a class="code hl_struct" href="structcomms_1_1option_1_1def_1_1MsgIdType.html">comms::option::def::MsgIdType&lt;MsgId&gt;</a>,</div>
@@ -158,8 +158,8 @@ Common Interface Class</h1>
 <div class="line"> </div>
 <div class="line">} <span class="comment">// namespace my_protocol</span></div>
 <div class="ttc" id="aclasscomms_1_1Message_html"><div class="ttname"><a href="classcomms_1_1Message.html">comms::Message</a></div><div class="ttdoc">Main interface class for all the messages.</div><div class="ttdef"><b>Definition</b> Message.h:79</div></div>
-<div class="ttc" id="anamespacecomms_1_1option_1_1def_html_a606d8afcd788b9c39088709e9be2f546"><div class="ttname"><a href="namespacecomms_1_1option_1_1def.html#a606d8afcd788b9c39088709e9be2f546">comms::option::def::BigEndian</a></div><div class="ttdeci">Endian&lt; comms::traits::endian::Big &gt; BigEndian</div><div class="ttdoc">Alias option to Endian specifying Big endian.</div><div class="ttdef"><b>Definition</b> options.h:177</div></div>
-<div class="ttc" id="astructcomms_1_1option_1_1def_1_1MsgIdType_html"><div class="ttname"><a href="structcomms_1_1option_1_1def_1_1MsgIdType.html">comms::option::def::MsgIdType</a></div><div class="ttdoc">Option used to specify type of the ID.</div><div class="ttdef"><b>Definition</b> options.h:187</div></div>
+<div class="ttc" id="anamespacecomms_1_1option_1_1def_html_a606d8afcd788b9c39088709e9be2f546"><div class="ttname"><a href="namespacecomms_1_1option_1_1def.html#a606d8afcd788b9c39088709e9be2f546">comms::option::def::BigEndian</a></div><div class="ttdeci">Endian&lt; comms::traits::endian::Big &gt; BigEndian</div><div class="ttdoc">Alias option to Endian specifying Big endian.</div><div class="ttdef"><b>Definition</b> options.h:175</div></div>
+<div class="ttc" id="astructcomms_1_1option_1_1def_1_1MsgIdType_html"><div class="ttname"><a href="structcomms_1_1option_1_1def_1_1MsgIdType.html">comms::option::def::MsgIdType</a></div><div class="ttdoc">Option used to specify type of the ID.</div><div class="ttdef"><b>Definition</b> options.h:185</div></div>
 </div><!-- fragment --><p> The application, that is going to use protocol definition later, will use extra options to specify polymorphic behaviour it needs.</p>
 <h2><a class="anchor" id="page_define_prot_interface_extra_transport"></a>
 Extra Transport Values</h2>
@@ -169,7 +169,7 @@ Extra Transport Values</h2>
 <div class="line">{</div>
 <div class="line"> </div>
 <div class="line"><span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TOptions&gt;</div>
-<div class="line"><span class="keyword">class </span>MyMessage : <span class="keyword">public</span> </div>
+<div class="line"><span class="keyword">class </span>MyMessage : <span class="keyword">public</span></div>
 <div class="line">    <a class="code hl_class" href="classcomms_1_1Message.html">comms::Message</a>&lt;</div>
 <div class="line">        comms::option::def::BigEndian,</div>
 <div class="line">        comms::option::def::MsgIdType&lt;MsgId&gt;,</div>
@@ -209,7 +209,7 @@ Extra Transport Values</h2>
 <div class="line"> </div>
 <div class="line">} <span class="comment">// namespace my_protocol</span></div>
 <div class="ttc" id="aclasscomms_1_1Field_html"><div class="ttname"><a href="classcomms_1_1Field.html">comms::Field</a></div><div class="ttdoc">Base class to all the field classes.</div><div class="ttdef"><b>Definition</b> Field.h:33</div></div>
-<div class="ttc" id="aclasscomms_1_1field_1_1BitmaskValue_html"><div class="ttname"><a href="classcomms_1_1field_1_1BitmaskValue.html">comms::field::BitmaskValue</a></div><div class="ttdoc">Bitmask value field.</div><div class="ttdef"><b>Definition</b> BitmaskValue.h:106</div></div>
+<div class="ttc" id="aclasscomms_1_1field_1_1BitmaskValue_html"><div class="ttname"><a href="classcomms_1_1field_1_1BitmaskValue.html">comms::field::BitmaskValue</a></div><div class="ttdoc">Bitmask value field.</div><div class="ttdef"><b>Definition</b> BitmaskValue.h:105</div></div>
 <div class="ttc" id="aclasscomms_1_1field_1_1IntValue_html"><div class="ttname"><a href="classcomms_1_1field_1_1IntValue.html">comms::field::IntValue</a></div><div class="ttdoc">Field that represent integral value.</div><div class="ttdef"><b>Definition</b> IntValue.h:76</div></div>
 </div><!-- fragment --><p> Second, provide the defined tuple to message interface class using <a class="el" href="structcomms_1_1option_1_1def_1_1ExtraTransportFields.html">comms::option::def::ExtraTransportFields</a> option. </p><div class="fragment"><div class="line"><span class="keyword">namespace </span>my_protocol</div>
 <div class="line">{</div>
@@ -230,7 +230,7 @@ Extra Transport Values</h2>
 <div class="line">{</div>
 <div class="line"> </div>
 <div class="line"><span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TOptions&gt;</div>
-<div class="line"><span class="keyword">class </span>MyMessage : <span class="keyword">public</span> </div>
+<div class="line"><span class="keyword">class </span>MyMessage : <span class="keyword">public</span></div>
 <div class="line">    <a class="code hl_class" href="classcomms_1_1Message.html">comms::Message</a>&lt;</div>
 <div class="line">        comms::option::def::BigEndian,</div>
 <div class="line">        comms::option::def::MsgIdType&lt;MsgId&gt;,</div>
@@ -399,7 +399,7 @@ Message Implementation Class</h1>
 <div class="line">    <span class="keyword">using </span>field3 = ...</div>
 <div class="line"> </div>
 <div class="line">    <span class="comment">// bunding type</span></div>
-<div class="line">    <span class="keyword">using </span>All = </div>
+<div class="line">    <span class="keyword">using </span>All =</div>
 <div class="line">        std::tuple&lt;</div>
 <div class="line">            field1,</div>
 <div class="line">            field2,</div>
@@ -409,7 +409,7 @@ Message Implementation Class</h1>
 <div class="line"> </div>
 <div class="line"><span class="comment">// Definition of the message itself, described and explained later</span></div>
 <div class="line"><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TBase&gt;</div>
-<div class="line"><span class="keyword">class </span>Message1 : <span class="keyword">public</span> <a class="code hl_class" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>&lt;TBase, ...&gt; </div>
+<div class="line"><span class="keyword">class </span>Message1 : <span class="keyword">public</span> <a class="code hl_class" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>&lt;TBase, ...&gt;</div>
 <div class="line">{</div>
 <div class="line">    ...</div>
 <div class="line">};</div>
@@ -419,7 +419,7 @@ Message Implementation Class</h1>
 <div class="line">} <span class="comment">// namespace my_protocol</span></div>
 <div class="ttc" id="aclasscomms_1_1MessageBase_html"><div class="ttname"><a href="classcomms_1_1MessageBase.html">comms::MessageBase</a></div><div class="ttdoc">Base class for all the custom protocol messages.</div><div class="ttdef"><b>Definition</b> MessageBase.h:83</div></div>
 </div><!-- fragment --><p>The message definition class has to extend <a class="el" href="classcomms_1_1MessageBase.html">comms::MessageBase</a> and receive at least one template parameter, that is passed as first one to <a class="el" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>. </p><div class="fragment"><div class="line"><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TBase&gt;</div>
-<div class="line"><span class="keyword">class </span>Message1 : <a class="code hl_class" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>&lt;TBase, ...&gt; </div>
+<div class="line"><span class="keyword">class </span>Message1 : <a class="code hl_class" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>&lt;TBase, ...&gt;</div>
 <div class="line">{</div>
 <div class="line">    ...</div>
 <div class="line">};</div>
@@ -435,9 +435,9 @@ Message Implementation Class</h1>
 <p>For example </p><div class="fragment"><div class="line">...</div>
 <div class="line"> </div>
 <div class="line">template &lt;<span class="keyword">typename</span> TBase&gt;</div>
-<div class="line"><span class="keyword">class </span>Message1 : <span class="keyword">public</span> </div>
+<div class="line"><span class="keyword">class </span>Message1 : <span class="keyword">public</span></div>
 <div class="line">    <a class="code hl_class" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>&lt;</div>
-<div class="line">        TBase, </div>
+<div class="line">        TBase,</div>
 <div class="line">        comms::option::def::StaticNumIdImpl&lt;MsgId_Message1&gt;,</div>
 <div class="line">        comms::option::def::FieldsImpl&lt;Message1Fields::All&gt;,</div>
 <div class="line">        comms::option::def::MsgType&lt;Message1&lt;TBase&gt; &gt; <span class="comment">// type of the message being defined</span></div>
@@ -450,7 +450,7 @@ Message Implementation Class</h1>
 <div class="line"><span class="keyword">public</span>:</div>
 <div class="line">    <span class="comment">// Redefining the provided std::tuple of fields as internal type</span></div>
 <div class="line">    <span class="keyword">using </span>AllFields = ... <span class="comment">/* std::tuple of fields */</span>;</div>
-<div class="line">    </div>
+<div class="line"> </div>
 <div class="line">    <span class="comment">// Access the stored std::tuple of fields</span></div>
 <div class="line">    AllFields&amp; <a class="code hl_function" href="classcomms_1_1MessageBase.html#a79f98d3a3c61bf11d34c022f50f639c2">fields</a>()</div>
 <div class="line">    {</div>
@@ -633,14 +633,14 @@ Custom Read Functionality</h2>
 <div class="line"> </div>
 <div class="line"><span class="keyword">class </span>Message2Fields</div>
 <div class="line">{</div>
-<div class="line">    <span class="keyword">using </span>field1 =     </div>
+<div class="line">    <span class="keyword">using </span>field1 =</div>
 <div class="line">        <a class="code hl_class" href="classcomms_1_1field_1_1BitmaskValue.html">comms::field::BitmaskValue</a>&lt;</div>
-<div class="line">            MyFieldBase, </div>
+<div class="line">            MyFieldBase,</div>
 <div class="line">            <a class="code hl_struct" href="structcomms_1_1option_1_1def_1_1FixedLength.html">comms::option::def::FixedLength&lt;1&gt;</a>,</div>
-<div class="line">            <a class="code hl_struct" href="structcomms_1_1option_1_1def_1_1ContentsValidator.html">comms::option::def::BitmaskReservedBits&lt;0xfe, 0&gt;</a> </div>
+<div class="line">            <a class="code hl_struct" href="structcomms_1_1option_1_1def_1_1ContentsValidator.html">comms::option::def::BitmaskReservedBits&lt;0xfe, 0&gt;</a></div>
 <div class="line">        &gt;;</div>
 <div class="line"> </div>
-<div class="line">    <span class="keyword">using </span>field2 = </div>
+<div class="line">    <span class="keyword">using </span>field2 =</div>
 <div class="line">        <a class="code hl_class" href="classcomms_1_1field_1_1Optional.html">comms::field::Optional</a>&lt;</div>
 <div class="line">            <a class="code hl_class" href="classcomms_1_1field_1_1IntValue.html">comms::field::IntValue&lt;MyFieldBase, std::uint16_t&gt;</a>,</div>
 <div class="line">            <a class="code hl_struct" href="structcomms_1_1option_1_1def_1_1DefaultValueInitialiser.html">comms::option::def::MissingByDefault</a></div>
@@ -656,24 +656,24 @@ Custom Read Functionality</h2>
 <div class="line"><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TBase&gt;</div>
 <div class="line"><span class="keyword">class </span>Message2 : <span class="keyword">public</span></div>
 <div class="line">    <a class="code hl_class" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>&lt;</div>
-<div class="line">        TBase, </div>
-<div class="line">        comms::option::def::StaticNumIdImpl&lt;MsgId_Message2&gt;, </div>
+<div class="line">        TBase,</div>
+<div class="line">        comms::option::def::StaticNumIdImpl&lt;MsgId_Message2&gt;,</div>
 <div class="line">        comms::option::def::FieldsImpl&lt;Message2Fields::All&gt;,</div>
 <div class="line">        comms::option::def::MsgType&lt;Message2&lt;TBase&gt; &gt;</div>
 <div class="line">    &gt;</div>
 <div class="line">{</div>
 <div class="line">    <span class="comment">// Redefinition of the base class as inner Base type, required</span></div>
 <div class="line">    <span class="comment">// by COMMS_MSG_FIELDS_NAMES() macro.</span></div>
-<div class="line">    <span class="keyword">using </span>Base = </div>
+<div class="line">    <span class="keyword">using </span>Base =</div>
 <div class="line">        <a class="code hl_class" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>&lt;</div>
-<div class="line">            TBase, </div>
-<div class="line">            <a class="code hl_struct" href="structcomms_1_1option_1_1def_1_1StaticNumIdImpl.html">comms::option::def::StaticNumIdImpl&lt;MsgId_Message2&gt;</a>, </div>
+<div class="line">            TBase,</div>
+<div class="line">            <a class="code hl_struct" href="structcomms_1_1option_1_1def_1_1StaticNumIdImpl.html">comms::option::def::StaticNumIdImpl&lt;MsgId_Message2&gt;</a>,</div>
 <div class="line">            <a class="code hl_struct" href="structcomms_1_1option_1_1def_1_1FieldsImpl.html">comms::option::def::FieldsImpl&lt;Message2Fields::All&gt;</a>,</div>
 <div class="line">            <a class="code hl_struct" href="structcomms_1_1option_1_1def_1_1MsgType.html">comms::option::def::MsgType&lt;Message2&lt;TBase&gt;</a> &gt;</div>
 <div class="line">        &gt;;</div>
 <div class="line"><span class="keyword">public</span>:</div>
 <div class="line">    COMMS_MSG_FIELDS_NAMES(flags, data);</div>
-<div class="line">    </div>
+<div class="line"> </div>
 <div class="line">    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TIter&gt;</div>
 <div class="line">    <a class="code hl_enumeration" href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1">comms::ErrorStatus</a> doRead(TIter&amp; iter, std::size_t len)</div>
 <div class="line">    {</div>
@@ -692,7 +692,7 @@ Custom Read Functionality</h2>
 <div class="line">        <span class="keywordflow">else</span> {</div>
 <div class="line">            field_data().setMissing();</div>
 <div class="line">        }</div>
-<div class="line">    </div>
+<div class="line"> </div>
 <div class="line">        <span class="comment">// Read the rest of the fields</span></div>
 <div class="line">        <span class="keywordflow">return</span> Base::template doReadFrom&lt;FieldIdx_data&gt;(iter, len);</div>
 <div class="line">    }</div>
@@ -700,12 +700,12 @@ Custom Read Functionality</h2>
 <div class="ttc" id="aclasscomms_1_1field_1_1Optional_html"><div class="ttname"><a href="classcomms_1_1field_1_1Optional.html">comms::field::Optional</a></div><div class="ttdoc">Adaptor class to any other field, that makes the field optional.</div><div class="ttdef"><b>Definition</b> Optional.h:49</div></div>
 <div class="ttc" id="anamespacecomms_html_a0a259a03d68bce98b4a129fb34aaa2e1a505a83f220c02df2f85c3810cd9ceb38"><div class="ttname"><a href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1a505a83f220c02df2f85c3810cd9ceb38">comms::ErrorStatus::Success</a></div><div class="ttdeci">@ Success</div><div class="ttdoc">Used to indicate successful outcome of the operation.</div></div>
 <div class="ttc" id="anamespacecomms_html_a338ec4710b2857c6405b293abd4a6b73"><div class="ttname"><a href="namespacecomms.html#a338ec4710b2857c6405b293abd4a6b73">comms::toMessageBase</a></div><div class="ttdeci">MessageBase&lt; TMessage, TOptions... &gt; &amp; toMessageBase(MessageBase&lt; TMessage, TOptions... &gt; &amp;msg)</div><div class="ttdoc">Upcast type of the message object to comms::MessageBase in order to have access to its internal types...</div><div class="ttdef"><b>Definition</b> MessageBase.h:885</div></div>
-<div class="ttc" id="astructcomms_1_1option_1_1def_1_1ContentsValidator_html"><div class="ttname"><a href="structcomms_1_1option_1_1def_1_1ContentsValidator.html">comms::option::def::ContentsValidator</a></div><div class="ttdoc">Option that specifies custom validation class.</div><div class="ttdef"><b>Definition</b> options.h:662</div></div>
-<div class="ttc" id="astructcomms_1_1option_1_1def_1_1DefaultValueInitialiser_html"><div class="ttname"><a href="structcomms_1_1option_1_1def_1_1DefaultValueInitialiser.html">comms::option::def::DefaultValueInitialiser</a></div><div class="ttdoc">Option that specifies default initialisation class.</div><div class="ttdef"><b>Definition</b> options.h:616</div></div>
-<div class="ttc" id="astructcomms_1_1option_1_1def_1_1FieldsImpl_html"><div class="ttname"><a href="structcomms_1_1option_1_1def_1_1FieldsImpl.html">comms::option::def::FieldsImpl</a></div><div class="ttdoc">Option used to specify fields of the message and force implementation of default read,...</div><div class="ttdef"><b>Definition</b> options.h:234</div></div>
-<div class="ttc" id="astructcomms_1_1option_1_1def_1_1FixedLength_html"><div class="ttname"><a href="structcomms_1_1option_1_1def_1_1FixedLength.html">comms::option::def::FixedLength</a></div><div class="ttdoc">Option used to specify number of bytes that is used for field serialisation.</div><div class="ttdef"><b>Definition</b> options.h:280</div></div>
-<div class="ttc" id="astructcomms_1_1option_1_1def_1_1MsgType_html"><div class="ttname"><a href="structcomms_1_1option_1_1def_1_1MsgType.html">comms::option::def::MsgType</a></div><div class="ttdoc">Option used to specify actual type of the message.</div><div class="ttdef"><b>Definition</b> options.h:202</div></div>
-<div class="ttc" id="astructcomms_1_1option_1_1def_1_1StaticNumIdImpl_html"><div class="ttname"><a href="structcomms_1_1option_1_1def_1_1StaticNumIdImpl.html">comms::option::def::StaticNumIdImpl</a></div><div class="ttdoc">Option used to specify numeric ID of the message.</div><div class="ttdef"><b>Definition</b> options.h:193</div></div>
+<div class="ttc" id="astructcomms_1_1option_1_1def_1_1ContentsValidator_html"><div class="ttname"><a href="structcomms_1_1option_1_1def_1_1ContentsValidator.html">comms::option::def::ContentsValidator</a></div><div class="ttdoc">Option that specifies custom validation class.</div><div class="ttdef"><b>Definition</b> options.h:660</div></div>
+<div class="ttc" id="astructcomms_1_1option_1_1def_1_1DefaultValueInitialiser_html"><div class="ttname"><a href="structcomms_1_1option_1_1def_1_1DefaultValueInitialiser.html">comms::option::def::DefaultValueInitialiser</a></div><div class="ttdoc">Option that specifies default initialisation class.</div><div class="ttdef"><b>Definition</b> options.h:614</div></div>
+<div class="ttc" id="astructcomms_1_1option_1_1def_1_1FieldsImpl_html"><div class="ttname"><a href="structcomms_1_1option_1_1def_1_1FieldsImpl.html">comms::option::def::FieldsImpl</a></div><div class="ttdoc">Option used to specify fields of the message and force implementation of default read,...</div><div class="ttdef"><b>Definition</b> options.h:232</div></div>
+<div class="ttc" id="astructcomms_1_1option_1_1def_1_1FixedLength_html"><div class="ttname"><a href="structcomms_1_1option_1_1def_1_1FixedLength.html">comms::option::def::FixedLength</a></div><div class="ttdoc">Option used to specify number of bytes that is used for field serialisation.</div><div class="ttdef"><b>Definition</b> options.h:278</div></div>
+<div class="ttc" id="astructcomms_1_1option_1_1def_1_1MsgType_html"><div class="ttname"><a href="structcomms_1_1option_1_1def_1_1MsgType.html">comms::option::def::MsgType</a></div><div class="ttdoc">Option used to specify actual type of the message.</div><div class="ttdef"><b>Definition</b> options.h:200</div></div>
+<div class="ttc" id="astructcomms_1_1option_1_1def_1_1StaticNumIdImpl_html"><div class="ttname"><a href="structcomms_1_1option_1_1def_1_1StaticNumIdImpl.html">comms::option::def::StaticNumIdImpl</a></div><div class="ttdoc">Option used to specify numeric ID of the message.</div><div class="ttdef"><b>Definition</b> options.h:191</div></div>
 </div><!-- fragment --><p> Please <b>note</b>, that due to the fact that defined message class is a template one, the member functions defined in <a class="el" href="classcomms_1_1MessageBase.html">comms::MessageBase</a> are not accessible directly, there is a need to specify the base class scope. If there is no inner <b>Base</b> type defined in the class scope (required to support clang and earlier versions of gcc), it is possible to use <a class="el" href="namespacecomms.html#a338ec4710b2857c6405b293abd4a6b73">comms::toMessageBase()</a> function to detect it.</p>
 <p>Also <b>note</b>, that <a class="el" href="classcomms_1_1MessageBase.html" title="Base class for all the custom protocol messages.">comms::MessageBase</a> provides the following member functions in order to allow read of the selected fields. </p><ul>
 <li><a class="el" href="classcomms_1_1MessageBase.html#a1370aa1f188ead8dee2091cffb691c65">comms::MessageBase::doReadFrom()</a> </li>
@@ -728,7 +728,7 @@ Custom Refresh Functionality</h2>
 <div class="line">    <span class="keyword">using </span>Base = <a class="code hl_class" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>&lt;... <span class="comment">/* options here */</span>&gt;;</div>
 <div class="line"><span class="keyword">public</span>:</div>
 <div class="line">    COMMS_MSG_FIELDS_NAMES(flags, data);</div>
-<div class="line">    </div>
+<div class="line"> </div>
 <div class="line">    <span class="keywordtype">bool</span> doRefresh()</div>
 <div class="line">    {</div>
 <div class="line">        <span class="keyword">auto</span> expectedDataMode = <a class="code hl_enumvalue" href="namespacecomms_1_1field.html#ab1a00acfb597ac892cc9d5a73740ad9ea2aee0be2678ee90fd327cc186826438e">comms::field::OptionalMode::Missing</a>;</div>
@@ -755,9 +755,9 @@ Custom Refresh Functionality</h2>
 </div><!-- fragment --><p> In order to support polymorphic refresh functionality when required (see <a class="el" href="page_use_prot.html#page_use_prot_interface_refresh">Keeping Message Contents in a Consistent State</a>), the actual message class implementation must also pass <a class="el" href="structcomms_1_1option_1_1def_1_1HasCustomRefresh.html">comms::option::def::HasCustomRefresh</a> option to <a class="el" href="classcomms_1_1MessageBase.html">comms::MessageBase</a> class. Failure to do so <b>may</b> result in missing implementation of <a class="el" href="classcomms_1_1MessageBase.html#a49b9cea8e73c2f592ffd55fd274893ba">comms::MessageBase::refreshImpl()</a>. In this case, the default implementation of <a class="el" href="classcomms_1_1Message.html#af39437bde1292832507e97885fee114f">comms::Message::refreshImpl()</a> will be used instead, always returning <b>false</b> (reporting that message fields weren't updated) without proper execution of refresh functionality. </p><div class="fragment"><div class="line"><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TBase&gt;</div>
 <div class="line"><span class="keyword">class </span>Message2 : <span class="keyword">public</span></div>
 <div class="line">    <a class="code hl_class" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>&lt;</div>
-<div class="line">        TBase, </div>
-<div class="line">        comms::option::def::StaticNumIdImpl&lt;MyMsgId_Message2&gt;, </div>
-<div class="line">        comms::option::def::MsgType&lt;Message2&lt;TMessage&gt; &gt;, </div>
+<div class="line">        TBase,</div>
+<div class="line">        comms::option::def::StaticNumIdImpl&lt;MyMsgId_Message2&gt;,</div>
+<div class="line">        comms::option::def::MsgType&lt;Message2&lt;TMessage&gt; &gt;,</div>
 <div class="line">        comms::option::def::FieldsImpl&lt;Message2Fields&gt; ,</div>
 <div class="line">        comms::option::def::HasCustomRefresh <span class="comment">// Support polymorphic refresh when needed</span></div>
 <div class="line">    &gt;</div>
@@ -765,7 +765,7 @@ Custom Refresh Functionality</h2>
 <div class="line">    <span class="keyword">using </span>Base = <a class="code hl_class" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>&lt;... <span class="comment">/* options here */</span>&gt;;</div>
 <div class="line"><span class="keyword">public</span>:</div>
 <div class="line">    COMMS_MSG_FIELDS_NAMES(flags, data);</div>
-<div class="line">    </div>
+<div class="line"> </div>
 <div class="line">    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TIter&gt;</div>
 <div class="line">    <a class="code hl_enumeration" href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1">comms::ErrorStatus</a> doRead(TIter&amp; iter, std::size_t len)</div>
 <div class="line">    {</div>
@@ -785,11 +785,11 @@ Custom Write Functionality</h2>
 <div class="line">    <span class="keyword">using </span>Base = <a class="code hl_class" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>&lt;...&gt;;</div>
 <div class="line"><span class="keyword">public</span>:</div>
 <div class="line">    <a class="code hl_define" href="classcomms_1_1MessageBase.html#a2c70987da383935a4cf0ceb5228f497a">COMMS_MSG_FIELDS_NAMES</a>(...);</div>
-<div class="line">    </div>
+<div class="line"> </div>
 <div class="line">    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TIter&gt;</div>
 <div class="line">    <a class="code hl_enumeration" href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1">comms::ErrorStatus</a> <a class="code hl_function" href="classcomms_1_1MessageBase.html#a79e5ec00e39ff64c5f9208813f270468">doWrite</a>(TIter&amp; iter, std::size_t len)<span class="keyword"> const</span></div>
 <div class="line"><span class="keyword">    </span>{</div>
-<div class="line">        ... </div>
+<div class="line">        ...</div>
 <div class="line">    }</div>
 <div class="line">};</div>
 <div class="ttc" id="aclasscomms_1_1MessageBase_html_a2c70987da383935a4cf0ceb5228f497a"><div class="ttname"><a href="classcomms_1_1MessageBase.html#a2c70987da383935a4cf0ceb5228f497a">comms::MessageBase::COMMS_MSG_FIELDS_NAMES</a></div><div class="ttdeci">#define COMMS_MSG_FIELDS_NAMES(...)</div><div class="ttdoc">Provide names for message fields.</div><div class="ttdef"><b>Definition</b> MessageBase.h:1072</div></div>
@@ -809,7 +809,7 @@ Custom Length Calculation</h2>
 <div class="line"><span class="keyword">public</span>:</div>
 <div class="line">    std::size_t <a class="code hl_function" href="classcomms_1_1MessageBase.html#a6d36881b8fea2fa53cc8e17a1e82df27">doLength</a>()<span class="keyword"> const</span></div>
 <div class="line"><span class="keyword">    </span>{</div>
-<div class="line">        ... </div>
+<div class="line">        ...</div>
 <div class="line">    }</div>
 <div class="line">};</div>
 </div><!-- fragment --><p> <b>Note</b>, that <a class="el" href="classcomms_1_1MessageBase.html" title="Base class for all the custom protocol messages.">comms::MessageBase</a> provides the following member functions in order to allow length calculation of the selected fields. </p><ul>
@@ -833,7 +833,7 @@ Custom Validity Check</h2>
 <div class="line"><span class="keyword">    </span>{</div>
 <div class="line">        <span class="comment">// Get type of the base class</span></div>
 <div class="line">        <span class="keyword">using </span>Base = <span class="keyword">typename</span> std::decay&lt;<span class="keyword">decltype</span>(<a class="code hl_function" href="namespacecomms.html#a338ec4710b2857c6405b293abd4a6b73">comms::toMessageBase</a>(*<span class="keyword">this</span>))&gt;::type;</div>
-<div class="line">        </div>
+<div class="line"> </div>
 <div class="line">        <span class="comment">// Check that all fields are valid by themselves</span></div>
 <div class="line">        <span class="keywordflow">if</span> (!Base::doValid()) {</div>
 <div class="line">            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
@@ -855,7 +855,7 @@ Reporting Message Name</h2>
 <div class="line">    }</div>
 <div class="line">};</div>
 </div><!-- fragment --><p> In order to support <a class="el" href="page_use_prot.html#page_use_prot_interface_name">Polymorphic Message Name Retrieval</a> there is a need to pass <a class="el" href="structcomms_1_1option_1_1def_1_1HasName.html">comms::option::def::HasName</a> option to <a class="el" href="classcomms_1_1MessageBase.html">comms::MessageBase</a> to notify the latter about existence of <b>doName()</b> member function. </p><div class="fragment"><div class="line"><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TBase&gt;</div>
-<div class="line"><span class="keyword">class </span>SomeMessage : <span class="keyword">public</span> </div>
+<div class="line"><span class="keyword">class </span>SomeMessage : <span class="keyword">public</span></div>
 <div class="line">    <a class="code hl_class" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>&lt;</div>
 <div class="line">        ...,</div>
 <div class="line">        comms::option::def::HasName</div>
@@ -876,13 +876,13 @@ Protocol Version Support</h2>
 <div class="line">{</div>
 <div class="line"><span class="keyword">public</span>:</div>
 <div class="line">    ...</div>
-<div class="line">    </div>
+<div class="line"> </div>
 <div class="line">    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TIter&gt;</div>
 <div class="line">    <a class="code hl_enumeration" href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1">comms::ErrorStatus</a> doRead(TIter&amp; iter, std::size_t len)</div>
 <div class="line">    {</div>
 <div class="line">        <span class="comment">// Get type of the base class</span></div>
 <div class="line">        <span class="keyword">using </span>Base = <span class="keyword">typename</span> std::decay&lt;<span class="keyword">decltype</span>(<a class="code hl_function" href="namespacecomms.html#a338ec4710b2857c6405b293abd4a6b73">comms::toMessageBase</a>(*<span class="keyword">this</span>))&gt;::type;</div>
-<div class="line">        </div>
+<div class="line"> </div>
 <div class="line">        <span class="comment">// Update version of the fields</span></div>
 <div class="line">        Base::doFieldsVersionUpdate();</div>
 <div class="line"> </div>
@@ -896,7 +896,7 @@ Protocol Version Support</h2>
 <div class="line">{</div>
 <div class="line"><span class="keyword">public</span>:</div>
 <div class="line">    ...</div>
-<div class="line">    </div>
+<div class="line"> </div>
 <div class="line">    <span class="keywordtype">bool</span> doRefresh()</div>
 <div class="line">    {</div>
 <div class="line">        <span class="comment">// Get type of the base class</span></div>
@@ -935,7 +935,7 @@ Aliases to Field Names Inside Message Definition</h2>
 <div class="line"> </div>
 <div class="line">    <span class="comment">// Alias to the new type</span></div>
 <div class="line">    <span class="keyword">using </span>Field_value3 = Field_newValue3;</div>
-<div class="line">    </div>
+<div class="line"> </div>
 <div class="line">    <span class="comment">// Access to &quot;newValue3&quot; via &quot;value3&quot; name</span></div>
 <div class="line">    <span class="keyword">auto</span> field_value3() -&gt; <span class="keyword">decltype</span>(field_newValue3())</div>
 <div class="line">    {</div>
@@ -968,7 +968,7 @@ Aliases to Field Names Inside Message Definition</h2>
 <div class="line"> </div>
 <div class="line">    <span class="comment">// Alias to the member field</span></div>
 <div class="line">    <span class="keyword">using </span>Field_value3 = <span class="keyword">typename</span> Field_newValue3::Field_member1;</div>
-<div class="line">    </div>
+<div class="line"> </div>
 <div class="line">    <span class="comment">// Access to &quot;newValue3.member1&quot; via &quot;value3&quot; name</span></div>
 <div class="line">    <span class="keyword">auto</span> field_value3() -&gt; <span class="keyword">decltype</span>(field_newValue3().field_member1())</div>
 <div class="line">    {</div>
@@ -1010,7 +1010,7 @@ Aliases to Extra Transport Field Names Inside Interface</h2>
 <div class="line">    <span class="keyword">using </span>Base = <a class="code hl_class" href="classcomms_1_1Message.html">comms::Message</a>&lt;...&gt;;</div>
 <div class="line"><span class="keyword">public</span>:</div>
 <div class="line">    <a class="code hl_define" href="classcomms_1_1Message.html#a00912bb201d47afbb0c3e51fff95b338">COMMS_MSG_TRANSPORT_FIELDS_NAMES</a>(version, flags);</div>
-<div class="line">    <a class="code hl_define" href="classcomms_1_1Message.html#adfa416afa2a8a77af9c46b42d3034f3e">COMMS_MSG_TRANSPORT_FIELD_ALIAS</a>(otherFlagsName, flags);    </div>
+<div class="line">    <a class="code hl_define" href="classcomms_1_1Message.html#adfa416afa2a8a77af9c46b42d3034f3e">COMMS_MSG_TRANSPORT_FIELD_ALIAS</a>(otherFlagsName, flags);</div>
 <div class="line">};</div>
 <div class="ttc" id="aclasscomms_1_1Message_html_adfa416afa2a8a77af9c46b42d3034f3e"><div class="ttname"><a href="classcomms_1_1Message.html#adfa416afa2a8a77af9c46b42d3034f3e">comms::Message::COMMS_MSG_TRANSPORT_FIELD_ALIAS</a></div><div class="ttdeci">#define COMMS_MSG_TRANSPORT_FIELD_ALIAS(f_,...)</div><div class="ttdoc">Generate convinience alias access member functions for extra member transport fields.</div><div class="ttdef"><b>Definition</b> Message.h:844</div></div>
 </div><!-- fragment --><h1><a class="anchor" id="page_define_prot_lenth_verification"></a>
@@ -1058,7 +1058,7 @@ Application Specific Customisation</h1>
 <div class="line">        };</div>
 <div class="line">    };</div>
 <div class="line">};</div>
-<div class="ttc" id="astructcomms_1_1option_1_1app_1_1EmptyOption_html"><div class="ttname"><a href="structcomms_1_1option_1_1app_1_1EmptyOption.html">comms::option::app::EmptyOption</a></div><div class="ttdoc">No-op option, doesn't have any effect.</div><div class="ttdef"><b>Definition</b> options.h:1271</div></div>
+<div class="ttc" id="astructcomms_1_1option_1_1app_1_1EmptyOption_html"><div class="ttname"><a href="structcomms_1_1option_1_1app_1_1EmptyOption.html">comms::option::app::EmptyOption</a></div><div class="ttdoc">No-op option, doesn't have any effect.</div><div class="ttdef"><b>Definition</b> options.h:1282</div></div>
 </div><!-- fragment --><p> <b>NOTE</b>, that inner structure of <b>DefaultOptions</b> in not important, but it is recommended to resemble the full scope of fields, options for which are being prepared. Then the message definition need to be changed to receive and use extra options struct. </p><div class="fragment"><div class="line"><span class="preprocessor">#pragma once</span></div>
 <div class="line"><span class="preprocessor">#include &quot;<a class="code" href="comms_8h.html">comms/comms.h</a>&quot;</span></div>
 <div class="line"> </div>
@@ -1076,14 +1076,14 @@ Application Specific Customisation</h1>
 <div class="line">{</div>
 <div class="line">    <span class="keyword">using </span>field1 = ...;</div>
 <div class="line">    <span class="keyword">using </span>field2 = ...</div>
-<div class="line">    <span class="keyword">using </span>field3 = </div>
+<div class="line">    <span class="keyword">using </span>field3 =</div>
 <div class="line">        <a class="code hl_class" href="classcomms_1_1field_1_1String.html">comms::field::String</a>&lt;</div>
 <div class="line">            MyFieldBase,</div>
-<div class="line">            <span class="keyword">typename</span> TOpt::message::Message1Fields::field3 <span class="comment">// Extra option(s) </span></div>
+<div class="line">            <span class="keyword">typename</span> TOpt::message::Message1Fields::field3 <span class="comment">// Extra option(s)</span></div>
 <div class="line">        &gt;</div>
 <div class="line"> </div>
 <div class="line">    <span class="comment">// bunding type</span></div>
-<div class="line">    <span class="keyword">using </span>All = </div>
+<div class="line">    <span class="keyword">using </span>All =</div>
 <div class="line">        std::tuple&lt;</div>
 <div class="line">            field1,</div>
 <div class="line">            field2,</div>
@@ -1093,12 +1093,12 @@ Application Specific Customisation</h1>
 <div class="line"> </div>
 <div class="line"><span class="comment">// Definition of the message itself, described and explained later</span></div>
 <div class="line"><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TBase, <span class="keyword">typename</span> TOpt = DefaultOptions&gt;</div>
-<div class="line"><span class="keyword">class </span>Message1 : <span class="keyword">public</span> </div>
+<div class="line"><span class="keyword">class </span>Message1 : <span class="keyword">public</span></div>
 <div class="line">    <a class="code hl_class" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>&lt;</div>
-<div class="line">        TBase, </div>
+<div class="line">        TBase,</div>
 <div class="line">        comms::option::def::StaticNumIdImpl&lt;MsgId_Message1&gt;,</div>
 <div class="line">        comms::option::def::FieldsImpl&lt;Message1Fields&lt;TOpt&gt;::All&gt;,</div>
-<div class="line">        comms::option::def::MsgType&lt;Message1&lt;TBase, TOpt&gt; &gt; </div>
+<div class="line">        comms::option::def::MsgType&lt;Message1&lt;TBase, TOpt&gt; &gt;</div>
 <div class="line">    &gt;</div>
 <div class="line">{</div>
 <div class="line">    ...</div>
@@ -1110,7 +1110,7 @@ Application Specific Customisation</h1>
 <div class="ttc" id="aclasscomms_1_1field_1_1String_html"><div class="ttname"><a href="classcomms_1_1field_1_1String.html">comms::field::String</a></div><div class="ttdoc">Field that represents a string.</div><div class="ttdef"><b>Definition</b> String.h:161</div></div>
 </div><!-- fragment --><p> It gives opportunity to the application to define its own single structure of options for all the messages by extending the provided <b>DefaultOptions</b> and overriding selected number inner types with its own extension options.</p>
 <p><b>NOTE</b>, that allowing additional customisation for fields like <b>list</b> (<a class="el" href="classcomms_1_1field_1_1ArrayList.html">comms::field::ArrayList</a>) and <b>string</b> (<a class="el" href="classcomms_1_1field_1_1String.html">comms::field::String</a>) is a <b>must have</b> feature to allow usage of the same protocol definition in bare-metal applications. However, it would be wise to allow extra customisation for <b>all</b> the used fields, even for ones like <b>integral values</b> (<a class="el" href="classcomms_1_1field_1_1IntValue.html">comms::field::IntValue</a>) or <b>enum</b> (<a class="el" href="classcomms_1_1field_1_1IntValue.html">comms::field::IntValue</a>). The client application developer may want to change the default value of some field, maybe even add or change (override) provided ranges of valid values, force failing of read operation on invalid values, etc... <b>NOTE</b>, that when allowing such customisation of fields, make sure that passed options are listed before the default ones </p><div class="fragment"><div class="line"><span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TExtraOpts&gt;</div>
-<div class="line"><span class="keyword">using </span>MyField = </div>
+<div class="line"><span class="keyword">using </span>MyField =</div>
 <div class="line">    <a class="code hl_class" href="classcomms_1_1field_1_1IntValue.html">comms::field::IntValue</a>&lt;</div>
 <div class="line">        MyFieldBase,</div>
 <div class="line">        std::uint16_t,</div>
@@ -1118,7 +1118,7 @@ Application Specific Customisation</h1>
 <div class="line">        <a class="code hl_struct" href="structcomms_1_1option_1_1def_1_1DefaultValueInitialiser.html">comms::option::def::DefaultNumValue&lt;10&gt;</a>, <span class="comment">// default value</span></div>
 <div class="line">        <a class="code hl_struct" href="structcomms_1_1option_1_1def_1_1ValidNumValueRange.html">comms::option::def::ValidNumValueRange&lt;10, 20&gt;</a> <span class="comment">// default range of valid values</span></div>
 <div class="line">    &gt;;</div>
-<div class="ttc" id="astructcomms_1_1option_1_1def_1_1ValidNumValueRange_html"><div class="ttname"><a href="structcomms_1_1option_1_1def_1_1ValidNumValueRange.html">comms::option::def::ValidNumValueRange</a></div><div class="ttdoc">Provide range of valid numeric values.</div><div class="ttdef"><b>Definition</b> options.h:956</div></div>
+<div class="ttc" id="astructcomms_1_1option_1_1def_1_1ValidNumValueRange_html"><div class="ttname"><a href="structcomms_1_1option_1_1def_1_1ValidNumValueRange.html">comms::option::def::ValidNumValueRange</a></div><div class="ttdoc">Provide range of valid numeric values.</div><div class="ttdef"><b>Definition</b> options.h:954</div></div>
 </div><!-- fragment --><p> This is because earlier used options take priority over ones used later.</p>
 <p>Depending on the protocol there may be a need to provide additional customisation for messages themselves. For example, when most messages are bi-directional (which will require both read and write operation for every message) except a only a few, that go only one direction (from client to server or the opposite). In this case the generated code will contain implementation for both polymorphic read (<a class="el" href="classcomms_1_1MessageBase.html#a53bf76bcd33967e6fc543480c1643114">comms::MessageBase::readImpl()</a>) and write (<a class="el" href="classcomms_1_1MessageBase.html#a7b58412054c729f562ed1d99fda27fbf">comms::MessageBase::writeImpl()</a>). For uni-directional messages some of these function may be redundant, which unnecessary increases the binary size. It may become a problem for bare-metal platforms with limited amount of ROM space. The <b>COMMS</b> library provides options that may suppress automatic generation of some virtual functions by the <b><a class="el" href="classcomms_1_1MessageBase.html" title="Base class for all the custom protocol messages.">comms::MessageBase</a></b>. The available options are: </p><ul>
 <li><a class="el" href="structcomms_1_1option_1_1app_1_1NoReadImpl.html">comms::option::app::NoReadImpl</a> </li>
@@ -1143,13 +1143,13 @@ Application Specific Customisation</h1>
 <div class="line">{</div>
 <div class="line"> </div>
 <div class="line"><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TBase, <span class="keyword">typename</span> TOpt = DefaultOptions&gt;</div>
-<div class="line"><span class="keyword">class </span>Message1 : <span class="keyword">public</span> </div>
+<div class="line"><span class="keyword">class </span>Message1 : <span class="keyword">public</span></div>
 <div class="line">    <a class="code hl_class" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>&lt;</div>
-<div class="line">        TBase, </div>
+<div class="line">        TBase,</div>
 <div class="line">        comms::option::def::StaticNumIdImpl&lt;MsgId_Message1&gt;,</div>
 <div class="line">        comms::option::def::FieldsImpl&lt;Message1Fields&lt;TOpt&gt;::All&gt;,</div>
 <div class="line">        comms::option::def::MsgType&lt;Message1&lt;TBase, TOpt&gt; &gt;,</div>
-<div class="line">        typename TOpt::message::Message1 <span class="comment">// Extra options </span></div>
+<div class="line">        typename TOpt::message::Message1 <span class="comment">// Extra options</span></div>
 <div class="line">    &gt;</div>
 <div class="line">{</div>
 <div class="line">    ...</div>

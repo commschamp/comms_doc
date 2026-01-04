@@ -110,7 +110,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="keyword">class </span>MessageImplFieldsContainer;</div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TAllFields&gt;</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="keyword">class </span>MessageImplFieldsContainer&lt;<a class="code hl_namespace" href="namespacestd.html">std</a>::tuple&lt;TAllFields...&gt; &gt;    </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="keyword">class </span>MessageImplFieldsContainer&lt;<a class="code hl_namespace" href="namespacestd.html">std</a>::tuple&lt;TAllFields...&gt; &gt;</div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>{</div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="keyword">using </span>AllFields = std::tuple&lt;TAllFields...&gt;;</div>
@@ -133,7 +133,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> doFieldsHaveNonDefaultRefresh()</div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    {</div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        <span class="keywordflow">return</span> comms::field::basic::CommonFuncs::AnyFieldHasNonDefaultRefreshBoolType&lt;TAllFields...&gt;::value;</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    }    </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    }</div>
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
 <div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TIter&gt;</div>
 <div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <a class="code hl_enumeration" href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1">comms::ErrorStatus</a> doRead(TIter&amp; iter, std::size_t size)</div>
@@ -202,7 +202,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span> </div>
 <div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> std::size_t doMinLength()</div>
 <div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>    {</div>
-<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>        <span class="keywordflow">return</span> </div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>        <span class="keywordflow">return</span></div>
 <div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>            comms::util::tupleTypeAccumulate&lt;AllFields&gt;(</div>
 <div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>                std::size_t(0), comms::field::details::FieldMinLengthSumCalcHelper&lt;&gt;());</div>
 <div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>    }</div>
@@ -210,7 +210,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>    <span class="keyword">template</span> &lt;std::<span class="keywordtype">size_t</span> TFromIdx&gt;</div>
 <div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> std::size_t doMinLengthFrom()</div>
 <div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>    {</div>
-<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>        <span class="keywordflow">return</span> </div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>        <span class="keywordflow">return</span></div>
 <div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>            comms::util::tupleTypeAccumulateFromUntil&lt;TFromIdx, std::tuple_size&lt;AllFields&gt;::value, AllFields&gt;(</div>
 <div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>                std::size_t(0), comms::field::details::FieldMinLengthSumCalcHelper&lt;&gt;());</div>
 <div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>    }</div>
@@ -218,38 +218,38 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>    <span class="keyword">template</span> &lt;std::<span class="keywordtype">size_t</span> TUntilIdx&gt;</div>
 <div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> std::size_t doMinLengthUntil()</div>
 <div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>    {</div>
-<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>        <span class="keywordflow">return</span> </div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>        <span class="keywordflow">return</span></div>
 <div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>            comms::util::tupleTypeAccumulateFromUntil&lt;0, TUntilIdx, AllFields&gt;(</div>
-<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>                std::size_t(0), comms::field::details::FieldMinLengthSumCalcHelper&lt;&gt;());        </div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>                std::size_t(0), comms::field::details::FieldMinLengthSumCalcHelper&lt;&gt;());</div>
 <div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>    }</div>
 <div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span> </div>
 <div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>    <span class="keyword">template</span> &lt;std::<span class="keywordtype">size_t</span> TFromIdx, std::<span class="keywordtype">size_t</span> TUntilIdx&gt;</div>
 <div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> std::size_t doMinLengthFromUntil()</div>
 <div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>    {</div>
-<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>        <span class="keywordflow">return</span> </div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>        <span class="keywordflow">return</span></div>
 <div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>            comms::util::tupleTypeAccumulateFromUntil&lt;TFromIdx, TUntilIdx, AllFields&gt;(</div>
-<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>                std::size_t(0), comms::field::details::FieldMinLengthSumCalcHelper&lt;&gt;());           </div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>                std::size_t(0), comms::field::details::FieldMinLengthSumCalcHelper&lt;&gt;());</div>
 <div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>    }</div>
 <div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span> </div>
 <div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> std::size_t doMaxLength()</div>
 <div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>    {</div>
-<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>        <span class="keywordflow">return</span> </div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>        <span class="keywordflow">return</span></div>
 <div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>            comms::util::tupleTypeAccumulate&lt;AllFields&gt;(</div>
-<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>                std::size_t(0), comms::field::details::FieldMaxLengthSumCalcHelper&lt;&gt;());  </div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>                std::size_t(0), comms::field::details::FieldMaxLengthSumCalcHelper&lt;&gt;());</div>
 <div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>    }</div>
 <div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span> </div>
 <div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>    <span class="keyword">template</span> &lt;std::<span class="keywordtype">size_t</span> TFromIdx&gt;</div>
 <div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> std::size_t doMaxLengthFrom()</div>
 <div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>    {</div>
-<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>        <span class="keywordflow">return</span> </div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>        <span class="keywordflow">return</span></div>
 <div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>            comms::util::tupleTypeAccumulateFromUntil&lt;TFromIdx, std::tuple_size&lt;AllFields&gt;::value, AllFields&gt;(</div>
-<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>                std::size_t(0), comms::field::details::FieldMaxLengthSumCalcHelper&lt;&gt;()); </div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>                std::size_t(0), comms::field::details::FieldMaxLengthSumCalcHelper&lt;&gt;());</div>
 <div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>    }</div>
 <div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span> </div>
 <div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>    <span class="keyword">template</span> &lt;std::<span class="keywordtype">size_t</span> TUntilIdx&gt;</div>
 <div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> std::size_t doMaxLengthUntil()</div>
 <div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>    {</div>
-<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>        <span class="keywordflow">return</span> </div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>        <span class="keywordflow">return</span></div>
 <div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>            comms::util::tupleTypeAccumulateFromUntil&lt;0, TUntilIdx, AllFields&gt;(</div>
 <div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>                std::size_t(0), comms::field::details::FieldMaxLengthSumCalcHelper&lt;&gt;());</div>
 <div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>    }</div>
@@ -257,7 +257,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>    <span class="keyword">template</span> &lt;std::<span class="keywordtype">size_t</span> TFromIdx, std::<span class="keywordtype">size_t</span> TUntilIdx&gt;</div>
 <div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> std::size_t doMaxLengthFromUntil()</div>
 <div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>    {</div>
-<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>        <span class="keywordflow">return</span> </div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>        <span class="keywordflow">return</span></div>
 <div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>            comms::util::tupleTypeAccumulateFromUntil&lt;TFromIdx, TUntilIdx, AllFields&gt;(</div>
 <div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>                std::size_t(0), comms::field::details::FieldMaxLengthSumCalcHelper&lt;&gt;());</div>
 <div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>    }</div>
@@ -276,7 +276,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>        <a class="code hl_namespace" href="namespacestd.html">std</a>::<span class="keywordtype">size_t</span> len)</div>
 <div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>    {</div>
 <div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>        <span class="keywordflow">return</span> doReadUntilAndUpdateLen&lt;TIdx&gt;(iter, len);</div>
-<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>    }    </div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>    }</div>
 <div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span> </div>
 <div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>    <span class="keyword">template</span> &lt;std::<span class="keywordtype">size_t</span> TIdx, <span class="keyword">typename</span> TIter&gt;</div>
 <div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>    <a class="code hl_enumeration" href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1">comms::ErrorStatus</a> doReadUntilAndUpdateLen(</div>
@@ -300,7 +300,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>        std::size_t len)</div>
 <div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>    {</div>
 <div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span>        <span class="keywordflow">return</span> doReadFromAndUpdateLen&lt;TIdx&gt;(iter, len);</div>
-<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>    }    </div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>    }</div>
 <div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span> </div>
 <div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span>    <span class="keyword">template</span> &lt;std::<span class="keywordtype">size_t</span> TIdx, <span class="keyword">typename</span> TIter&gt;</div>
 <div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span>    <a class="code hl_enumeration" href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1">comms::ErrorStatus</a> doReadFromAndUpdateLen(</div>
@@ -324,7 +324,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span>        std::size_t len)</div>
 <div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span>    {</div>
 <div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span>        <span class="keywordflow">return</span> doReadFromUntilAndUpdateLen&lt;TFromIdx, TUntilIdx&gt;(iter, len);</div>
-<div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span>    }    </div>
+<div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span>    }</div>
 <div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span> </div>
 <div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>    <span class="keyword">template</span> &lt;std::<span class="keywordtype">size_t</span> TFromIdx, std::<span class="keywordtype">size_t</span> TUntilIdx, <span class="keyword">typename</span> TIter&gt;</div>
 <div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span>    <a class="code hl_enumeration" href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1">comms::ErrorStatus</a> doReadFromUntilAndUpdateLen(</div>
@@ -358,7 +358,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span>        <span class="keyword">auto</span> status = <a class="code hl_enumvalue" href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1a505a83f220c02df2f85c3810cd9ceb38">comms::ErrorStatus::Success</a>;</div>
 <div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span>        util::tupleForEachUntil&lt;TIdx&gt;(fields(), makeFieldWriter(iter, status, len));</div>
 <div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span>        <span class="keywordflow">return</span> status;</div>
-<div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span>    }    </div>
+<div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span>    }</div>
 <div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span> </div>
 <div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span>    <span class="keyword">template</span> &lt;std::<span class="keywordtype">size_t</span> TIdx, <span class="keyword">typename</span> TIter&gt;</div>
 <div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span>    <span class="keywordtype">void</span> doWriteNoStatusUntil(TIter&amp; iter)<span class="keyword"> const</span></div>
@@ -382,7 +382,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span>        <span class="keyword">auto</span> status = <a class="code hl_enumvalue" href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1a505a83f220c02df2f85c3810cd9ceb38">comms::ErrorStatus::Success</a>;</div>
 <div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>        util::tupleForEachFrom&lt;TIdx&gt;(fields(), makeFieldWriter(iter, status, len));</div>
 <div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>        <span class="keywordflow">return</span> status;</div>
-<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>    }    </div>
+<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>    }</div>
 <div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span> </div>
 <div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span>    <span class="keyword">template</span> &lt;std::<span class="keywordtype">size_t</span> TIdx, <span class="keyword">typename</span> TIter&gt;</div>
 <div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>    <span class="keywordtype">void</span> doWriteNoStatusFrom(TIter&amp; iter)<span class="keyword"> const</span></div>
@@ -406,7 +406,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00322" name="l00322"></a><span class="lineno">  322</span>        <span class="keyword">auto</span> status = <a class="code hl_enumvalue" href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1a505a83f220c02df2f85c3810cd9ceb38">comms::ErrorStatus::Success</a>;</div>
 <div class="line"><a id="l00323" name="l00323"></a><span class="lineno">  323</span>        util::tupleForEachFromUntil&lt;TFromIdx, TUntilIdx&gt;(fields(), makeFieldWriter(iter, status, len));</div>
 <div class="line"><a id="l00324" name="l00324"></a><span class="lineno">  324</span>        <span class="keywordflow">return</span> status;</div>
-<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span>    }    </div>
+<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span>    }</div>
 <div class="line"><a id="l00326" name="l00326"></a><span class="lineno">  326</span> </div>
 <div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span>    <span class="keyword">template</span> &lt;std::<span class="keywordtype">size_t</span> TFromIdx, std::<span class="keywordtype">size_t</span> TUntilIdx, <span class="keyword">typename</span> TIter&gt;</div>
 <div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span>    <span class="keywordtype">void</span> doWriteNoStatusFromUntil(TIter&amp; iter)<span class="keyword"> const</span></div>
@@ -600,13 +600,13 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00516" name="l00516"></a><span class="lineno">  516</span>        typename BaseImpl::ReadIterator&amp; iter,</div>
 <div class="line"><a id="l00517" name="l00517"></a><span class="lineno">  517</span>        <a class="code hl_namespace" href="namespacestd.html">std</a>::<span class="keywordtype">size_t</span> size)<span class="keyword"> override</span></div>
 <div class="line"><a id="l00518" name="l00518"></a><span class="lineno">  518</span><span class="keyword">    </span>{</div>
-<div class="line"><a id="l00519" name="l00519"></a><span class="lineno">  519</span>        <span class="keyword">using </span>Tag = </div>
+<div class="line"><a id="l00519" name="l00519"></a><span class="lineno">  519</span>        <span class="keyword">using </span>Tag =</div>
 <div class="line"><a id="l00520" name="l00520"></a><span class="lineno">  520</span>            <span class="keyword">typename</span> comms::util::LazyShallowConditional&lt;</div>
 <div class="line"><a id="l00521" name="l00521"></a><span class="lineno">  521</span>                std::is_same&lt;TActual, void&gt;::value</div>
 <div class="line"><a id="l00522" name="l00522"></a><span class="lineno">  522</span>            &gt;::template Type&lt;</div>
 <div class="line"><a id="l00523" name="l00523"></a><span class="lineno">  523</span>                NoActual,</div>
 <div class="line"><a id="l00524" name="l00524"></a><span class="lineno">  524</span>                HasActual</div>
-<div class="line"><a id="l00525" name="l00525"></a><span class="lineno">  525</span>            &gt;;        </div>
+<div class="line"><a id="l00525" name="l00525"></a><span class="lineno">  525</span>            &gt;;</div>
 <div class="line"><a id="l00526" name="l00526"></a><span class="lineno">  526</span>        <span class="keywordflow">return</span> readImplInternal(iter, size, Tag());</div>
 <div class="line"><a id="l00527" name="l00527"></a><span class="lineno">  527</span>    }</div>
 <div class="line"><a id="l00528" name="l00528"></a><span class="lineno">  528</span> </div>
@@ -649,13 +649,13 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00565" name="l00565"></a><span class="lineno">  565</span>        typename BaseImpl::WriteIterator&amp; iter,</div>
 <div class="line"><a id="l00566" name="l00566"></a><span class="lineno">  566</span>        <a class="code hl_namespace" href="namespacestd.html">std</a>::<span class="keywordtype">size_t</span> size)<span class="keyword"> const override</span></div>
 <div class="line"><a id="l00567" name="l00567"></a><span class="lineno">  567</span><span class="keyword">    </span>{</div>
-<div class="line"><a id="l00568" name="l00568"></a><span class="lineno">  568</span>        <span class="keyword">using </span>Tag = </div>
+<div class="line"><a id="l00568" name="l00568"></a><span class="lineno">  568</span>        <span class="keyword">using </span>Tag =</div>
 <div class="line"><a id="l00569" name="l00569"></a><span class="lineno">  569</span>            <span class="keyword">typename</span> comms::util::LazyShallowConditional&lt;</div>
 <div class="line"><a id="l00570" name="l00570"></a><span class="lineno">  570</span>                std::is_same&lt;TActual, void&gt;::value</div>
 <div class="line"><a id="l00571" name="l00571"></a><span class="lineno">  571</span>            &gt;::template Type&lt;</div>
 <div class="line"><a id="l00572" name="l00572"></a><span class="lineno">  572</span>                NoActual,</div>
 <div class="line"><a id="l00573" name="l00573"></a><span class="lineno">  573</span>                HasActual</div>
-<div class="line"><a id="l00574" name="l00574"></a><span class="lineno">  574</span>            &gt;;        </div>
+<div class="line"><a id="l00574" name="l00574"></a><span class="lineno">  574</span>            &gt;;</div>
 <div class="line"><a id="l00575" name="l00575"></a><span class="lineno">  575</span>        <span class="keywordflow">return</span> writeImplInternal(iter, size, Tag());</div>
 <div class="line"><a id="l00576" name="l00576"></a><span class="lineno">  576</span>    }</div>
 <div class="line"><a id="l00577" name="l00577"></a><span class="lineno">  577</span> </div>
@@ -696,7 +696,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00612" name="l00612"></a><span class="lineno">  612</span>    ~MessageImplFieldsValidBase() noexcept = default;</div>
 <div class="line"><a id="l00613" name="l00613"></a><span class="lineno">  613</span>    virtual <span class="keywordtype">bool</span> validImpl()<span class="keyword"> const override</span></div>
 <div class="line"><a id="l00614" name="l00614"></a><span class="lineno">  614</span><span class="keyword">    </span>{</div>
-<div class="line"><a id="l00615" name="l00615"></a><span class="lineno">  615</span>        <span class="keyword">using </span>Tag = </div>
+<div class="line"><a id="l00615" name="l00615"></a><span class="lineno">  615</span>        <span class="keyword">using </span>Tag =</div>
 <div class="line"><a id="l00616" name="l00616"></a><span class="lineno">  616</span>            <span class="keyword">typename</span> comms::util::LazyShallowConditional&lt;</div>
 <div class="line"><a id="l00617" name="l00617"></a><span class="lineno">  617</span>                std::is_same&lt;TActual, void&gt;::value</div>
 <div class="line"><a id="l00618" name="l00618"></a><span class="lineno">  618</span>            &gt;::template Type&lt;</div>
@@ -737,13 +737,13 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00653" name="l00653"></a><span class="lineno">  653</span>    ~MessageImplFieldsLengthBase() noexcept = default;</div>
 <div class="line"><a id="l00654" name="l00654"></a><span class="lineno">  654</span>    virtual <a class="code hl_namespace" href="namespacestd.html">std</a>::<span class="keywordtype">size_t</span> lengthImpl()<span class="keyword"> const override</span></div>
 <div class="line"><a id="l00655" name="l00655"></a><span class="lineno">  655</span><span class="keyword">    </span>{</div>
-<div class="line"><a id="l00656" name="l00656"></a><span class="lineno">  656</span>        <span class="keyword">using </span>Tag = </div>
+<div class="line"><a id="l00656" name="l00656"></a><span class="lineno">  656</span>        <span class="keyword">using </span>Tag =</div>
 <div class="line"><a id="l00657" name="l00657"></a><span class="lineno">  657</span>            <span class="keyword">typename</span> comms::util::LazyShallowConditional&lt;</div>
 <div class="line"><a id="l00658" name="l00658"></a><span class="lineno">  658</span>                std::is_same&lt;TActual, void&gt;::value</div>
 <div class="line"><a id="l00659" name="l00659"></a><span class="lineno">  659</span>            &gt;::template Type&lt;</div>
 <div class="line"><a id="l00660" name="l00660"></a><span class="lineno">  660</span>                NoActual,</div>
 <div class="line"><a id="l00661" name="l00661"></a><span class="lineno">  661</span>                HasActual</div>
-<div class="line"><a id="l00662" name="l00662"></a><span class="lineno">  662</span>            &gt;;        </div>
+<div class="line"><a id="l00662" name="l00662"></a><span class="lineno">  662</span>            &gt;;</div>
 <div class="line"><a id="l00663" name="l00663"></a><span class="lineno">  663</span>        <span class="keywordflow">return</span> lengthImplInternal(Tag());</div>
 <div class="line"><a id="l00664" name="l00664"></a><span class="lineno">  664</span>    }</div>
 <div class="line"><a id="l00665" name="l00665"></a><span class="lineno">  665</span> </div>
@@ -788,7 +788,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00704" name="l00704"></a><span class="lineno">  704</span>        }</div>
 <div class="line"><a id="l00705" name="l00705"></a><span class="lineno">  705</span> </div>
 <div class="line"><a id="l00706" name="l00706"></a><span class="lineno">  706</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1a505a83f220c02df2f85c3810cd9ceb38">comms::ErrorStatus::Success</a>;</div>
-<div class="line"><a id="l00707" name="l00707"></a><span class="lineno">  707</span>    }    </div>
+<div class="line"><a id="l00707" name="l00707"></a><span class="lineno">  707</span>    }</div>
 <div class="line"><a id="l00708" name="l00708"></a><span class="lineno">  708</span> </div>
 <div class="line"><a id="l00709" name="l00709"></a><span class="lineno">  709</span><span class="keyword">protected</span>:</div>
 <div class="line"><a id="l00710" name="l00710"></a><span class="lineno">  710</span>    ~MessageImplFailOnInvalidBase() noexcept = default;</div>
@@ -814,170 +814,168 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00730" name="l00730"></a><span class="lineno">  730</span> </div>
 <div class="line"><a id="l00731" name="l00731"></a><span class="lineno">  731</span>    <span class="keywordtype">bool</span> doValidInternal()<span class="keyword"> const</span></div>
 <div class="line"><a id="l00732" name="l00732"></a><span class="lineno">  732</span><span class="keyword">    </span>{</div>
-<div class="line"><a id="l00733" name="l00733"></a><span class="lineno">  733</span>        <span class="keyword">using </span>Tag = </div>
+<div class="line"><a id="l00733" name="l00733"></a><span class="lineno">  733</span>        <span class="keyword">using </span>Tag =</div>
 <div class="line"><a id="l00734" name="l00734"></a><span class="lineno">  734</span>            <span class="keyword">typename</span> comms::util::LazyShallowConditional&lt;</div>
 <div class="line"><a id="l00735" name="l00735"></a><span class="lineno">  735</span>                std::is_same&lt;TActual, void&gt;::value</div>
 <div class="line"><a id="l00736" name="l00736"></a><span class="lineno">  736</span>            &gt;::template Type&lt;</div>
 <div class="line"><a id="l00737" name="l00737"></a><span class="lineno">  737</span>                NoActual,</div>
 <div class="line"><a id="l00738" name="l00738"></a><span class="lineno">  738</span>                HasActual</div>
-<div class="line"><a id="l00739" name="l00739"></a><span class="lineno">  739</span>            &gt;;   </div>
+<div class="line"><a id="l00739" name="l00739"></a><span class="lineno">  739</span>            &gt;;</div>
 <div class="line"><a id="l00740" name="l00740"></a><span class="lineno">  740</span> </div>
 <div class="line"><a id="l00741" name="l00741"></a><span class="lineno">  741</span>        <span class="keywordflow">return</span> doValidInternal(Tag());</div>
 <div class="line"><a id="l00742" name="l00742"></a><span class="lineno">  742</span>    }</div>
 <div class="line"><a id="l00743" name="l00743"></a><span class="lineno">  743</span>};</div>
 <div class="line"><a id="l00744" name="l00744"></a><span class="lineno">  744</span> </div>
-<div class="line"><a id="l00745" name="l00745"></a><span class="lineno">  745</span> </div>
-<div class="line"><a id="l00746" name="l00746"></a><span class="lineno">  746</span><span class="comment">// ------------------------------------------------------</span></div>
-<div class="line"><a id="l00747" name="l00747"></a><span class="lineno">  747</span> </div>
-<div class="line"><a id="l00748" name="l00748"></a><span class="lineno">  748</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TBase, <span class="keyword">typename</span> TActual = <span class="keywordtype">void</span>&gt;</div>
-<div class="line"><a id="l00749" name="l00749"></a><span class="lineno">  749</span><span class="keyword">class </span>MessageImplRefreshBase : <span class="keyword">public</span> TBase</div>
-<div class="line"><a id="l00750" name="l00750"></a><span class="lineno">  750</span>{</div>
-<div class="line"><a id="l00751" name="l00751"></a><span class="lineno">  751</span><span class="keyword">protected</span>:</div>
-<div class="line"><a id="l00752" name="l00752"></a><span class="lineno">  752</span>    ~MessageImplRefreshBase() noexcept = default;</div>
-<div class="line"><a id="l00753" name="l00753"></a><span class="lineno">  753</span>    virtual <span class="keywordtype">bool</span> refreshImpl()<span class="keyword"> override</span></div>
-<div class="line"><a id="l00754" name="l00754"></a><span class="lineno">  754</span><span class="keyword">    </span>{</div>
-<div class="line"><a id="l00755" name="l00755"></a><span class="lineno">  755</span>        <span class="keyword">using </span>Tag =</div>
-<div class="line"><a id="l00756" name="l00756"></a><span class="lineno">  756</span>            <span class="keyword">typename</span> comms::util::LazyShallowConditional&lt;</div>
-<div class="line"><a id="l00757" name="l00757"></a><span class="lineno">  757</span>                std::is_same&lt;TActual, void&gt;::value</div>
-<div class="line"><a id="l00758" name="l00758"></a><span class="lineno">  758</span>            &gt;::template Type&lt;</div>
-<div class="line"><a id="l00759" name="l00759"></a><span class="lineno">  759</span>                NoDowncast,</div>
-<div class="line"><a id="l00760" name="l00760"></a><span class="lineno">  760</span>                Downcast</div>
-<div class="line"><a id="l00761" name="l00761"></a><span class="lineno">  761</span>            &gt;;</div>
-<div class="line"><a id="l00762" name="l00762"></a><span class="lineno">  762</span>        <span class="keywordflow">return</span> refreshInternal(Tag());</div>
-<div class="line"><a id="l00763" name="l00763"></a><span class="lineno">  763</span>    }</div>
-<div class="line"><a id="l00764" name="l00764"></a><span class="lineno">  764</span> </div>
-<div class="line"><a id="l00765" name="l00765"></a><span class="lineno">  765</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00766" name="l00766"></a><span class="lineno">  766</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TParams&gt;</div>
-<div class="line"><a id="l00767" name="l00767"></a><span class="lineno">  767</span>    <span class="keyword">using </span>Downcast = comms::details::tag::Tag1&lt;&gt;;</div>
-<div class="line"><a id="l00768" name="l00768"></a><span class="lineno">  768</span> </div>
-<div class="line"><a id="l00769" name="l00769"></a><span class="lineno">  769</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TParams&gt;</div>
-<div class="line"><a id="l00770" name="l00770"></a><span class="lineno">  770</span>    <span class="keyword">using </span>NoDowncast = comms::details::tag::Tag2&lt;&gt;;</div>
-<div class="line"><a id="l00771" name="l00771"></a><span class="lineno">  771</span> </div>
-<div class="line"><a id="l00772" name="l00772"></a><span class="lineno">  772</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TParams&gt;</div>
-<div class="line"><a id="l00773" name="l00773"></a><span class="lineno">  773</span>    <span class="keywordtype">bool</span> refreshInternal(Downcast&lt;TParams...&gt;)</div>
-<div class="line"><a id="l00774" name="l00774"></a><span class="lineno">  774</span>    {</div>
-<div class="line"><a id="l00775" name="l00775"></a><span class="lineno">  775</span>        <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span>TActual*<span class="keyword">&gt;</span>(<span class="keyword">this</span>)-&gt;doRefresh();</div>
-<div class="line"><a id="l00776" name="l00776"></a><span class="lineno">  776</span>    }</div>
-<div class="line"><a id="l00777" name="l00777"></a><span class="lineno">  777</span> </div>
-<div class="line"><a id="l00778" name="l00778"></a><span class="lineno">  778</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TParams&gt;</div>
-<div class="line"><a id="l00779" name="l00779"></a><span class="lineno">  779</span>    <span class="keywordtype">bool</span> refreshInternal(NoDowncast&lt;TParams...&gt;)</div>
-<div class="line"><a id="l00780" name="l00780"></a><span class="lineno">  780</span>    {</div>
-<div class="line"><a id="l00781" name="l00781"></a><span class="lineno">  781</span>        <span class="keywordflow">return</span> TBase::doRefresh();</div>
-<div class="line"><a id="l00782" name="l00782"></a><span class="lineno">  782</span>    }</div>
-<div class="line"><a id="l00783" name="l00783"></a><span class="lineno">  783</span>};</div>
-<div class="line"><a id="l00784" name="l00784"></a><span class="lineno">  784</span> </div>
-<div class="line"><a id="l00785" name="l00785"></a><span class="lineno">  785</span><span class="comment">// ------------------------------------------------------</span></div>
-<div class="line"><a id="l00786" name="l00786"></a><span class="lineno">  786</span> </div>
-<div class="line"><a id="l00787" name="l00787"></a><span class="lineno">  787</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TBase, <span class="keyword">typename</span> TActual&gt;</div>
-<div class="line"><a id="l00788" name="l00788"></a><span class="lineno">  788</span><span class="keyword">class </span>MessageImplDispatchBase : <span class="keyword">public</span> TBase</div>
-<div class="line"><a id="l00789" name="l00789"></a><span class="lineno">  789</span>{</div>
-<div class="line"><a id="l00790" name="l00790"></a><span class="lineno">  790</span>    <span class="keyword">using </span>BaseImpl = TBase;</div>
-<div class="line"><a id="l00791" name="l00791"></a><span class="lineno">  791</span><span class="keyword">protected</span>:</div>
-<div class="line"><a id="l00792" name="l00792"></a><span class="lineno">  792</span>    ~MessageImplDispatchBase() noexcept = default;</div>
-<div class="line"><a id="l00793" name="l00793"></a><span class="lineno">  793</span>    virtual typename TBase::DispatchRetType dispatchImpl(typename TBase::Handler&amp; handler)<span class="keyword"> override</span></div>
-<div class="line"><a id="l00794" name="l00794"></a><span class="lineno">  794</span><span class="keyword">    </span>{</div>
-<div class="line"><a id="l00795" name="l00795"></a><span class="lineno">  795</span>        <span class="keyword">static_assert</span>(std::is_base_of&lt;TBase, TActual&gt;::value,</div>
-<div class="line"><a id="l00796" name="l00796"></a><span class="lineno">  796</span>            <span class="stringliteral">&quot;TActual is not derived class&quot;</span>);</div>
-<div class="line"><a id="l00797" name="l00797"></a><span class="lineno">  797</span>        <span class="keywordflow">return</span> handler.handle(<span class="keyword">static_cast&lt;</span>TActual&amp;<span class="keyword">&gt;</span>(*<span class="keyword">this</span>));</div>
-<div class="line"><a id="l00798" name="l00798"></a><span class="lineno">  798</span>    }</div>
-<div class="line"><a id="l00799" name="l00799"></a><span class="lineno">  799</span>};</div>
-<div class="line"><a id="l00800" name="l00800"></a><span class="lineno">  800</span> </div>
-<div class="line"><a id="l00801" name="l00801"></a><span class="lineno">  801</span><span class="comment">// ------------------------------------------------------</span></div>
-<div class="line"><a id="l00802" name="l00802"></a><span class="lineno">  802</span> </div>
-<div class="line"><a id="l00803" name="l00803"></a><span class="lineno">  803</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TBase, std::<span class="keywordtype">int</span>max_t TId&gt;</div>
-<div class="line"><a id="l00804" name="l00804"></a><span class="lineno">  804</span><span class="keyword">class </span>MessageImplStaticNumIdBase : <span class="keyword">public</span> TBase</div>
-<div class="line"><a id="l00805" name="l00805"></a><span class="lineno">  805</span>{</div>
-<div class="line"><a id="l00806" name="l00806"></a><span class="lineno">  806</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00807" name="l00807"></a><span class="lineno">  807</span>    <span class="keyword">static</span> <span class="keyword">const</span> <span class="keyword">typename</span> TBase::MsgIdType MsgId =</div>
-<div class="line"><a id="l00808" name="l00808"></a><span class="lineno">  808</span>            <span class="keyword">static_cast&lt;</span>typename TBase::MsgIdType<span class="keyword">&gt;</span>(TId);</div>
-<div class="line"><a id="l00809" name="l00809"></a><span class="lineno">  809</span> </div>
-<div class="line"><a id="l00810" name="l00810"></a><span class="lineno">  810</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keyword">typename</span> TBase::MsgIdParamType doGetId()</div>
-<div class="line"><a id="l00811" name="l00811"></a><span class="lineno">  811</span>    {</div>
-<div class="line"><a id="l00812" name="l00812"></a><span class="lineno">  812</span>        <span class="keywordflow">return</span> MsgId;</div>
-<div class="line"><a id="l00813" name="l00813"></a><span class="lineno">  813</span>    }</div>
-<div class="line"><a id="l00814" name="l00814"></a><span class="lineno">  814</span> </div>
-<div class="line"><a id="l00815" name="l00815"></a><span class="lineno">  815</span><span class="keyword">protected</span>:</div>
-<div class="line"><a id="l00816" name="l00816"></a><span class="lineno">  816</span>    ~MessageImplStaticNumIdBase() noexcept = default;</div>
-<div class="line"><a id="l00817" name="l00817"></a><span class="lineno">  817</span>};</div>
-<div class="line"><a id="l00818" name="l00818"></a><span class="lineno">  818</span> </div>
-<div class="line"><a id="l00819" name="l00819"></a><span class="lineno">  819</span><span class="comment">// ------------------------------------------------------</span></div>
-<div class="line"><a id="l00820" name="l00820"></a><span class="lineno">  820</span> </div>
-<div class="line"><a id="l00821" name="l00821"></a><span class="lineno">  821</span>template &lt;typename TBase, typename TActual = <span class="keywordtype">void</span>&gt;</div>
-<div class="line"><a id="l00822" name="l00822"></a><span class="lineno">  822</span>class MessageImplPolymorhpicStaticNumIdBase : public TBase</div>
-<div class="line"><a id="l00823" name="l00823"></a><span class="lineno">  823</span>{</div>
-<div class="line"><a id="l00824" name="l00824"></a><span class="lineno">  824</span><span class="keyword">protected</span>:</div>
-<div class="line"><a id="l00825" name="l00825"></a><span class="lineno">  825</span>    ~MessageImplPolymorhpicStaticNumIdBase() noexcept = default;</div>
-<div class="line"><a id="l00826" name="l00826"></a><span class="lineno">  826</span>    virtual typename TBase::MsgIdParamType getIdImpl()<span class="keyword"> const override</span></div>
-<div class="line"><a id="l00827" name="l00827"></a><span class="lineno">  827</span><span class="keyword">    </span>{</div>
-<div class="line"><a id="l00828" name="l00828"></a><span class="lineno">  828</span>        <span class="keyword">using </span>Tag =</div>
-<div class="line"><a id="l00829" name="l00829"></a><span class="lineno">  829</span>            <span class="keyword">typename</span> comms::util::LazyShallowConditional&lt;</div>
-<div class="line"><a id="l00830" name="l00830"></a><span class="lineno">  830</span>                std::is_same&lt;TActual, void&gt;::value</div>
-<div class="line"><a id="l00831" name="l00831"></a><span class="lineno">  831</span>            &gt;::template Type&lt;</div>
-<div class="line"><a id="l00832" name="l00832"></a><span class="lineno">  832</span>                NoDowncastTag,</div>
-<div class="line"><a id="l00833" name="l00833"></a><span class="lineno">  833</span>                DowncastTag</div>
-<div class="line"><a id="l00834" name="l00834"></a><span class="lineno">  834</span>            &gt;;</div>
-<div class="line"><a id="l00835" name="l00835"></a><span class="lineno">  835</span>        <span class="keywordflow">return</span> getIdInternal(Tag());</div>
-<div class="line"><a id="l00836" name="l00836"></a><span class="lineno">  836</span>    }</div>
-<div class="line"><a id="l00837" name="l00837"></a><span class="lineno">  837</span> </div>
-<div class="line"><a id="l00838" name="l00838"></a><span class="lineno">  838</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00839" name="l00839"></a><span class="lineno">  839</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TParams&gt;</div>
-<div class="line"><a id="l00840" name="l00840"></a><span class="lineno">  840</span>    <span class="keyword">using </span>DowncastTag = comms::details::tag::Tag1&lt;&gt;;</div>
-<div class="line"><a id="l00841" name="l00841"></a><span class="lineno">  841</span> </div>
-<div class="line"><a id="l00842" name="l00842"></a><span class="lineno">  842</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TParams&gt;</div>
-<div class="line"><a id="l00843" name="l00843"></a><span class="lineno">  843</span>    <span class="keyword">using </span>NoDowncastTag = comms::details::tag::Tag2&lt;&gt;;</div>
-<div class="line"><a id="l00844" name="l00844"></a><span class="lineno">  844</span> </div>
-<div class="line"><a id="l00845" name="l00845"></a><span class="lineno">  845</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TParams&gt;</div>
-<div class="line"><a id="l00846" name="l00846"></a><span class="lineno">  846</span>    <span class="keyword">typename</span> TBase::MsgIdParamType getIdInternal(NoDowncastTag&lt;TParams...&gt;)<span class="keyword"> const</span></div>
-<div class="line"><a id="l00847" name="l00847"></a><span class="lineno">  847</span><span class="keyword">    </span>{</div>
-<div class="line"><a id="l00848" name="l00848"></a><span class="lineno">  848</span>        <span class="keywordflow">return</span> TBase::doGetId();</div>
-<div class="line"><a id="l00849" name="l00849"></a><span class="lineno">  849</span>    }</div>
-<div class="line"><a id="l00850" name="l00850"></a><span class="lineno">  850</span> </div>
-<div class="line"><a id="l00851" name="l00851"></a><span class="lineno">  851</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TParams&gt;</div>
-<div class="line"><a id="l00852" name="l00852"></a><span class="lineno">  852</span>    <span class="keyword">typename</span> TBase::MsgIdParamType getIdInternal(DowncastTag&lt;TParams...&gt;)<span class="keyword"> const</span></div>
-<div class="line"><a id="l00853" name="l00853"></a><span class="lineno">  853</span><span class="keyword">    </span>{</div>
-<div class="line"><a id="l00854" name="l00854"></a><span class="lineno">  854</span>        <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span><span class="keyword">const </span>TActual*<span class="keyword">&gt;</span>(<span class="keyword">this</span>)-&gt;doGetId();</div>
-<div class="line"><a id="l00855" name="l00855"></a><span class="lineno">  855</span>    }</div>
-<div class="line"><a id="l00856" name="l00856"></a><span class="lineno">  856</span>};</div>
-<div class="line"><a id="l00857" name="l00857"></a><span class="lineno">  857</span> </div>
-<div class="line"><a id="l00858" name="l00858"></a><span class="lineno">  858</span><span class="comment">// ------------------------------------------------------</span></div>
-<div class="line"><a id="l00859" name="l00859"></a><span class="lineno">  859</span> </div>
-<div class="line"><a id="l00860" name="l00860"></a><span class="lineno">  860</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TBase&gt;</div>
-<div class="line"><a id="l00861" name="l00861"></a><span class="lineno">  861</span><span class="keyword">class </span>MessageImplNoIdBase : <span class="keyword">public</span> TBase</div>
-<div class="line"><a id="l00862" name="l00862"></a><span class="lineno">  862</span>{</div>
-<div class="line"><a id="l00863" name="l00863"></a><span class="lineno">  863</span><span class="keyword">protected</span>:</div>
-<div class="line"><a id="l00864" name="l00864"></a><span class="lineno">  864</span>    ~MessageImplNoIdBase() noexcept = default;</div>
-<div class="line"><a id="l00865" name="l00865"></a><span class="lineno">  865</span>    virtual typename TBase::MsgIdParamType getIdImpl()<span class="keyword"> const override</span></div>
-<div class="line"><a id="l00866" name="l00866"></a><span class="lineno">  866</span><span class="keyword">    </span>{</div>
-<div class="line"><a id="l00867" name="l00867"></a><span class="lineno">  867</span>        <span class="keyword">static</span> <span class="keyword">const</span> <span class="keyword">typename</span> TBase::MsgIdType MsgId = <span class="keyword">typename</span> TBase::MsgIdType();</div>
-<div class="line"><a id="l00868" name="l00868"></a><span class="lineno">  868</span>        <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> The_message_id_is_not_supposed_to_be_retrieved = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00869" name="l00869"></a><span class="lineno">  869</span>        <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(The_message_id_is_not_supposed_to_be_retrieved);</div>
-<div class="line"><a id="l00870" name="l00870"></a><span class="lineno">  870</span>        <a class="code hl_define" href="Assert_8h.html#a941aec86290602caa61d86b671aea550">COMMS_ASSERT</a>(The_message_id_is_not_supposed_to_be_retrieved);</div>
-<div class="line"><a id="l00871" name="l00871"></a><span class="lineno">  871</span>        <span class="keywordflow">return</span> MsgId;</div>
-<div class="line"><a id="l00872" name="l00872"></a><span class="lineno">  872</span>    }</div>
-<div class="line"><a id="l00873" name="l00873"></a><span class="lineno">  873</span>};</div>
-<div class="line"><a id="l00874" name="l00874"></a><span class="lineno">  874</span> </div>
-<div class="line"><a id="l00875" name="l00875"></a><span class="lineno">  875</span><span class="comment">// ------------------------------------------------------</span></div>
-<div class="line"><a id="l00876" name="l00876"></a><span class="lineno">  876</span> </div>
-<div class="line"><a id="l00877" name="l00877"></a><span class="lineno">  877</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TBase, <span class="keyword">typename</span> TActual&gt;</div>
-<div class="line"><a id="l00878" name="l00878"></a><span class="lineno">  878</span><span class="keyword">class </span>MessageImplNameBase : <span class="keyword">public</span> TBase</div>
-<div class="line"><a id="l00879" name="l00879"></a><span class="lineno">  879</span>{</div>
-<div class="line"><a id="l00880" name="l00880"></a><span class="lineno">  880</span><span class="keyword">protected</span>:</div>
-<div class="line"><a id="l00881" name="l00881"></a><span class="lineno">  881</span>    ~MessageImplNameBase() noexcept = default;</div>
-<div class="line"><a id="l00882" name="l00882"></a><span class="lineno">  882</span>    virtual const <span class="keywordtype">char</span>* nameImpl()<span class="keyword"> const override</span></div>
-<div class="line"><a id="l00883" name="l00883"></a><span class="lineno">  883</span><span class="keyword">    </span>{</div>
-<div class="line"><a id="l00884" name="l00884"></a><span class="lineno">  884</span>        <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span><span class="keyword">const </span>TActual*<span class="keyword">&gt;</span>(<span class="keyword">this</span>)-&gt;doName();</div>
-<div class="line"><a id="l00885" name="l00885"></a><span class="lineno">  885</span>    }</div>
-<div class="line"><a id="l00886" name="l00886"></a><span class="lineno">  886</span>};</div>
-<div class="line"><a id="l00887" name="l00887"></a><span class="lineno">  887</span> </div>
+<div class="line"><a id="l00745" name="l00745"></a><span class="lineno">  745</span><span class="comment">// ------------------------------------------------------</span></div>
+<div class="line"><a id="l00746" name="l00746"></a><span class="lineno">  746</span> </div>
+<div class="line"><a id="l00747" name="l00747"></a><span class="lineno">  747</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TBase, <span class="keyword">typename</span> TActual = <span class="keywordtype">void</span>&gt;</div>
+<div class="line"><a id="l00748" name="l00748"></a><span class="lineno">  748</span><span class="keyword">class </span>MessageImplRefreshBase : <span class="keyword">public</span> TBase</div>
+<div class="line"><a id="l00749" name="l00749"></a><span class="lineno">  749</span>{</div>
+<div class="line"><a id="l00750" name="l00750"></a><span class="lineno">  750</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00751" name="l00751"></a><span class="lineno">  751</span>    ~MessageImplRefreshBase() noexcept = default;</div>
+<div class="line"><a id="l00752" name="l00752"></a><span class="lineno">  752</span>    virtual <span class="keywordtype">bool</span> refreshImpl()<span class="keyword"> override</span></div>
+<div class="line"><a id="l00753" name="l00753"></a><span class="lineno">  753</span><span class="keyword">    </span>{</div>
+<div class="line"><a id="l00754" name="l00754"></a><span class="lineno">  754</span>        <span class="keyword">using </span>Tag =</div>
+<div class="line"><a id="l00755" name="l00755"></a><span class="lineno">  755</span>            <span class="keyword">typename</span> comms::util::LazyShallowConditional&lt;</div>
+<div class="line"><a id="l00756" name="l00756"></a><span class="lineno">  756</span>                std::is_same&lt;TActual, void&gt;::value</div>
+<div class="line"><a id="l00757" name="l00757"></a><span class="lineno">  757</span>            &gt;::template Type&lt;</div>
+<div class="line"><a id="l00758" name="l00758"></a><span class="lineno">  758</span>                NoDowncast,</div>
+<div class="line"><a id="l00759" name="l00759"></a><span class="lineno">  759</span>                Downcast</div>
+<div class="line"><a id="l00760" name="l00760"></a><span class="lineno">  760</span>            &gt;;</div>
+<div class="line"><a id="l00761" name="l00761"></a><span class="lineno">  761</span>        <span class="keywordflow">return</span> refreshInternal(Tag());</div>
+<div class="line"><a id="l00762" name="l00762"></a><span class="lineno">  762</span>    }</div>
+<div class="line"><a id="l00763" name="l00763"></a><span class="lineno">  763</span> </div>
+<div class="line"><a id="l00764" name="l00764"></a><span class="lineno">  764</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00765" name="l00765"></a><span class="lineno">  765</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TParams&gt;</div>
+<div class="line"><a id="l00766" name="l00766"></a><span class="lineno">  766</span>    <span class="keyword">using </span>Downcast = comms::details::tag::Tag1&lt;&gt;;</div>
+<div class="line"><a id="l00767" name="l00767"></a><span class="lineno">  767</span> </div>
+<div class="line"><a id="l00768" name="l00768"></a><span class="lineno">  768</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TParams&gt;</div>
+<div class="line"><a id="l00769" name="l00769"></a><span class="lineno">  769</span>    <span class="keyword">using </span>NoDowncast = comms::details::tag::Tag2&lt;&gt;;</div>
+<div class="line"><a id="l00770" name="l00770"></a><span class="lineno">  770</span> </div>
+<div class="line"><a id="l00771" name="l00771"></a><span class="lineno">  771</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TParams&gt;</div>
+<div class="line"><a id="l00772" name="l00772"></a><span class="lineno">  772</span>    <span class="keywordtype">bool</span> refreshInternal(Downcast&lt;TParams...&gt;)</div>
+<div class="line"><a id="l00773" name="l00773"></a><span class="lineno">  773</span>    {</div>
+<div class="line"><a id="l00774" name="l00774"></a><span class="lineno">  774</span>        <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span>TActual*<span class="keyword">&gt;</span>(<span class="keyword">this</span>)-&gt;doRefresh();</div>
+<div class="line"><a id="l00775" name="l00775"></a><span class="lineno">  775</span>    }</div>
+<div class="line"><a id="l00776" name="l00776"></a><span class="lineno">  776</span> </div>
+<div class="line"><a id="l00777" name="l00777"></a><span class="lineno">  777</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TParams&gt;</div>
+<div class="line"><a id="l00778" name="l00778"></a><span class="lineno">  778</span>    <span class="keywordtype">bool</span> refreshInternal(NoDowncast&lt;TParams...&gt;)</div>
+<div class="line"><a id="l00779" name="l00779"></a><span class="lineno">  779</span>    {</div>
+<div class="line"><a id="l00780" name="l00780"></a><span class="lineno">  780</span>        <span class="keywordflow">return</span> TBase::doRefresh();</div>
+<div class="line"><a id="l00781" name="l00781"></a><span class="lineno">  781</span>    }</div>
+<div class="line"><a id="l00782" name="l00782"></a><span class="lineno">  782</span>};</div>
+<div class="line"><a id="l00783" name="l00783"></a><span class="lineno">  783</span> </div>
+<div class="line"><a id="l00784" name="l00784"></a><span class="lineno">  784</span><span class="comment">// ------------------------------------------------------</span></div>
+<div class="line"><a id="l00785" name="l00785"></a><span class="lineno">  785</span> </div>
+<div class="line"><a id="l00786" name="l00786"></a><span class="lineno">  786</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TBase, <span class="keyword">typename</span> TActual&gt;</div>
+<div class="line"><a id="l00787" name="l00787"></a><span class="lineno">  787</span><span class="keyword">class </span>MessageImplDispatchBase : <span class="keyword">public</span> TBase</div>
+<div class="line"><a id="l00788" name="l00788"></a><span class="lineno">  788</span>{</div>
+<div class="line"><a id="l00789" name="l00789"></a><span class="lineno">  789</span>    <span class="keyword">using </span>BaseImpl = TBase;</div>
+<div class="line"><a id="l00790" name="l00790"></a><span class="lineno">  790</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00791" name="l00791"></a><span class="lineno">  791</span>    ~MessageImplDispatchBase() noexcept = default;</div>
+<div class="line"><a id="l00792" name="l00792"></a><span class="lineno">  792</span>    virtual typename TBase::DispatchRetType dispatchImpl(typename TBase::Handler&amp; handler)<span class="keyword"> override</span></div>
+<div class="line"><a id="l00793" name="l00793"></a><span class="lineno">  793</span><span class="keyword">    </span>{</div>
+<div class="line"><a id="l00794" name="l00794"></a><span class="lineno">  794</span>        <span class="keyword">static_assert</span>(std::is_base_of&lt;TBase, TActual&gt;::value,</div>
+<div class="line"><a id="l00795" name="l00795"></a><span class="lineno">  795</span>            <span class="stringliteral">&quot;TActual is not derived class&quot;</span>);</div>
+<div class="line"><a id="l00796" name="l00796"></a><span class="lineno">  796</span>        <span class="keywordflow">return</span> handler.handle(<span class="keyword">static_cast&lt;</span>TActual&amp;<span class="keyword">&gt;</span>(*<span class="keyword">this</span>));</div>
+<div class="line"><a id="l00797" name="l00797"></a><span class="lineno">  797</span>    }</div>
+<div class="line"><a id="l00798" name="l00798"></a><span class="lineno">  798</span>};</div>
+<div class="line"><a id="l00799" name="l00799"></a><span class="lineno">  799</span> </div>
+<div class="line"><a id="l00800" name="l00800"></a><span class="lineno">  800</span><span class="comment">// ------------------------------------------------------</span></div>
+<div class="line"><a id="l00801" name="l00801"></a><span class="lineno">  801</span> </div>
+<div class="line"><a id="l00802" name="l00802"></a><span class="lineno">  802</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TBase, std::<span class="keywordtype">int</span>max_t TId&gt;</div>
+<div class="line"><a id="l00803" name="l00803"></a><span class="lineno">  803</span><span class="keyword">class </span>MessageImplStaticNumIdBase : <span class="keyword">public</span> TBase</div>
+<div class="line"><a id="l00804" name="l00804"></a><span class="lineno">  804</span>{</div>
+<div class="line"><a id="l00805" name="l00805"></a><span class="lineno">  805</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00806" name="l00806"></a><span class="lineno">  806</span>    <span class="keyword">static</span> <span class="keyword">const</span> <span class="keyword">typename</span> TBase::MsgIdType MsgId =</div>
+<div class="line"><a id="l00807" name="l00807"></a><span class="lineno">  807</span>            <span class="keyword">static_cast&lt;</span>typename TBase::MsgIdType<span class="keyword">&gt;</span>(TId);</div>
+<div class="line"><a id="l00808" name="l00808"></a><span class="lineno">  808</span> </div>
+<div class="line"><a id="l00809" name="l00809"></a><span class="lineno">  809</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keyword">typename</span> TBase::MsgIdParamType doGetId()</div>
+<div class="line"><a id="l00810" name="l00810"></a><span class="lineno">  810</span>    {</div>
+<div class="line"><a id="l00811" name="l00811"></a><span class="lineno">  811</span>        <span class="keywordflow">return</span> MsgId;</div>
+<div class="line"><a id="l00812" name="l00812"></a><span class="lineno">  812</span>    }</div>
+<div class="line"><a id="l00813" name="l00813"></a><span class="lineno">  813</span> </div>
+<div class="line"><a id="l00814" name="l00814"></a><span class="lineno">  814</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00815" name="l00815"></a><span class="lineno">  815</span>    ~MessageImplStaticNumIdBase() noexcept = default;</div>
+<div class="line"><a id="l00816" name="l00816"></a><span class="lineno">  816</span>};</div>
+<div class="line"><a id="l00817" name="l00817"></a><span class="lineno">  817</span> </div>
+<div class="line"><a id="l00818" name="l00818"></a><span class="lineno">  818</span><span class="comment">// ------------------------------------------------------</span></div>
+<div class="line"><a id="l00819" name="l00819"></a><span class="lineno">  819</span> </div>
+<div class="line"><a id="l00820" name="l00820"></a><span class="lineno">  820</span>template &lt;typename TBase, typename TActual = <span class="keywordtype">void</span>&gt;</div>
+<div class="line"><a id="l00821" name="l00821"></a><span class="lineno">  821</span>class MessageImplPolymorhpicStaticNumIdBase : public TBase</div>
+<div class="line"><a id="l00822" name="l00822"></a><span class="lineno">  822</span>{</div>
+<div class="line"><a id="l00823" name="l00823"></a><span class="lineno">  823</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00824" name="l00824"></a><span class="lineno">  824</span>    ~MessageImplPolymorhpicStaticNumIdBase() noexcept = default;</div>
+<div class="line"><a id="l00825" name="l00825"></a><span class="lineno">  825</span>    virtual typename TBase::MsgIdParamType getIdImpl()<span class="keyword"> const override</span></div>
+<div class="line"><a id="l00826" name="l00826"></a><span class="lineno">  826</span><span class="keyword">    </span>{</div>
+<div class="line"><a id="l00827" name="l00827"></a><span class="lineno">  827</span>        <span class="keyword">using </span>Tag =</div>
+<div class="line"><a id="l00828" name="l00828"></a><span class="lineno">  828</span>            <span class="keyword">typename</span> comms::util::LazyShallowConditional&lt;</div>
+<div class="line"><a id="l00829" name="l00829"></a><span class="lineno">  829</span>                std::is_same&lt;TActual, void&gt;::value</div>
+<div class="line"><a id="l00830" name="l00830"></a><span class="lineno">  830</span>            &gt;::template Type&lt;</div>
+<div class="line"><a id="l00831" name="l00831"></a><span class="lineno">  831</span>                NoDowncastTag,</div>
+<div class="line"><a id="l00832" name="l00832"></a><span class="lineno">  832</span>                DowncastTag</div>
+<div class="line"><a id="l00833" name="l00833"></a><span class="lineno">  833</span>            &gt;;</div>
+<div class="line"><a id="l00834" name="l00834"></a><span class="lineno">  834</span>        <span class="keywordflow">return</span> getIdInternal(Tag());</div>
+<div class="line"><a id="l00835" name="l00835"></a><span class="lineno">  835</span>    }</div>
+<div class="line"><a id="l00836" name="l00836"></a><span class="lineno">  836</span> </div>
+<div class="line"><a id="l00837" name="l00837"></a><span class="lineno">  837</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00838" name="l00838"></a><span class="lineno">  838</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TParams&gt;</div>
+<div class="line"><a id="l00839" name="l00839"></a><span class="lineno">  839</span>    <span class="keyword">using </span>DowncastTag = comms::details::tag::Tag1&lt;&gt;;</div>
+<div class="line"><a id="l00840" name="l00840"></a><span class="lineno">  840</span> </div>
+<div class="line"><a id="l00841" name="l00841"></a><span class="lineno">  841</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TParams&gt;</div>
+<div class="line"><a id="l00842" name="l00842"></a><span class="lineno">  842</span>    <span class="keyword">using </span>NoDowncastTag = comms::details::tag::Tag2&lt;&gt;;</div>
+<div class="line"><a id="l00843" name="l00843"></a><span class="lineno">  843</span> </div>
+<div class="line"><a id="l00844" name="l00844"></a><span class="lineno">  844</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TParams&gt;</div>
+<div class="line"><a id="l00845" name="l00845"></a><span class="lineno">  845</span>    <span class="keyword">typename</span> TBase::MsgIdParamType getIdInternal(NoDowncastTag&lt;TParams...&gt;)<span class="keyword"> const</span></div>
+<div class="line"><a id="l00846" name="l00846"></a><span class="lineno">  846</span><span class="keyword">    </span>{</div>
+<div class="line"><a id="l00847" name="l00847"></a><span class="lineno">  847</span>        <span class="keywordflow">return</span> TBase::doGetId();</div>
+<div class="line"><a id="l00848" name="l00848"></a><span class="lineno">  848</span>    }</div>
+<div class="line"><a id="l00849" name="l00849"></a><span class="lineno">  849</span> </div>
+<div class="line"><a id="l00850" name="l00850"></a><span class="lineno">  850</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TParams&gt;</div>
+<div class="line"><a id="l00851" name="l00851"></a><span class="lineno">  851</span>    <span class="keyword">typename</span> TBase::MsgIdParamType getIdInternal(DowncastTag&lt;TParams...&gt;)<span class="keyword"> const</span></div>
+<div class="line"><a id="l00852" name="l00852"></a><span class="lineno">  852</span><span class="keyword">    </span>{</div>
+<div class="line"><a id="l00853" name="l00853"></a><span class="lineno">  853</span>        <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span><span class="keyword">const </span>TActual*<span class="keyword">&gt;</span>(<span class="keyword">this</span>)-&gt;doGetId();</div>
+<div class="line"><a id="l00854" name="l00854"></a><span class="lineno">  854</span>    }</div>
+<div class="line"><a id="l00855" name="l00855"></a><span class="lineno">  855</span>};</div>
+<div class="line"><a id="l00856" name="l00856"></a><span class="lineno">  856</span> </div>
+<div class="line"><a id="l00857" name="l00857"></a><span class="lineno">  857</span><span class="comment">// ------------------------------------------------------</span></div>
+<div class="line"><a id="l00858" name="l00858"></a><span class="lineno">  858</span> </div>
+<div class="line"><a id="l00859" name="l00859"></a><span class="lineno">  859</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TBase&gt;</div>
+<div class="line"><a id="l00860" name="l00860"></a><span class="lineno">  860</span><span class="keyword">class </span>MessageImplNoIdBase : <span class="keyword">public</span> TBase</div>
+<div class="line"><a id="l00861" name="l00861"></a><span class="lineno">  861</span>{</div>
+<div class="line"><a id="l00862" name="l00862"></a><span class="lineno">  862</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00863" name="l00863"></a><span class="lineno">  863</span>    ~MessageImplNoIdBase() noexcept = default;</div>
+<div class="line"><a id="l00864" name="l00864"></a><span class="lineno">  864</span>    virtual typename TBase::MsgIdParamType getIdImpl()<span class="keyword"> const override</span></div>
+<div class="line"><a id="l00865" name="l00865"></a><span class="lineno">  865</span><span class="keyword">    </span>{</div>
+<div class="line"><a id="l00866" name="l00866"></a><span class="lineno">  866</span>        <span class="keyword">static</span> <span class="keyword">const</span> <span class="keyword">typename</span> TBase::MsgIdType MsgId = <span class="keyword">typename</span> TBase::MsgIdType();</div>
+<div class="line"><a id="l00867" name="l00867"></a><span class="lineno">  867</span>        <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> The_message_id_is_not_supposed_to_be_retrieved = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00868" name="l00868"></a><span class="lineno">  868</span>        <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(The_message_id_is_not_supposed_to_be_retrieved);</div>
+<div class="line"><a id="l00869" name="l00869"></a><span class="lineno">  869</span>        <a class="code hl_define" href="Assert_8h.html#a941aec86290602caa61d86b671aea550">COMMS_ASSERT</a>(The_message_id_is_not_supposed_to_be_retrieved);</div>
+<div class="line"><a id="l00870" name="l00870"></a><span class="lineno">  870</span>        <span class="keywordflow">return</span> MsgId;</div>
+<div class="line"><a id="l00871" name="l00871"></a><span class="lineno">  871</span>    }</div>
+<div class="line"><a id="l00872" name="l00872"></a><span class="lineno">  872</span>};</div>
+<div class="line"><a id="l00873" name="l00873"></a><span class="lineno">  873</span> </div>
+<div class="line"><a id="l00874" name="l00874"></a><span class="lineno">  874</span><span class="comment">// ------------------------------------------------------</span></div>
+<div class="line"><a id="l00875" name="l00875"></a><span class="lineno">  875</span> </div>
+<div class="line"><a id="l00876" name="l00876"></a><span class="lineno">  876</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TBase, <span class="keyword">typename</span> TActual&gt;</div>
+<div class="line"><a id="l00877" name="l00877"></a><span class="lineno">  877</span><span class="keyword">class </span>MessageImplNameBase : <span class="keyword">public</span> TBase</div>
+<div class="line"><a id="l00878" name="l00878"></a><span class="lineno">  878</span>{</div>
+<div class="line"><a id="l00879" name="l00879"></a><span class="lineno">  879</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00880" name="l00880"></a><span class="lineno">  880</span>    ~MessageImplNameBase() noexcept = default;</div>
+<div class="line"><a id="l00881" name="l00881"></a><span class="lineno">  881</span>    virtual const <span class="keywordtype">char</span>* nameImpl()<span class="keyword"> const override</span></div>
+<div class="line"><a id="l00882" name="l00882"></a><span class="lineno">  882</span><span class="keyword">    </span>{</div>
+<div class="line"><a id="l00883" name="l00883"></a><span class="lineno">  883</span>        <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span><span class="keyword">const </span>TActual*<span class="keyword">&gt;</span>(<span class="keyword">this</span>)-&gt;doName();</div>
+<div class="line"><a id="l00884" name="l00884"></a><span class="lineno">  884</span>    }</div>
+<div class="line"><a id="l00885" name="l00885"></a><span class="lineno">  885</span>};</div>
+<div class="line"><a id="l00886" name="l00886"></a><span class="lineno">  886</span> </div>
+<div class="line"><a id="l00887" name="l00887"></a><span class="lineno">  887</span>} <span class="comment">// namespace details</span></div>
 <div class="line"><a id="l00888" name="l00888"></a><span class="lineno">  888</span> </div>
-<div class="line"><a id="l00889" name="l00889"></a><span class="lineno">  889</span>} <span class="comment">// namespace details</span></div>
-<div class="line"><a id="l00890" name="l00890"></a><span class="lineno">  890</span> </div>
-<div class="line"><a id="l00891" name="l00891"></a><span class="lineno">  891</span>} <span class="comment">// namespace comms</span></div>
-<div class="ttc" id="aAssert_8h_html_a941aec86290602caa61d86b671aea550"><div class="ttname"><a href="Assert_8h.html#a941aec86290602caa61d86b671aea550">COMMS_ASSERT</a></div><div class="ttdeci">#define COMMS_ASSERT(expr)</div><div class="ttdoc">Generic assert macro.</div><div class="ttdef"><b>Definition</b> Assert.h:170</div></div>
+<div class="line"><a id="l00889" name="l00889"></a><span class="lineno">  889</span>} <span class="comment">// namespace comms</span></div>
+<div class="ttc" id="aAssert_8h_html_a941aec86290602caa61d86b671aea550"><div class="ttname"><a href="Assert_8h.html#a941aec86290602caa61d86b671aea550">COMMS_ASSERT</a></div><div class="ttdeci">#define COMMS_ASSERT(expr)</div><div class="ttdoc">Generic assert macro.</div><div class="ttdef"><b>Definition</b> Assert.h:168</div></div>
 <div class="ttc" id="aErrorStatus_8h_html"><div class="ttname"><a href="ErrorStatus_8h.html">ErrorStatus.h</a></div><div class="ttdoc">This file contain definition of error statuses used by comms module.</div></div>
 <div class="ttc" id="aTuple_8h_html"><div class="ttname"><a href="Tuple_8h.html">Tuple.h</a></div><div class="ttdoc">Contains various tuple type manipulation classes and functions.</div></div>
-<div class="ttc" id="anamespacecomms_1_1option_html_aa2401dbc73075e26591fa9459745678f"><div class="ttname"><a href="namespacecomms_1_1option.html#aa2401dbc73075e26591fa9459745678f">comms::option::VersionType</a></div><div class="ttdeci">comms::option::def::VersionType&lt; T &gt; VersionType</div><div class="ttdoc">Same as comms::option::def::VersionType.</div><div class="ttdef"><b>Definition</b> options.h:1917</div></div>
-<div class="ttc" id="anamespacecomms_1_1util_html_aeb5bec866b185aa7116df18b81153be9"><div class="ttname"><a href="namespacecomms_1_1util.html#aeb5bec866b185aa7116df18b81153be9">comms::util::tupleAccumulate</a></div><div class="ttdeci">constexpr TValue tupleAccumulate(TTuple &amp;&amp;tuple, const TValue &amp;value, TFunc &amp;&amp;func)</div><div class="ttdoc">Performs &quot;accumulate&quot; algorithm on every element of the tuple.</div><div class="ttdef"><b>Definition</b> Tuple.h:586</div></div>
+<div class="ttc" id="anamespacecomms_1_1option_html_aa2401dbc73075e26591fa9459745678f"><div class="ttname"><a href="namespacecomms_1_1option.html#aa2401dbc73075e26591fa9459745678f">comms::option::VersionType</a></div><div class="ttdeci">comms::option::def::VersionType&lt; T &gt; VersionType</div><div class="ttdoc">Same as comms::option::def::VersionType.</div><div class="ttdef"><b>Definition</b> options.h:1928</div></div>
+<div class="ttc" id="anamespacecomms_1_1util_html_aeb5bec866b185aa7116df18b81153be9"><div class="ttname"><a href="namespacecomms_1_1util.html#aeb5bec866b185aa7116df18b81153be9">comms::util::tupleAccumulate</a></div><div class="ttdeci">constexpr TValue tupleAccumulate(TTuple &amp;&amp;tuple, const TValue &amp;value, TFunc &amp;&amp;func)</div><div class="ttdoc">Performs &quot;accumulate&quot; algorithm on every element of the tuple.</div><div class="ttdef"><b>Definition</b> Tuple.h:584</div></div>
 <div class="ttc" id="anamespacecomms_html"><div class="ttname"><a href="namespacecomms.html">comms</a></div><div class="ttdoc">Main namespace for all classes / functions of COMMS library.</div></div>
 <div class="ttc" id="anamespacecomms_html_a0a259a03d68bce98b4a129fb34aaa2e1"><div class="ttname"><a href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1">comms::ErrorStatus</a></div><div class="ttdeci">ErrorStatus</div><div class="ttdoc">Error statuses reported by the Communication module.</div><div class="ttdef"><b>Definition</b> ErrorStatus.h:17</div></div>
 <div class="ttc" id="anamespacecomms_html_a0a259a03d68bce98b4a129fb34aaa2e1a505a83f220c02df2f85c3810cd9ceb38"><div class="ttname"><a href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1a505a83f220c02df2f85c3810cd9ceb38">comms::ErrorStatus::Success</a></div><div class="ttdeci">@ Success</div><div class="ttdoc">Used to indicate successful outcome of the operation.</div></div>

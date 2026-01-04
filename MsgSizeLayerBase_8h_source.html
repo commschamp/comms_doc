@@ -115,12 +115,12 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>{</div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="keyword">using </span>ParsedOptionsInternal = comms::frame::details::MsgSizeLayerOptionsParser&lt;TOptions...&gt;;</div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <span class="keyword">using </span>ActualLayer = <span class="keyword">typename</span> ParsedOptionsInternal::template DefineExtendingClass&lt;<a class="code hl_typedef" href="namespacecomms_1_1protocol.html#a44206fd046b4799363ab9d9d048191c4">MsgSizeLayer</a>&lt;TField, TNextLayer, TOptions...&gt;&gt;;</div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="keyword">using </span>TopBase = </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="keyword">using </span>TopBase =</div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        <a class="code hl_class" href="classcomms_1_1frame_1_1FrameLayerBase.html">comms::frame::FrameLayerBase</a>&lt;</div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>            TField,</div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>            TNextLayer,</div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>            ActualLayer,</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>            <a class="code hl_struct" href="structcomms_1_1option_1_1def_1_1FrameLayerDisallowReadUntilDataSplit.html">comms::option::FrameLayerDisallowReadUntilDataSplit</a></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>            <a class="code hl_struct" href="structcomms_1_1option_1_1def_1_1FrameLayerDisallowReadUntilDataSplit.html">comms::option::def::FrameLayerDisallowReadUntilDataSplit</a></div>
 <div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>        &gt;;</div>
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="keyword">public</span>:</div>
@@ -140,7 +140,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="ttc" id="anamespacecomms_1_1protocol_html_a44206fd046b4799363ab9d9d048191c4"><div class="ttname"><a href="namespacecomms_1_1protocol.html#a44206fd046b4799363ab9d9d048191c4">comms::protocol::MsgSizeLayer</a></div><div class="ttdeci">comms::frame::MsgSizeLayer&lt; TField, TNextLayer, TOptions... &gt; MsgSizeLayer</div><div class="ttdoc">Alias to the comms::frame::MsgSizeLayer.</div><div class="ttdef"><b>Definition</b> MsgSizeLayer.h:25</div></div>
 <div class="ttc" id="anamespacecomms_html"><div class="ttname"><a href="namespacecomms.html">comms</a></div><div class="ttdoc">Main namespace for all classes / functions of COMMS library.</div></div>
 <div class="ttc" id="aoptions_8h_html"><div class="ttname"><a href="options_8h.html">options.h</a></div><div class="ttdoc">Contains definition of all the options used by the COMMS library.</div></div>
-<div class="ttc" id="astructcomms_1_1option_1_1def_1_1FrameLayerDisallowReadUntilDataSplit_html"><div class="ttname"><a href="structcomms_1_1option_1_1def_1_1FrameLayerDisallowReadUntilDataSplit.html">comms::option::def::FrameLayerDisallowReadUntilDataSplit</a></div><div class="ttdoc">Disallow usage of FrameLayerForceReadUntilDataSplit option in earlier (outer wrapping) layers.</div><div class="ttdef"><b>Definition</b> options.h:1130</div></div>
+<div class="ttc" id="astructcomms_1_1option_1_1def_1_1FrameLayerDisallowReadUntilDataSplit_html"><div class="ttname"><a href="structcomms_1_1option_1_1def_1_1FrameLayerDisallowReadUntilDataSplit.html">comms::option::def::FrameLayerDisallowReadUntilDataSplit</a></div><div class="ttdoc">Disallow usage of FrameLayerForceReadUntilDataSplit option in earlier (outer wrapping) layers.</div><div class="ttdef"><b>Definition</b> options.h:1141</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

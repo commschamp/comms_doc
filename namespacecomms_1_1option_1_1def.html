@@ -94,9 +94,6 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structcomms_1_1option_1_1def_1_1AvailableLengthLimit.html">AvailableLengthLimit</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Option used to specify that serialization length can be contolled by available data length.  <a href="structcomms_1_1option_1_1def_1_1AvailableLengthLimit.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structcomms_1_1option_1_1def_1_1ChecksumLayerVerifyBeforeRead.html">ChecksumLayerVerifyBeforeRead</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Force <a class="el" href="classcomms_1_1frame_1_1ChecksumLayer.html">comms::frame::ChecksumLayer</a> and <a class="el" href="classcomms_1_1frame_1_1ChecksumPrefixLayer.html">comms::frame::ChecksumPrefixLayer</a>, to verify checksum prior to forwarding read to the wrapped layer(s).  <a href="structcomms_1_1option_1_1def_1_1ChecksumLayerVerifyBeforeRead.html#details">More...</a><br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structcomms_1_1option_1_1def_1_1ContentsValidator.html">ContentsValidator</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Option that specifies custom validation class.  <a href="structcomms_1_1option_1_1def_1_1ContentsValidator.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -145,8 +142,14 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerForceReadUntilDataSplit.html">FrameLayerForceReadUntilDataSplit</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Option to force <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html">comms::frame::FrameLayerBase</a> class to split read operation "until" and "from" data (payload) layer.  <a href="structcomms_1_1option_1_1def_1_1FrameLayerForceReadUntilDataSplit.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerSeekField.html">FrameLayerSeekField</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Force the layer to seek its field before forwarding read to the wrapped layer(s).  <a href="structcomms_1_1option_1_1def_1_1FrameLayerSeekField.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerSuppressReadUntilDataSplitForcing.html">FrameLayerSuppressReadUntilDataSplitForcing</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Option to forcefully disable passing the <a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerForceReadUntilDataSplit.html">FrameLayerForceReadUntilDataSplit</a> option to the layer definition.  <a href="structcomms_1_1option_1_1def_1_1FrameLayerSuppressReadUntilDataSplitForcing.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerVerifyBeforeRead.html">FrameLayerVerifyBeforeRead</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Force the layer to verify its field's value before forwarding read to the wrapped layer(s).  <a href="structcomms_1_1option_1_1def_1_1FrameLayerVerifyBeforeRead.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structcomms_1_1option_1_1def_1_1HasCustomRead.html">HasCustomRead</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mark field class to have custom implementation of <b>read</b> functionality.  <a href="structcomms_1_1option_1_1def_1_1HasCustomRead.html#details">More...</a><br /></td></tr>
@@ -273,6 +276,9 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>BigEndian</b> = <a c
 <tr class="memitem:ab250f5104df4cfe83741d63e6db70505"><td class="memTemplItemLeft" align="right" valign="top">using&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacecomms_1_1option_1_1def.html#ab250f5104df4cfe83741d63e6db70505">BitmaskReservedBits</a> = <a class="el" href="structcomms_1_1option_1_1def_1_1ContentsValidator.html">ContentsValidator</a>&lt; details::BitmaskReservedBitsValidator&lt; TMask, TValue &gt; &gt;</td></tr>
 <tr class="memdesc:ab250f5104df4cfe83741d63e6db70505"><td class="mdescLeft">&#160;</td><td class="mdescRight">Alias to <a class="el" href="structcomms_1_1option_1_1def_1_1ContentsValidator.html" title="Option that specifies custom validation class.">ContentsValidator</a>, it defines validator class that checks that reserved bits of the field have expected values.  <br /></td></tr>
 <tr class="separator:ab250f5104df4cfe83741d63e6db70505"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2706ac2226516daab3e95257e883ff0d" id="r_a2706ac2226516daab3e95257e883ff0d"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacecomms_1_1option_1_1def.html#a2706ac2226516daab3e95257e883ff0d">ChecksumLayerVerifyBeforeRead</a> = <a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerVerifyBeforeRead.html">FrameLayerVerifyBeforeRead</a></td></tr>
+<tr class="memdesc:a2706ac2226516daab3e95257e883ff0d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Force <a class="el" href="classcomms_1_1frame_1_1ChecksumLayer.html">comms::frame::ChecksumLayer</a> and <a class="el" href="classcomms_1_1frame_1_1ChecksumPrefixLayer.html">comms::frame::ChecksumPrefixLayer</a>, to verify checksum prior to forwarding read to the wrapped layer(s).  <br /></td></tr>
+<tr class="separator:a2706ac2226516daab3e95257e883ff0d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab2ce85f633b82bbd32e144ee1c9df5de" id="r_ab2ce85f633b82bbd32e144ee1c9df5de"><td class="memTemplParams" colspan="2">template&lt;std::uintmax_t TVal&gt; </td></tr>
 <tr class="memitem:ab2ce85f633b82bbd32e144ee1c9df5de"><td class="memTemplItemLeft" align="right" valign="top">using&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacecomms_1_1option_1_1def.html#ab2ce85f633b82bbd32e144ee1c9df5de">DefaultBigUnsignedNumValue</a> = <a class="el" href="structcomms_1_1option_1_1def_1_1DefaultValueInitialiser.html">DefaultValueInitialiser</a>&lt; details::DefaultNumValueInitialiser&lt; std::uintmax_t, TVal &gt; &gt;</td></tr>
 <tr class="memdesc:ab2ce85f633b82bbd32e144ee1c9df5de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Alias to <a class="el" href="structcomms_1_1option_1_1def_1_1DefaultValueInitialiser.html" title="Option that specifies default initialisation class.">DefaultValueInitialiser</a>, it defines initialiser class that assigns big unsigned numeric value provided as the template argument to this option.  <br /></td></tr>
@@ -554,6 +560,23 @@ template&lt;std::uintmax_t TMask, std::uintmax_t TValue = 0U&gt; </div>
 
 </div>
 </div>
+<a id="a2706ac2226516daab3e95257e883ff0d" name="a2706ac2226516daab3e95257e883ff0d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2706ac2226516daab3e95257e883ff0d">&#9670;&#160;</a></span>ChecksumLayerVerifyBeforeRead</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="namespacecomms_1_1option_1_1def.html#a2706ac2226516daab3e95257e883ff0d">comms::option::def::ChecksumLayerVerifyBeforeRead</a> = typedef <a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerVerifyBeforeRead.html">FrameLayerVerifyBeforeRead</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Force <a class="el" href="classcomms_1_1frame_1_1ChecksumLayer.html">comms::frame::ChecksumLayer</a> and <a class="el" href="classcomms_1_1frame_1_1ChecksumPrefixLayer.html">comms::frame::ChecksumPrefixLayer</a>, to verify checksum prior to forwarding read to the wrapped layer(s). </p>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000176">Deprecated:</a></b></dt><dd>Use <a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerVerifyBeforeRead.html">comms::option::def::FrameLayerVerifyBeforeRead</a> instead.</dd></dl>
+
+</div>
+</div>
 <a id="ab2ce85f633b82bbd32e144ee1c9df5de" name="ab2ce85f633b82bbd32e144ee1c9df5de"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab2ce85f633b82bbd32e144ee1c9df5de">&#9670;&#160;</a></span>DefaultBigUnsignedNumValue</h2>
 
@@ -686,7 +709,7 @@ template&lt;std::size_t TIdx&gt; </div>
 
 <p>Alias to <a class="el" href="namespacecomms_1_1option_1_1def.html#ad1cfde1700238bbeb3f0ba8fcb08fcb6">DefaultOptionalMode</a>. </p>
 <p>Equivalent to </p><div class="fragment"><div class="line"><a class="code hl_struct" href="structcomms_1_1option_1_1def_1_1DefaultValueInitialiser.html">DefaultOptionalMode&lt;comms::field::OptionalMode::Exists&gt;</a></div>
-<div class="ttc" id="astructcomms_1_1option_1_1def_1_1DefaultValueInitialiser_html"><div class="ttname"><a href="structcomms_1_1option_1_1def_1_1DefaultValueInitialiser.html">comms::option::def::DefaultValueInitialiser</a></div><div class="ttdoc">Option that specifies default initialisation class.</div><div class="ttdef"><b>Definition</b> options.h:616</div></div>
+<div class="ttc" id="astructcomms_1_1option_1_1def_1_1DefaultValueInitialiser_html"><div class="ttname"><a href="structcomms_1_1option_1_1def_1_1DefaultValueInitialiser.html">comms::option::def::DefaultValueInitialiser</a></div><div class="ttdoc">Option that specifies default initialisation class.</div><div class="ttdef"><b>Definition</b> options.h:614</div></div>
 </div><!-- fragment --> 
 </div>
 </div>
@@ -751,7 +774,7 @@ template&lt;std::uintmax_t TVer&gt; </div>
 </div><div class="memdoc">
 
 <p>Option that notifies <a class="el" href="classcomms_1_1MessageBase.html" title="Base class for all the custom protocol messages.">comms::MessageBase</a> about existence of custom refresh functionality in derived class. </p>
-<p>Alias to <a class="el" href="structcomms_1_1option_1_1def_1_1HasCustomRefresh.html">HasCustomRefresh</a> for backward compatibility. </p><dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000179">Deprecated:</a></b></dt><dd>Use <a class="el" href="structcomms_1_1option_1_1def_1_1HasCustomRefresh.html">HasCustomRefresh</a> instead.</dd></dl>
+<p>Alias to <a class="el" href="structcomms_1_1option_1_1def_1_1HasCustomRefresh.html">HasCustomRefresh</a> for backward compatibility. </p><dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000180">Deprecated:</a></b></dt><dd>Use <a class="el" href="structcomms_1_1option_1_1def_1_1HasCustomRefresh.html">HasCustomRefresh</a> instead.</dd></dl>
 
 </div>
 </div>
@@ -785,7 +808,7 @@ template&lt;std::uintmax_t TVer&gt; </div>
 </div><div class="memdoc">
 
 <p>Same as <a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerDisallowReadUntilDataSplit.html">comms::option::def::FrameLayerDisallowReadUntilDataSplit</a>. </p>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000178">Deprecated:</a></b></dt><dd>Use <a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerDisallowReadUntilDataSplit.html">comms::option::def::FrameLayerDisallowReadUntilDataSplit</a> instead. </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000179">Deprecated:</a></b></dt><dd>Use <a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerDisallowReadUntilDataSplit.html">comms::option::def::FrameLayerDisallowReadUntilDataSplit</a> instead. </dd></dl>
 
 </div>
 </div>
@@ -802,7 +825,7 @@ template&lt;std::uintmax_t TVer&gt; </div>
 </div><div class="memdoc">
 
 <p>Same as <a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerForceReadUntilDataSplit.html">comms::option::def::FrameLayerForceReadUntilDataSplit</a>. </p>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000176">Deprecated:</a></b></dt><dd>Use <a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerForceReadUntilDataSplit.html">comms::option::def::FrameLayerForceReadUntilDataSplit</a> instead. </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000177">Deprecated:</a></b></dt><dd>Use <a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerForceReadUntilDataSplit.html">comms::option::def::FrameLayerForceReadUntilDataSplit</a> instead. </dd></dl>
 
 </div>
 </div>
@@ -819,7 +842,7 @@ template&lt;std::uintmax_t TVer&gt; </div>
 </div><div class="memdoc">
 
 <p>Same as <a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerSuppressReadUntilDataSplitForcing.html">comms::option::def::FrameLayerSuppressReadUntilDataSplitForcing</a>. </p>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000177">Deprecated:</a></b></dt><dd>Use <a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerSuppressReadUntilDataSplitForcing.html">comms::option::def::FrameLayerSuppressReadUntilDataSplitForcing</a> instead. </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000178">Deprecated:</a></b></dt><dd>Use <a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerSuppressReadUntilDataSplitForcing.html">comms::option::def::FrameLayerSuppressReadUntilDataSplitForcing</a> instead. </dd></dl>
 
 </div>
 </div>

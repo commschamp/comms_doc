@@ -23,5 +23,6 @@ var searchData=
   ['_7estring_20',['~String',['../classcomms_1_1field_1_1String.html#a50e48991f8ffa75f320f240bde00b417',1,'comms::field::String']]],
   ['_7estringview_21',['~StringView',['../classcomms_1_1util_1_1StringView.html#a9096fa2522e56e06137c0c835c83ec7e',1,'comms::util::StringView']]],
   ['_7esyncprefixlayer_22',['~SyncPrefixLayer',['../classcomms_1_1frame_1_1SyncPrefixLayer.html#a67006a897a6d09ffd5781ded5c5733d0',1,'comms::frame::SyncPrefixLayer']]],
-  ['_7etransportvaluelayer_23',['~TransportValueLayer',['../classcomms_1_1frame_1_1TransportValueLayer.html#a3dd69db447ec1d5df27f52ae4e996f44',1,'comms::frame::TransportValueLayer']]]
+  ['_7esyncsuffixlayer_23',['~SyncSuffixLayer',['../classcomms_1_1frame_1_1SyncSuffixLayer.html#abcd75123f2e7b7133b52efc758205062',1,'comms::frame::SyncSuffixLayer']]],
+  ['_7etransportvaluelayer_24',['~TransportValueLayer',['../classcomms_1_1frame_1_1TransportValueLayer.html#a3dd69db447ec1d5df27f52ae4e996f44',1,'comms::frame::TransportValueLayer']]]
 ];

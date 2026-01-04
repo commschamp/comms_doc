@@ -110,12 +110,13 @@ Inheritance diagram for comms::frame::FrameLayerBase&lt; TField, TNextLayer, TDe
  <div class="center">
   <img src="classcomms_1_1frame_1_1FrameLayerBase.png" usemap="#comms::frame::FrameLayerBase_3C_20TField_2C_20TNextLayer_2C_20TDerived_2C_20TOptions_20_3E_map" alt=""/>
   <map id="comms::frame::FrameLayerBase_3C_20TField_2C_20TNextLayer_2C_20TDerived_2C_20TOptions_20_3E_map" name="comms::frame::FrameLayerBase_3C_20TField_2C_20TNextLayer_2C_20TDerived_2C_20TOptions_20_3E_map">
-<area href="classcomms_1_1frame_1_1ChecksumLayer.html" title="Protocol layer that is responsible to calculate checksum on the data written by all the wrapped inter..." alt="comms::frame::ChecksumLayer&lt; TField, TCalc, TNextLayer, TOptions &gt;" shape="rect" coords="0,56,508,80"/>
-<area href="classcomms_1_1frame_1_1ChecksumPrefixLayer.html" title="Protocol layer that is responsible to calculate checksum on the data written by all the wrapped inter..." alt="comms::frame::ChecksumPrefixLayer&lt; TField, TCalc, TNextLayer, TOptions &gt;" shape="rect" coords="518,56,1026,80"/>
-<area href="classcomms_1_1frame_1_1MsgIdLayer.html" title="Protocol layer that uses uses message ID field as a prefix to all the subsequent data written by othe..." alt="comms::frame::MsgIdLayer&lt; TField, TMessage, TAllMessages, TNextLayer, TOptions &gt;" shape="rect" coords="1036,56,1544,80"/>
-<area href="classcomms_1_1frame_1_1MsgSizeLayer.html" title="Protocol layer that uses size field as a prefix to all the subsequent data written by other (next) la..." alt="comms::frame::MsgSizeLayer&lt; TField, TNextLayer, TOptions &gt;" shape="rect" coords="1554,56,2062,80"/>
-<area href="classcomms_1_1frame_1_1SyncPrefixLayer.html" title="Protocol layer that uses &quot;sync&quot; field as a prefix to all the subsequent data written by other (next) ..." alt="comms::frame::SyncPrefixLayer&lt; TField, TNextLayer, TOptions &gt;" shape="rect" coords="2072,56,2580,80"/>
-<area href="classcomms_1_1frame_1_1TransportValueLayer.html" title="Protocol layer that reads a value from transport wrapping and reassigns it to appropriate &quot;extra tran..." alt="comms::frame::TransportValueLayer&lt; TField, TIdx, TNextLayer, TOptions &gt;" shape="rect" coords="2590,56,3098,80"/>
+<area href="classcomms_1_1frame_1_1ChecksumLayer.html" title="Frame layer that is responsible to calculate checksum on the data written by all the wrapped internal..." alt="comms::frame::ChecksumLayer&lt; TField, TCalc, TNextLayer, TOptions &gt;" shape="rect" coords="0,56,508,80"/>
+<area href="classcomms_1_1frame_1_1ChecksumPrefixLayer.html" title="Frame layer that is responsible to calculate checksum on the data written by all the wrapped internal..." alt="comms::frame::ChecksumPrefixLayer&lt; TField, TCalc, TNextLayer, TOptions &gt;" shape="rect" coords="518,56,1026,80"/>
+<area href="classcomms_1_1frame_1_1MsgIdLayer.html" title="Frame layer that uses uses message ID field as a prefix to all the subsequent data written by other (..." alt="comms::frame::MsgIdLayer&lt; TField, TMessage, TAllMessages, TNextLayer, TOptions &gt;" shape="rect" coords="1036,56,1544,80"/>
+<area href="classcomms_1_1frame_1_1MsgSizeLayer.html" title="Frame layer that uses size field as a prefix to all the subsequent data written by other (next) layer..." alt="comms::frame::MsgSizeLayer&lt; TField, TNextLayer, TOptions &gt;" shape="rect" coords="1554,56,2062,80"/>
+<area href="classcomms_1_1frame_1_1SyncPrefixLayer.html" title="Frame layer that uses &quot;sync&quot; field as a prefix to all the subsequent data written by other (next) lay..." alt="comms::frame::SyncPrefixLayer&lt; TField, TNextLayer, TOptions &gt;" shape="rect" coords="2072,56,2580,80"/>
+<area href="classcomms_1_1frame_1_1SyncSuffixLayer.html" title="Frame layer that uses &quot;sync&quot; field as a suffix (after message payload) to all the preceding data writ..." alt="comms::frame::SyncSuffixLayer&lt; TField, TNextLayer, TOptions &gt;" shape="rect" coords="2590,56,3098,80"/>
+<area href="classcomms_1_1frame_1_1TransportValueLayer.html" title="Frame layer that reads a value from transport wrapping and reassigns it to appropriate &quot;extra transpo..." alt="comms::frame::TransportValueLayer&lt; TField, TIdx, TNextLayer, TOptions &gt;" shape="rect" coords="3108,56,3616,80"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -544,7 +545,7 @@ template&lt;typename TId &gt; </div>
 </div><div class="memdoc">
 
 <p>Create message object given the ID. </p>
-<p>The default implementation is to forwards this call to the next layer. One of the layers (usually <a class="el" href="classcomms_1_1frame_1_1MsgIdLayer.html" title="Protocol layer that uses uses message ID field as a prefix to all the subsequent data written by othe...">comms::frame::MsgIdLayer</a>) hides and overrides this implementation. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
+<p>The default implementation is to forwards this call to the next layer. One of the layers (usually <a class="el" href="classcomms_1_1frame_1_1MsgIdLayer.html" title="Frame layer that uses uses message ID field as a prefix to all the subsequent data written by other (...">comms::frame::MsgIdLayer</a>) hides and overrides this implementation. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">TMsg</td><td>Type of message ID. </td></tr>
   </table>
@@ -622,8 +623,7 @@ template&lt;typename TMsg &gt; </div>
 
 <p>Default implementation of field length retrieval when message is known. </p>
 <p>Default implementation returns </p><div class="fragment"><div class="line">Field::minLength();</div>
-</div><!-- fragment --> <dl class="section note"><dt>Note</dt><dd>Can be overriden by the extending class. <br  />
- </dd></dl>
+</div><!-- fragment --> <dl class="section note"><dt>Note</dt><dd>Can be overriden by the extending class. </dd></dl>
 
 </div>
 </div>

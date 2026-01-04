@@ -113,19 +113,19 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00076" name="l00076"></a><span class="lineno"><a class="line" href="classcomms_1_1field_1_1Variant.html">   76</a></span><span class="keyword">class </span><a class="code hl_class" href="classcomms_1_1field_1_1Variant.html">Variant</a> : <span class="keyword">public</span></div>
 <div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    details::AdaptBasicFieldT&lt;</div>
 <div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>        basic::Variant&lt;</div>
-<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>            TFieldBase, </div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>            TFieldBase,</div>
 <div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>            details::OptionsParser&lt;TOptions...&gt;::ForcedMembersVersionDependency,</div>
 <div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>            TMembers</div>
-<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>        &gt;, </div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>        &gt;,</div>
 <div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>        TOptions...&gt;</div>
 <div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>{</div>
-<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>    <span class="keyword">using </span>BaseImpl = </div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>    <span class="keyword">using </span>BaseImpl =</div>
 <div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>        details::AdaptBasicFieldT&lt;</div>
 <div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>        basic::Variant&lt;</div>
-<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>            TFieldBase, </div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>            TFieldBase,</div>
 <div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>            details::OptionsParser&lt;TOptions...&gt;::ForcedMembersVersionDependency,</div>
 <div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>            TMembers</div>
-<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>        &gt;, </div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>        &gt;,</div>
 <div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>        TOptions...&gt;;</div>
 <div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span> </div>
 <div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>    <span class="keyword">static_assert</span>(<a class="code hl_struct" href="structcomms_1_1util_1_1IsTuple.html">comms::util::IsTuple&lt;TMembers&gt;::Value</a>,</div>
@@ -150,7 +150,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span> </div>
 <div class="line"><a id="l00125" name="l00125"></a><span class="lineno"><a class="line" href="classcomms_1_1field_1_1Variant.html#ab2eb6294779f735e19e2202bb751a40b">  125</a></span>    <span class="keyword">using </span><a class="code hl_typedef" href="classcomms_1_1field_1_1Variant.html#ab2eb6294779f735e19e2202bb751a40b">Members</a> = <span class="keyword">typename</span> BaseImpl::Members;</div>
 <div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span> </div>
-<div class="line"><a id="l00130" name="l00130"></a><span class="lineno"><a class="line" href="classcomms_1_1field_1_1Variant.html#a0b767e925671fe7d0a0da5c7a25729fb">  130</a></span>    <span class="keyword">using </span><a class="code hl_typedef" href="classcomms_1_1field_1_1Variant.html#a0b767e925671fe7d0a0da5c7a25729fb">FieldType</a> = <span class="keyword">typename</span> ParsedOptions::FieldType;    </div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno"><a class="line" href="classcomms_1_1field_1_1Variant.html#a0b767e925671fe7d0a0da5c7a25729fb">  130</a></span>    <span class="keyword">using </span><a class="code hl_typedef" href="classcomms_1_1field_1_1Variant.html#a0b767e925671fe7d0a0da5c7a25729fb">FieldType</a> = <span class="keyword">typename</span> ParsedOptions::FieldType;</div>
 <div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span> </div>
 <div class="line"><a id="l00134" name="l00134"></a><span class="lineno"><a class="line" href="classcomms_1_1field_1_1Variant.html#a8736711d21743415c04a7de54f1cc887">  134</a></span>    <a class="code hl_function" href="classcomms_1_1field_1_1Variant.html#a8736711d21743415c04a7de54f1cc887">Variant</a>() = <span class="keywordflow">default</span>;</div>
 <div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span> </div>
@@ -186,28 +186,28 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00164" name="l00164"></a><span class="lineno"><a class="line" href="classcomms_1_1field_1_1Variant.html#a7cd2786b5ca9d7c568e7a1239bc5b41a">  164</a></span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classcomms_1_1field_1_1Variant.html#a7cd2786b5ca9d7c568e7a1239bc5b41a">hasEmptySerialization</a>()</div>
 <div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>    {</div>
 <div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>        <span class="keywordflow">return</span> ParsedOptions::HasEmptySerialization;</div>
-<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>    }    </div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>    }</div>
 </div>
 <div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span> </div>
 <div class="foldopen" id="foldopen00171" data-start="{" data-end="}">
 <div class="line"><a id="l00171" name="l00171"></a><span class="lineno"><a class="line" href="classcomms_1_1field_1_1Variant.html#abf66b2065802af91dcbb064647517df5">  171</a></span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classcomms_1_1field_1_1Variant.html#abf66b2065802af91dcbb064647517df5">hasFieldType</a>()</div>
 <div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>    {</div>
 <div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>        <span class="keywordflow">return</span> ParsedOptions::HasFieldType;</div>
-<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>    }  </div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>    }</div>
 </div>
 <div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span> </div>
 <div class="foldopen" id="foldopen00178" data-start="{" data-end="}">
 <div class="line"><a id="l00178" name="l00178"></a><span class="lineno"><a class="line" href="classcomms_1_1field_1_1Variant.html#a5541d789d8e0a794c7d5362dabf684a3">  178</a></span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classcomms_1_1field_1_1Variant.html#a5541d789d8e0a794c7d5362dabf684a3">hasFixedValue</a>()</div>
 <div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>    {</div>
 <div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>        <span class="keywordflow">return</span> ParsedOptions::HasFixedValue;</div>
-<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>    }   </div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>    }</div>
 </div>
 <div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span> </div>
 <div class="foldopen" id="foldopen00185" data-start="{" data-end="}">
 <div class="line"><a id="l00185" name="l00185"></a><span class="lineno"><a class="line" href="classcomms_1_1field_1_1Variant.html#ad1bda1cabeed3b7849ac1d0e6a8e880f">  185</a></span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classcomms_1_1field_1_1Variant.html#ad1bda1cabeed3b7849ac1d0e6a8e880f">hasName</a>()</div>
 <div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>    {</div>
 <div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>        <span class="keywordflow">return</span> ParsedOptions::HasName;</div>
-<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>    }       </div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>    }</div>
 </div>
 <div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span> </div>
 <div class="foldopen" id="foldopen00192" data-start="{" data-end="}">
@@ -236,7 +236,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00214" name="l00214"></a><span class="lineno"><a class="line" href="classcomms_1_1field_1_1Variant.html#a8018feba9892568804ce37b2bf86510b">  214</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classcomms_1_1field_1_1Variant.html#a8018feba9892568804ce37b2bf86510b">setValue</a>(U&amp;&amp; val)</div>
 <div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span>    {</div>
 <div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>        BaseImpl::setValue(std::forward&lt;U&gt;(val));</div>
-<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>    }          </div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>    }</div>
 </div>
 <div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span> </div>
 <div class="foldopen" id="foldopen00224" data-start="{" data-end="}">
@@ -480,9 +480,9 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00552" name="l00552"></a><span class="lineno">  552</span>    <span class="keyword">static_assert</span>(!ParsedOptions::HasInvalidByDefault,</div>
 <div class="line"><a id="l00553" name="l00553"></a><span class="lineno">  553</span>            <span class="stringliteral">&quot;comms::option::def::InvalidByDefault option is not applicable to Variant field&quot;</span>);</div>
 <div class="line"><a id="l00554" name="l00554"></a><span class="lineno">  554</span>    <span class="keyword">static_assert</span>(!ParsedOptions::HasMissingOnReadFail,</div>
-<div class="line"><a id="l00555" name="l00555"></a><span class="lineno">  555</span>            <span class="stringliteral">&quot;comms::option::def::MissingOnReadFail option is not applicable to Variant field&quot;</span>);   </div>
+<div class="line"><a id="l00555" name="l00555"></a><span class="lineno">  555</span>            <span class="stringliteral">&quot;comms::option::def::MissingOnReadFail option is not applicable to Variant field&quot;</span>);</div>
 <div class="line"><a id="l00556" name="l00556"></a><span class="lineno">  556</span>    <span class="keyword">static_assert</span>(!ParsedOptions::HasMissingOnInvalid,</div>
-<div class="line"><a id="l00557" name="l00557"></a><span class="lineno">  557</span>            <span class="stringliteral">&quot;comms::option::def::MissingOnInvalid option is not applicable to Variant field&quot;</span>);              </div>
+<div class="line"><a id="l00557" name="l00557"></a><span class="lineno">  557</span>            <span class="stringliteral">&quot;comms::option::def::MissingOnInvalid option is not applicable to Variant field&quot;</span>);</div>
 <div class="line"><a id="l00558" name="l00558"></a><span class="lineno">  558</span>};</div>
 </div>
 <div class="line"><a id="l00559" name="l00559"></a><span class="lineno">  559</span> </div>
@@ -594,7 +594,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00674" name="l00674"></a><span class="lineno">  674</span> </div>
 <div class="line"><a id="l00675" name="l00675"></a><span class="lineno">  675</span>    <span class="keywordflow">if</span> (!field2.<a class="code hl_function" href="classcomms_1_1field_1_1Variant.html#ae3bc41a648140a8434c542b66cca041e">currentFieldValid</a>()) {</div>
 <div class="line"><a id="l00676" name="l00676"></a><span class="lineno">  676</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00677" name="l00677"></a><span class="lineno">  677</span>    }    </div>
+<div class="line"><a id="l00677" name="l00677"></a><span class="lineno">  677</span>    }</div>
 <div class="line"><a id="l00678" name="l00678"></a><span class="lineno">  678</span> </div>
 <div class="line"><a id="l00679" name="l00679"></a><span class="lineno">  679</span>    <span class="keywordflow">if</span> (field1.<a class="code hl_function" href="classcomms_1_1field_1_1Variant.html#a20b3323d7a94321da9acadc097bc5f36">currentField</a>() &lt; field2.<a class="code hl_function" href="classcomms_1_1field_1_1Variant.html#a20b3323d7a94321da9acadc097bc5f36">currentField</a>()) {</div>
 <div class="line"><a id="l00680" name="l00680"></a><span class="lineno">  680</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
@@ -606,7 +606,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00686" name="l00686"></a><span class="lineno">  686</span> </div>
 <div class="line"><a id="l00687" name="l00687"></a><span class="lineno">  687</span>    <span class="keywordflow">if</span> (&amp;field1 == &amp;field2) {</div>
 <div class="line"><a id="l00688" name="l00688"></a><span class="lineno">  688</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00689" name="l00689"></a><span class="lineno">  689</span>    }    </div>
+<div class="line"><a id="l00689" name="l00689"></a><span class="lineno">  689</span>    }</div>
 <div class="line"><a id="l00690" name="l00690"></a><span class="lineno">  690</span> </div>
 <div class="line"><a id="l00691" name="l00691"></a><span class="lineno">  691</span>    <span class="keywordtype">bool</span> result = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00692" name="l00692"></a><span class="lineno">  692</span>    field1.<a class="code hl_function" href="classcomms_1_1field_1_1Variant.html#a6bdfe5b65c5b74b010eee7e1078c10f5">currentFieldExec</a>(details::makeVariantLessCompHelper(field2, result));</div>
@@ -662,25 +662,22 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00781" name="l00781"></a><span class="lineno">  781</span><span class="preprocessor">    COMMS_DO_VARIANT_MEM_ACC_FUNC(asVariant(), __VA_ARGS__)</span></div>
 </div>
 <div class="line"><a id="l00782" name="l00782"></a><span class="lineno">  782</span> </div>
-<div class="line"><a id="l00783" name="l00783"></a><span class="lineno">  783</span> </div>
-<div class="foldopen" id="foldopen00794" data-start="" data-end="">
-<div class="line"><a id="l00794" name="l00794"></a><span class="lineno"><a class="line" href="classcomms_1_1field_1_1Variant.html#a7b15e387e5c2a162bb0fad3f8fb77606">  794</a></span><span class="preprocessor">#define COMMS_VARIANT_MEMBERS_ACCESS_NOTEMPLATE(...) \</span></div>
-<div class="line"><a id="l00795" name="l00795"></a><span class="lineno">  795</span><span class="preprocessor">    COMMS_EXPAND(COMMS_DEFINE_FIELD_ENUM(__VA_ARGS__)) \</span></div>
-<div class="line"><a id="l00796" name="l00796"></a><span class="lineno">  796</span><span class="preprocessor">    COMMS_DO_VARIANT_MEM_ACC_FUNC_NOTEMPLATE(__VA_ARGS__)</span></div>
+<div class="foldopen" id="foldopen00793" data-start="" data-end="">
+<div class="line"><a id="l00793" name="l00793"></a><span class="lineno"><a class="line" href="classcomms_1_1field_1_1Variant.html#a7b15e387e5c2a162bb0fad3f8fb77606">  793</a></span><span class="preprocessor">#define COMMS_VARIANT_MEMBERS_ACCESS_NOTEMPLATE(...) \</span></div>
+<div class="line"><a id="l00794" name="l00794"></a><span class="lineno">  794</span><span class="preprocessor">    COMMS_EXPAND(COMMS_DEFINE_FIELD_ENUM(__VA_ARGS__)) \</span></div>
+<div class="line"><a id="l00795" name="l00795"></a><span class="lineno">  795</span><span class="preprocessor">    COMMS_DO_VARIANT_MEM_ACC_FUNC_NOTEMPLATE(__VA_ARGS__)</span></div>
 </div>
-<div class="line"><a id="l00797" name="l00797"></a><span class="lineno">  797</span> </div>
-<div class="foldopen" id="foldopen00948" data-start="" data-end="">
-<div class="line"><a id="l00948" name="l00948"></a><span class="lineno"><a class="line" href="classcomms_1_1field_1_1Variant.html#a7b12d7388ea81343e0c77a92264c8931">  948</a></span><span class="preprocessor">#define COMMS_VARIANT_MEMBERS_NAMES(...) \</span></div>
-<div class="line"><a id="l00949" name="l00949"></a><span class="lineno">  949</span><span class="preprocessor">    COMMS_EXPAND(COMMS_VARIANT_MEMBERS_ACCESS(__VA_ARGS__)) \</span></div>
-<div class="line"><a id="l00950" name="l00950"></a><span class="lineno">  950</span><span class="preprocessor">    COMMS_EXPAND(COMMS_DO_FIELD_TYPEDEF(typename Base::Members, Field_, FieldIdx_, __VA_ARGS__))</span></div>
+<div class="line"><a id="l00796" name="l00796"></a><span class="lineno">  796</span> </div>
+<div class="foldopen" id="foldopen00947" data-start="" data-end="">
+<div class="line"><a id="l00947" name="l00947"></a><span class="lineno"><a class="line" href="classcomms_1_1field_1_1Variant.html#a7b12d7388ea81343e0c77a92264c8931">  947</a></span><span class="preprocessor">#define COMMS_VARIANT_MEMBERS_NAMES(...) \</span></div>
+<div class="line"><a id="l00948" name="l00948"></a><span class="lineno">  948</span><span class="preprocessor">    COMMS_EXPAND(COMMS_VARIANT_MEMBERS_ACCESS(__VA_ARGS__)) \</span></div>
+<div class="line"><a id="l00949" name="l00949"></a><span class="lineno">  949</span><span class="preprocessor">    COMMS_EXPAND(COMMS_DO_FIELD_TYPEDEF(typename Base::Members, Field_, FieldIdx_, __VA_ARGS__))</span></div>
 </div>
-<div class="line"><a id="l00951" name="l00951"></a><span class="lineno">  951</span> </div>
+<div class="line"><a id="l00950" name="l00950"></a><span class="lineno">  950</span> </div>
+<div class="line"><a id="l00951" name="l00951"></a><span class="lineno">  951</span>}  <span class="comment">// namespace field</span></div>
 <div class="line"><a id="l00952" name="l00952"></a><span class="lineno">  952</span> </div>
-<div class="line"><a id="l00953" name="l00953"></a><span class="lineno">  953</span>}  <span class="comment">// namespace field</span></div>
+<div class="line"><a id="l00953" name="l00953"></a><span class="lineno">  953</span>}  <span class="comment">// namespace comms</span></div>
 <div class="line"><a id="l00954" name="l00954"></a><span class="lineno">  954</span> </div>
-<div class="line"><a id="l00955" name="l00955"></a><span class="lineno">  955</span>}  <span class="comment">// namespace comms</span></div>
-<div class="line"><a id="l00956" name="l00956"></a><span class="lineno">  956</span> </div>
-<div class="line"><a id="l00957" name="l00957"></a><span class="lineno">  957</span> </div>
 <div class="ttc" id="aErrorStatus_8h_html"><div class="ttname"><a href="ErrorStatus_8h.html">ErrorStatus.h</a></div><div class="ttdoc">This file contain definition of error statuses used by comms module.</div></div>
 <div class="ttc" id="aTuple_8h_html"><div class="ttname"><a href="Tuple_8h.html">Tuple.h</a></div><div class="ttdoc">Contains various tuple type manipulation classes and functions.</div></div>
 <div class="ttc" id="aclasscomms_1_1field_1_1Variant_html"><div class="ttname"><a href="classcomms_1_1field_1_1Variant.html">comms::field::Variant</a></div><div class="ttdoc">Defines a &quot;variant&quot; field, that can contain any of the provided ones.</div><div class="ttdef"><b>Definition</b> Variant.h:84</div></div>

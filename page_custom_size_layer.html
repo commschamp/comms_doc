@@ -73,8 +73,7 @@ $(function() {
   <div class="headertitle"><div class="title">Defining Custom Message Size Frame Layer</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p>The <b>COMMS</b> library provides default <a class="el" href="classcomms_1_1frame_1_1MsgSizeLayer.html">comms::frame::MsgSizeLayer</a> <br  />
- frame layer to handle remaining length information in the protocol framing. However, it may be insufficient (or incorrect) for some particular use cases, such as using <b>bitfield</b> field to store both remaining size (length) and some extra flags. The <a class="el" href="page_frame_tutorial.html#page_frame_tutorial_new_layers">Implementing New Layers</a> section of the <a class="el" href="page_frame_tutorial.html">Frame Definition Tutorial</a> page explains how to define new (custom) protocol layer.</p>
+<div class="textblock"><p>The <b>COMMS</b> library provides default <a class="el" href="classcomms_1_1frame_1_1MsgSizeLayer.html">comms::frame::MsgSizeLayer</a> frame layer to handle remaining length information in the protocol framing. However, it may be insufficient (or incorrect) for some particular use cases, such as using <b>bitfield</b> field to store both remaining size (length) and some extra flags. The <a class="el" href="page_frame_tutorial.html#page_frame_tutorial_new_layers">Implementing New Layers</a> section of the <a class="el" href="page_frame_tutorial.html">Frame Definition Tutorial</a> page explains how to define new (custom) protocol layer.</p>
 <p>However, since <b>v1.2</b> COMMS library provides an ability to extend the existing definition of <a class="el" href="classcomms_1_1frame_1_1MsgSizeLayer.html">comms::frame::MsgSizeLayer</a> and customize some bits and pieces. Let's implement the mentioned example of sharing the same byte for message length and some flags.</p>
 <p>For this example the protocol framing is defined to be </p><div class="fragment"><div class="line">ID | SIZE | PAYLOAD</div>
 </div><!-- fragment --><p> <b>Note</b>, that <b>ID</b> layer, which is responsible to create proper message object, precedes the <b>SIZE</b> one.</p>
@@ -123,7 +122,7 @@ $(function() {
 <div class="line"> </div>
 <div class="line">} <span class="comment">// namespace my_prot</span></div>
 <div class="ttc" id="aclasscomms_1_1Message_html"><div class="ttname"><a href="classcomms_1_1Message.html">comms::Message</a></div><div class="ttdoc">Main interface class for all the messages.</div><div class="ttdef"><b>Definition</b> Message.h:79</div></div>
-<div class="ttc" id="aclasscomms_1_1field_1_1BitmaskValue_html"><div class="ttname"><a href="classcomms_1_1field_1_1BitmaskValue.html">comms::field::BitmaskValue</a></div><div class="ttdoc">Bitmask value field.</div><div class="ttdef"><b>Definition</b> BitmaskValue.h:106</div></div>
+<div class="ttc" id="aclasscomms_1_1field_1_1BitmaskValue_html"><div class="ttname"><a href="classcomms_1_1field_1_1BitmaskValue.html">comms::field::BitmaskValue</a></div><div class="ttdoc">Bitmask value field.</div><div class="ttdef"><b>Definition</b> BitmaskValue.h:105</div></div>
 </div><!-- fragment --><p> Just to refresh the reader's memory: the usage of COMMS_MSG_TRANSPORT_FIELDS_NAMES() macro for the interface definition will generate <b>transportField_flags()</b> convenience member function to access the stored <b>flags</b> field, while usage of COMMS_BITMASK_BITS_SEQ() in the flags field definition will genereate <b>getBitValue_X()</b> and <b>setBitValue_X()</b> convenience member functions to get / set values of the bits (where X is one of the defined names: <b>bit0</b>, <b>bit1</b>, <b>bit2</b>, and <b>bit3</b>).</p>
 <p>Now, let's define the <b>bitfield</b> field, that splits two bytes to store remaining length (in lower 12 bits) as well as extra flags (in upper 4 bits) </p><div class="fragment"><div class="line"><span class="keyword">namespace </span>my_prot</div>
 <div class="line">{</div>
@@ -166,7 +165,7 @@ $(function() {
 <div class="line"><span class="keyword">public</span>:</div>
 <div class="line">    <span class="comment">// Repeat types defined in the base class (not visible by default)</span></div>
 <div class="line">    <span class="keyword">using </span>Field = <span class="keyword">typename</span> Base::Field; <span class="comment">// same as SizeAndFlagsField</span></div>
-<div class="line">    </div>
+<div class="line"> </div>
 <div class="line">    <span class="comment">// Retrieve remaining length value from the given SizeAndFlagsField field</span></div>
 <div class="line">    <span class="keyword">static</span> std::size_t getRemainingSizeFromField(<span class="keyword">const</span> Field&amp; field)</div>
 <div class="line">    {</div>
@@ -198,7 +197,7 @@ $(function() {
 <div class="line">};</div>
 <div class="line"> </div>
 <div class="line">} <span class="comment">// namespace my_prot</span></div>
-<div class="ttc" id="aclasscomms_1_1frame_1_1MsgSizeLayer_html"><div class="ttname"><a href="classcomms_1_1frame_1_1MsgSizeLayer.html">comms::frame::MsgSizeLayer</a></div><div class="ttdoc">Protocol layer that uses size field as a prefix to all the subsequent data written by other (next) la...</div><div class="ttdef"><b>Definition</b> MsgSizeLayer.h:50</div></div>
+<div class="ttc" id="aclasscomms_1_1frame_1_1MsgSizeLayer_html"><div class="ttname"><a href="classcomms_1_1frame_1_1MsgSizeLayer.html">comms::frame::MsgSizeLayer</a></div><div class="ttdoc">Frame layer that uses size field as a prefix to all the subsequent data written by other (next) layer...</div><div class="ttdef"><b>Definition</b> MsgSizeLayer.h:50</div></div>
 </div><!-- fragment --><p> The <a class="el" href="classcomms_1_1frame_1_1MsgSizeLayer.html">comms::frame::MsgSizeLayer</a> doesn't have any virtual functions and as the result not able to provide any polymorphic behavior. In order to be able to extend its default functionality there is a need to use <a href="https://en.wikipedia.org/wiki/Curiously_recurring_template_pattern">Curiously Recurring Template Pattern</a>. It is done by passing <a class="el" href="structcomms_1_1option_1_1def_1_1ExtendingClass.html">comms::option::def::ExtendingClass</a> extension option with the type of the layer class being defined to the <a class="el" href="classcomms_1_1frame_1_1MsgSizeLayer.html">comms::frame::MsgSizeLayer</a>.</p>
 <p>The extending class can customize the default behavior by overriding the listed below functions. They do not necessarily need to be <b>static</b>, accessing inner private state of the layer object is also acceptable. </p><ul>
 <li><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac4c4e7ddfbadca13b1fb358dfce0c25a">doReadField()</a> - Member function that is invoked to read field's value. </li>
@@ -212,7 +211,7 @@ $(function() {
 <div class="line">{</div>
 <div class="line"> </div>
 <div class="line"><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TMessage, <span class="keyword">typename</span> TAllMessages&gt;</div>
-<div class="line"><span class="keyword">struct </span>Frame1 : <span class="keyword">public</span> </div>
+<div class="line"><span class="keyword">struct </span>Frame1 : <span class="keyword">public</span></div>
 <div class="line">    <a class="code hl_class" href="classcomms_1_1frame_1_1MsgIdLayer.html">comms::frame::MsgIdLayer</a>&lt;                     <span class="comment">// ID</span></div>
 <div class="line">        comms::feild::EnumValue&lt;FieldBase, MsgId&gt;,</div>
 <div class="line">        TMessage,</div>
@@ -227,7 +226,7 @@ $(function() {
 <div class="line">};</div>
 <div class="line"> </div>
 <div class="line">} <span class="comment">// namespace my_prot</span></div>
-<div class="ttc" id="aclasscomms_1_1frame_1_1MsgIdLayer_html"><div class="ttname"><a href="classcomms_1_1frame_1_1MsgIdLayer.html">comms::frame::MsgIdLayer</a></div><div class="ttdoc">Protocol layer that uses uses message ID field as a prefix to all the subsequent data written by othe...</div><div class="ttdef"><b>Definition</b> MsgIdLayer.h:71</div></div>
+<div class="ttc" id="aclasscomms_1_1frame_1_1MsgIdLayer_html"><div class="ttname"><a href="classcomms_1_1frame_1_1MsgIdLayer.html">comms::frame::MsgIdLayer</a></div><div class="ttdoc">Frame layer that uses uses message ID field as a prefix to all the subsequent data written by other (...</div><div class="ttdef"><b>Definition</b> MsgIdLayer.h:72</div></div>
 </div><!-- fragment --><p>For completeness of the picture, let's also do similar example when <b>SIZE</b> precedes the <b>ID</b>. </p><div class="fragment"><div class="line">SIZE | ID | PAYLOAD</div>
 </div><!-- fragment --><p> The main problem with such scenario is that message object is created by the <b>ID</b> layer (<a class="el" href="classcomms_1_1frame_1_1MsgIdLayer.html">comms::frame::MsgIdLayer</a>), and is not available in <b>beforeRead()</b> member function the <a class="el" href="classcomms_1_1frame_1_1MsgSizeLayer.html">comms::frame::MsgSizeLayer</a> invokes. <b>However</b>, the flags may influence the way the message payload is being processed, so the flags expected to be already assigned to message object before message body is being read (before read operation reaches <a class="el" href="classcomms_1_1frame_1_1MsgDataLayer.html">comms::frame::MsgDataLayer</a>).</p>
 <p>In order to resolve such case there is a need to do a bit of cheating by introducing <b>pseudo</b> layer to manage <a class="el" href="page_frame_tutorial.html#page_frame_tutorial_transport_value">Extra Transport Values</a> after the <b>ID</b> layer and before the <b>PAYLOAD</b>. </p><div class="fragment"><div class="line">SIZE | ID | FLAGS (pseudo) | PAYLOAD</div>
@@ -250,7 +249,7 @@ $(function() {
 <div class="line"><span class="keyword">public</span>:</div>
 <div class="line">    <span class="comment">// Repeat types defined in the base class (not visible by default)</span></div>
 <div class="line">    <span class="keyword">using </span>Field = <span class="keyword">typename</span> Base::Field; <span class="comment">// same as SizeAndFlagsField</span></div>
-<div class="line">    </div>
+<div class="line"> </div>
 <div class="line">    <span class="comment">// Retrieve remaining length value from the given SizeAndFlagsField field</span></div>
 <div class="line">    <span class="keyword">static</span> std::size_t getRemainingSizeFromField(<span class="keyword">const</span> Field&amp; field)</div>
 <div class="line">    {</div>
@@ -262,7 +261,7 @@ $(function() {
 <div class="line">    <span class="keywordtype">void</span> beforeRead(<span class="keyword">const</span> Field&amp; field, TMsg* msg)</div>
 <div class="line">    {</div>
 <div class="line">        assert(msg == <span class="keyword">nullptr</span>); <span class="comment">// message is not created yet</span></div>
-<div class="line">        <span class="keyword">auto</span>&amp; pseudoFlagsLayer = Base::nextLayer().nextLayer(); </div>
+<div class="line">        <span class="keyword">auto</span>&amp; pseudoFlagsLayer = Base::nextLayer().nextLayer();</div>
 <div class="line">        pseudoFlagsLayer.pseudoField().value() = field.field_flags().value();</div>
 <div class="line">    }</div>
 <div class="line"> </div>
@@ -286,17 +285,17 @@ $(function() {
 <div class="line">{</div>
 <div class="line"> </div>
 <div class="line"><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TMessage, <span class="keyword">typename</span> TAllMessages&gt;</div>
-<div class="line"><span class="keyword">struct </span>Frame2 : <span class="keyword">public</span> </div>
-<div class="line">    MsgSizeAndFlagsLayer&lt;                                        <span class="comment">// SIZE + FLAGS </span></div>
+<div class="line"><span class="keyword">struct </span>Frame2 : <span class="keyword">public</span></div>
+<div class="line">    MsgSizeAndFlagsLayer&lt;                                        <span class="comment">// SIZE + FLAGS</span></div>
 <div class="line">        comms::frame::MsgIdLayer&lt;                             <span class="comment">// ID</span></div>
 <div class="line">            comms::feild::EnumValue&lt;FieldBase, MsgId&gt;</div>
 <div class="line">            TMessage,</div>
 <div class="line">            TAllMessages,</div>
 <div class="line">            comms::frame::TransportValueLayer&lt;                <span class="comment">// FLAGS</span></div>
-<div class="line">                comms::field::IntValue&lt;FieldBase, std::uint8_t&gt;, </div>
-<div class="line">                0U,                                              </div>
-<div class="line">                comms::frame::MsgDataLayer&lt;&gt;,                 <span class="comment">// PAYLOAD      </span></div>
-<div class="line">                comms::option::def::PseudoValue                  <span class="comment">// Make flags &quot;pseudo&quot; </span></div>
+<div class="line">                comms::field::IntValue&lt;FieldBase, std::uint8_t&gt;,</div>
+<div class="line">                0U,</div>
+<div class="line">                comms::frame::MsgDataLayer&lt;&gt;,                 <span class="comment">// PAYLOAD</span></div>
+<div class="line">                comms::option::def::PseudoValue                  <span class="comment">// Make flags &quot;pseudo&quot;</span></div>
 <div class="line">            &gt;</div>
 <div class="line">        &gt;</div>
 <div class="line">    &gt;</div>

@@ -152,7 +152,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>                FixedLengthLenFieldTag,</div>
 <div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>                VarLengthLenFieldTag</div>
 <div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>            &gt;;</div>
-<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>                    </div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
 <div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>        <span class="keywordflow">return</span> lengthInternal(LenFieldLengthTag());</div>
 <div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    }</div>
 <div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span> </div>
@@ -201,7 +201,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>            m_elemLen = 0U;</div>
 <div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1a505a83f220c02df2f85c3810cd9ceb38">ErrorStatus::Success</a>;</div>
 <div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>        }</div>
-<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>                </div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span> </div>
 <div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>        <span class="keyword">auto</span> es = readLen(iter, len);</div>
 <div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>        <span class="keywordflow">if</span> (es != <a class="code hl_enumvalue" href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1a505a83f220c02df2f85c3810cd9ceb38">comms::ErrorStatus::Success</a>) {</div>
 <div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>            <span class="keywordflow">return</span> es;</div>
@@ -336,7 +336,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span>        std::size_t prefixLen = 0U;</div>
 <div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>        <span class="keywordflow">if</span> (!BaseImpl::getValue().empty()) {</div>
 <div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span>            LenField lenField;</div>
-<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span>            lenField.setValue( </div>
+<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span>            lenField.setValue(</div>
 <div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span>                    std::min(BaseImpl::minElementLength(), std::size_t(MaxAllowedElemLength)));</div>
 <div class="line"><a id="l00257" name="l00257"></a><span class="lineno">  257</span>            prefixLen = lenField.length();</div>
 <div class="line"><a id="l00258" name="l00258"></a><span class="lineno">  258</span>        }</div>
@@ -412,13 +412,10 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span> </div>
 <div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span>}  <span class="comment">// namespace comms</span></div>
 <div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span> </div>
-<div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span> </div>
-<div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span> </div>
-<div class="line"><a id="l00333" name="l00333"></a><span class="lineno">  333</span> </div>
 <div class="ttc" id="aAssert_8h_html"><div class="ttname"><a href="Assert_8h.html">Assert.h</a></div><div class="ttdoc">This file contains classes required for generic custom assertion functionality.</div></div>
-<div class="ttc" id="aAssert_8h_html_a941aec86290602caa61d86b671aea550"><div class="ttname"><a href="Assert_8h.html#a941aec86290602caa61d86b671aea550">COMMS_ASSERT</a></div><div class="ttdeci">#define COMMS_ASSERT(expr)</div><div class="ttdoc">Generic assert macro.</div><div class="ttdef"><b>Definition</b> Assert.h:170</div></div>
+<div class="ttc" id="aAssert_8h_html_a941aec86290602caa61d86b671aea550"><div class="ttname"><a href="Assert_8h.html#a941aec86290602caa61d86b671aea550">COMMS_ASSERT</a></div><div class="ttdeci">#define COMMS_ASSERT(expr)</div><div class="ttdoc">Generic assert macro.</div><div class="ttdef"><b>Definition</b> Assert.h:168</div></div>
 <div class="ttc" id="aErrorStatus_8h_html"><div class="ttname"><a href="ErrorStatus_8h.html">ErrorStatus.h</a></div><div class="ttdoc">This file contain definition of error statuses used by comms module.</div></div>
-<div class="ttc" id="anamespacecomms_1_1option_html_a449607d7b8ede229621cb6a505854cdd"><div class="ttname"><a href="namespacecomms_1_1option.html#a449607d7b8ede229621cb6a505854cdd">comms::option::SequenceElemFixedSerLengthFieldPrefix</a></div><div class="ttdeci">comms::option::def::SequenceElemFixedSerLengthFieldPrefix&lt; TField, TReadErrorStatus &gt; SequenceElemFixedSerLengthFieldPrefix</div><div class="ttdoc">Same as comms::option::def::SequenceElemFixedSerLengthFieldPrefix.</div><div class="ttdef"><b>Definition</b> options.h:1567</div></div>
+<div class="ttc" id="anamespacecomms_1_1option_html_a449607d7b8ede229621cb6a505854cdd"><div class="ttname"><a href="namespacecomms_1_1option.html#a449607d7b8ede229621cb6a505854cdd">comms::option::SequenceElemFixedSerLengthFieldPrefix</a></div><div class="ttdeci">comms::option::def::SequenceElemFixedSerLengthFieldPrefix&lt; TField, TReadErrorStatus &gt; SequenceElemFixedSerLengthFieldPrefix</div><div class="ttdoc">Same as comms::option::def::SequenceElemFixedSerLengthFieldPrefix.</div><div class="ttdef"><b>Definition</b> options.h:1578</div></div>
 <div class="ttc" id="anamespacecomms_html"><div class="ttname"><a href="namespacecomms.html">comms</a></div><div class="ttdoc">Main namespace for all classes / functions of COMMS library.</div></div>
 <div class="ttc" id="anamespacecomms_html_a0a259a03d68bce98b4a129fb34aaa2e1"><div class="ttname"><a href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1">comms::ErrorStatus</a></div><div class="ttdeci">ErrorStatus</div><div class="ttdoc">Error statuses reported by the Communication module.</div><div class="ttdef"><b>Definition</b> ErrorStatus.h:17</div></div>
 <div class="ttc" id="anamespacecomms_html_a0a259a03d68bce98b4a129fb34aaa2e1a505a83f220c02df2f85c3810cd9ceb38"><div class="ttname"><a href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1a505a83f220c02df2f85c3810cd9ceb38">comms::ErrorStatus::Success</a></div><div class="ttdeci">@ Success</div><div class="ttdoc">Used to indicate successful outcome of the operation.</div></div>

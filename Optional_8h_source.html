@@ -127,7 +127,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
 <div class="line"><a id="l00072" name="l00072"></a><span class="lineno"><a class="line" href="classcomms_1_1field_1_1Optional.html#a9e90125f3dac2f347ae301af3c15ef37">   72</a></span>    <span class="keyword">using </span><a class="code hl_enumeration" href="namespacecomms_1_1field.html#ab1a00acfb597ac892cc9d5a73740ad9e">Mode</a> = <a class="code hl_enumeration" href="namespacecomms_1_1field.html#ab1a00acfb597ac892cc9d5a73740ad9e">OptionalMode</a>;</div>
 <div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span> </div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno"><a class="line" href="classcomms_1_1field_1_1Optional.html#af0ee3a65be5fcd5540dd4dce455d7e8f">   77</a></span>    <span class="keyword">using </span><a class="code hl_typedef" href="classcomms_1_1field_1_1Optional.html#af0ee3a65be5fcd5540dd4dce455d7e8f">FieldType</a> = <span class="keyword">typename</span> ParsedOptions::FieldType;    </div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno"><a class="line" href="classcomms_1_1field_1_1Optional.html#af0ee3a65be5fcd5540dd4dce455d7e8f">   77</a></span>    <span class="keyword">using </span><a class="code hl_typedef" href="classcomms_1_1field_1_1Optional.html#af0ee3a65be5fcd5540dd4dce455d7e8f">FieldType</a> = <span class="keyword">typename</span> ParsedOptions::FieldType;</div>
 <div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span> </div>
 <div class="line"><a id="l00081" name="l00081"></a><span class="lineno"><a class="line" href="classcomms_1_1field_1_1Optional.html#a10731b095f8ed116811d6266e41dfd48">   81</a></span>    <a class="code hl_function" href="classcomms_1_1field_1_1Optional.html#a10731b095f8ed116811d6266e41dfd48">Optional</a>() = <span class="keywordflow">default</span>;</div>
 <div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span> </div>
@@ -173,28 +173,28 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00128" name="l00128"></a><span class="lineno"><a class="line" href="classcomms_1_1field_1_1Optional.html#ae59ce83c3e054d1324d1237112852a41">  128</a></span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classcomms_1_1field_1_1Optional.html#ae59ce83c3e054d1324d1237112852a41">hasEmptySerialization</a>()</div>
 <div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>    {</div>
 <div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>        <span class="keywordflow">return</span> ParsedOptions::HasEmptySerialization;</div>
-<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>    } </div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>    }</div>
 </div>
 <div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span> </div>
 <div class="foldopen" id="foldopen00135" data-start="{" data-end="}">
 <div class="line"><a id="l00135" name="l00135"></a><span class="lineno"><a class="line" href="classcomms_1_1field_1_1Optional.html#a81a4c3a2723a84f6fa5ff20459f5e14f">  135</a></span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classcomms_1_1field_1_1Optional.html#a81a4c3a2723a84f6fa5ff20459f5e14f">hasFieldType</a>()</div>
 <div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>    {</div>
 <div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>        <span class="keywordflow">return</span> ParsedOptions::HasFieldType;</div>
-<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>    }      </div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>    }</div>
 </div>
 <div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span> </div>
 <div class="foldopen" id="foldopen00142" data-start="{" data-end="}">
 <div class="line"><a id="l00142" name="l00142"></a><span class="lineno"><a class="line" href="classcomms_1_1field_1_1Optional.html#abb15511d21ae7faba210764818f4105d">  142</a></span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classcomms_1_1field_1_1Optional.html#abb15511d21ae7faba210764818f4105d">hasFixedValue</a>()</div>
 <div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>    {</div>
 <div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>        <span class="keywordflow">return</span> ParsedOptions::HasFixedValue;</div>
-<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>    }       </div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>    }</div>
 </div>
 <div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span> </div>
 <div class="foldopen" id="foldopen00149" data-start="{" data-end="}">
 <div class="line"><a id="l00149" name="l00149"></a><span class="lineno"><a class="line" href="classcomms_1_1field_1_1Optional.html#ab0083915d0e123a01034a71d08f0d6da">  149</a></span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classcomms_1_1field_1_1Optional.html#ab0083915d0e123a01034a71d08f0d6da">hasName</a>()</div>
 <div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>    {</div>
 <div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>        <span class="keywordflow">return</span> ParsedOptions::HasName;</div>
-<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>    } </div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>    }</div>
 </div>
 <div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span> </div>
 <div class="foldopen" id="foldopen00157" data-start="{" data-end="}">
@@ -279,7 +279,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00236" name="l00236"></a><span class="lineno"><a class="line" href="classcomms_1_1field_1_1Optional.html#a95b8d45acd544ad4de7dcf16196d0f9c">  236</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classcomms_1_1field_1_1Optional.html#a95b8d45acd544ad4de7dcf16196d0f9c">setValue</a>(U&amp;&amp; val)</div>
 <div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span>    {</div>
 <div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span>        BaseImpl::setValue(std::forward&lt;U&gt;(val));</div>
-<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span>    }          </div>
+<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span>    }</div>
 </div>
 <div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span> </div>
 <div class="foldopen" id="foldopen00242" data-start="{" data-end="}">
@@ -431,11 +431,11 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00420" name="l00420"></a><span class="lineno">  420</span>    <span class="keywordflow">if</span> (field1.getMode() != field2.getMode()) {</div>
 <div class="line"><a id="l00421" name="l00421"></a><span class="lineno">  421</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00422" name="l00422"></a><span class="lineno">  422</span>    }</div>
-<div class="line"><a id="l00423" name="l00423"></a><span class="lineno">  423</span>    </div>
+<div class="line"><a id="l00423" name="l00423"></a><span class="lineno">  423</span> </div>
 <div class="line"><a id="l00424" name="l00424"></a><span class="lineno">  424</span>    <span class="keywordflow">if</span> (field1.isMissing()) {</div>
 <div class="line"><a id="l00425" name="l00425"></a><span class="lineno">  425</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><a id="l00426" name="l00426"></a><span class="lineno">  426</span>    }</div>
-<div class="line"><a id="l00427" name="l00427"></a><span class="lineno">  427</span>    </div>
+<div class="line"><a id="l00427" name="l00427"></a><span class="lineno">  427</span> </div>
 <div class="line"><a id="l00428" name="l00428"></a><span class="lineno">  428</span>    <span class="keywordflow">return</span> field1.field() == field2.field();</div>
 <div class="line"><a id="l00429" name="l00429"></a><span class="lineno">  429</span>}</div>
 </div>
@@ -459,11 +459,11 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00454" name="l00454"></a><span class="lineno">  454</span>    <span class="keywordflow">if</span> (field1.isMissing()) {</div>
 <div class="line"><a id="l00455" name="l00455"></a><span class="lineno">  455</span>        <span class="keywordflow">return</span> !field2.isMissing();</div>
 <div class="line"><a id="l00456" name="l00456"></a><span class="lineno">  456</span>    }</div>
-<div class="line"><a id="l00457" name="l00457"></a><span class="lineno">  457</span>    </div>
+<div class="line"><a id="l00457" name="l00457"></a><span class="lineno">  457</span> </div>
 <div class="line"><a id="l00458" name="l00458"></a><span class="lineno">  458</span>    <span class="keywordflow">if</span> (field2.isMissing()) {</div>
 <div class="line"><a id="l00459" name="l00459"></a><span class="lineno">  459</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00460" name="l00460"></a><span class="lineno">  460</span>    }</div>
-<div class="line"><a id="l00461" name="l00461"></a><span class="lineno">  461</span>    </div>
+<div class="line"><a id="l00461" name="l00461"></a><span class="lineno">  461</span> </div>
 <div class="line"><a id="l00462" name="l00462"></a><span class="lineno">  462</span>    <span class="keywordflow">return</span> field1.field() &lt; field2.field();</div>
 <div class="line"><a id="l00463" name="l00463"></a><span class="lineno">  463</span>}</div>
 </div>
@@ -530,7 +530,6 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00538" name="l00538"></a><span class="lineno">  538</span> </div>
 <div class="line"><a id="l00539" name="l00539"></a><span class="lineno">  539</span>}  <span class="comment">// namespace comms</span></div>
 <div class="line"><a id="l00540" name="l00540"></a><span class="lineno">  540</span> </div>
-<div class="line"><a id="l00541" name="l00541"></a><span class="lineno">  541</span> </div>
 <div class="ttc" id="aAssert_8h_html"><div class="ttname"><a href="Assert_8h.html">Assert.h</a></div><div class="ttdoc">This file contains classes required for generic custom assertion functionality.</div></div>
 <div class="ttc" id="aErrorStatus_8h_html"><div class="ttname"><a href="ErrorStatus_8h.html">ErrorStatus.h</a></div><div class="ttdoc">This file contain definition of error statuses used by comms module.</div></div>
 <div class="ttc" id="aOptionalMode_8h_html"><div class="ttname"><a href="OptionalMode_8h.html">OptionalMode.h</a></div><div class="ttdoc">Contains definition of the mode used for comms::field::Optional fields.</div></div>

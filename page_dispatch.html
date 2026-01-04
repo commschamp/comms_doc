@@ -115,7 +115,7 @@ Dispatch of the Message Object</h1>
 <div class="ttc" id="adispatch_8h_html"><div class="ttname"><a href="dispatch_8h.html">dispatch.h</a></div><div class="ttdoc">Contains extra logic to help with dispatching message types and objects.</div></div>
 </div><!-- fragment --><p>The used name for the common interface class (see <a class="el" href="page_use_prot.html#page_use_prot_interface">Defining Message Interface Class</a>) is going to be <b>MyMessage</b> </p><div class="fragment"><div class="line"><span class="keyword">using </span>MyMessage = <a class="code hl_class" href="classcomms_1_1Message.html">comms::Message</a>&lt;...&gt;;</div>
 <div class="ttc" id="aclasscomms_1_1Message_html"><div class="ttname"><a href="classcomms_1_1Message.html">comms::Message</a></div><div class="ttdoc">Main interface class for all the messages.</div><div class="ttdef"><b>Definition</b> Message.h:79</div></div>
-</div><!-- fragment --><p>The message types that need to be supported are bundled in <b>std::tuple</b> and named <b>AllMessages</b> </p><div class="fragment"><div class="line"><span class="keyword">using </span>AllMessages = </div>
+</div><!-- fragment --><p>The message types that need to be supported are bundled in <b>std::tuple</b> and named <b>AllMessages</b> </p><div class="fragment"><div class="line"><span class="keyword">using </span>AllMessages =</div>
 <div class="line">    std::tuple&lt;</div>
 <div class="line">        Message1&lt;MyMessage&gt;,</div>
 <div class="line">        Message2&lt;MyMessage&gt;,</div>
@@ -174,7 +174,7 @@ Polymorphic</h2>
 <div class="line">    }</div>
 <div class="line">};</div>
 </div><!-- fragment --><p> <b>NOTE</b>, that the performed binary search will invoke O(log(n)) times the virtual <b>getId()</b> member function to find the appropriate dispatch method and then invoke virtual <b>dispatch()</b> one to downcast the message type and invoke appropriate <b>handle()</b> member function of the handler.</p>
-<p>There can also be a case when some message has multiple forms, that implemented as different message classes, but which share the same ID. For example </p><div class="fragment"><div class="line"><span class="keyword">using </span>AllMessages = </div>
+<p>There can also be a case when some message has multiple forms, that implemented as different message classes, but which share the same ID. For example </p><div class="fragment"><div class="line"><span class="keyword">using </span>AllMessages =</div>
 <div class="line">    std::tuple&lt;</div>
 <div class="line">        Message1&lt;MyMessage&gt;, <span class="comment">// Has ID 1</span></div>
 <div class="line">        Message2&lt;MyMessage&gt;, <span class="comment">// Has ID 2</span></div>
@@ -248,7 +248,7 @@ Linear Switch</h2>
 <div class="line">    <span class="keywordflow">default</span>:</div>
 <div class="line">        <span class="keywordflow">switch</span>(<span class="keywordtype">id</span>) {</div>
 <div class="line">            <span class="keywordflow">case</span> id_of_elem(1):</div>
-<div class="line">                return handler.handle(static_cast&lt;...&gt;(msg)); <span class="comment">// cast to appropriate type         </span></div>
+<div class="line">                return handler.handle(static_cast&lt;...&gt;(msg)); <span class="comment">// cast to appropriate type</span></div>
 <div class="line">            <span class="keywordflow">default</span>:</div>
 <div class="line">                ...</div>
 <div class="line">        };</div>
@@ -274,7 +274,7 @@ Default Way to Dispatch</h2>
 <div class="line"> </div>
 <div class="line">comms::dispatchMsg&lt;AllMessages&gt;(<span class="keywordtype">id</span>, *msg, handler);</div>
 </div><!-- fragment --><p> In such case the <b>COMMS</b> library will check whether the direct invocation over <b>dispatch()</b> member function exposed by the message interface class is possible (see <a class="el" href="page_use_prot.html#page_use_prot_interface_handle">Polymorphic Dispatch Message for Handling</a>) or the condition of O(1) <b>polymorphic</b> dispatch tables holds true (no more than 10% holes in the used IDs) and use <b>polymorphic</b> dispatch in this case. Otherwise <b>static binary search</b> one will be used.</p>
-<p>In case there are distinct message types with the same numeric ID (multiple forms of the same message), the overloaded function with extra <b>index</b> parameter is provided similar to other dispatch methods described above. </p><div class="fragment"><div class="line"><span class="keyword">using </span>AllMessages1 = </div>
+<p>In case there are distinct message types with the same numeric ID (multiple forms of the same message), the overloaded function with extra <b>index</b> parameter is provided similar to other dispatch methods described above. </p><div class="fragment"><div class="line"><span class="keyword">using </span>AllMessages1 =</div>
 <div class="line">    std::tuple&lt;</div>
 <div class="line">        Message1&lt;MyMessage&gt;,</div>
 <div class="line">        Message2&lt;MyMessage&gt;,</div>
@@ -282,7 +282,7 @@ Default Way to Dispatch</h2>
 <div class="line">    &gt;;</div>
 <div class="line">comms::dispatchMsg&lt;AllMessages1&gt;(1, msg, handler); <span class="comment">// Equivalent to using comms::dispatchMsgPolymorphic()</span></div>
 <div class="line"> </div>
-<div class="line"><span class="keyword">using </span>AllMessages2 = </div>
+<div class="line"><span class="keyword">using </span>AllMessages2 =</div>
 <div class="line">    std::tuple&lt;</div>
 <div class="line">        Message1&lt;MyMessage&gt;,</div>
 <div class="line">        Message2&lt;MyMessage&gt;,</div>
@@ -340,7 +340,7 @@ Dispatch of the Message Type</h1>
 <div class="line">    }</div>
 <div class="line">};</div>
 </div><!-- fragment --><p> Similar to <a class="el" href="page_dispatch.html#page_dispatch_message_object">Dispatch of the Message Object</a> all the mentioned below dispatch functions are defined in <b><a class="el" href="dispatch_8h.html" title="Contains extra logic to help with dispatching message types and objects.">comms/dispatch.h</a></b> header. </p><div class="fragment"><div class="line"><span class="preprocessor">#include &quot;<a class="code" href="dispatch_8h.html">comms/dispatch.h</a>&quot;</span></div>
-</div><!-- fragment --><p>The message types that need to be supported are bundled in <b>std::tuple</b> and named <b>AllMessages</b> </p><div class="fragment"><div class="line"><span class="keyword">using </span>AllMessages = </div>
+</div><!-- fragment --><p>The message types that need to be supported are bundled in <b>std::tuple</b> and named <b>AllMessages</b> </p><div class="fragment"><div class="line"><span class="keyword">using </span>AllMessages =</div>
 <div class="line">    std::tuple&lt;</div>
 <div class="line">        Message1&lt;MyMessage&gt;,</div>
 <div class="line">        Message2&lt;MyMessage&gt;,</div>
@@ -353,7 +353,7 @@ Polymorphic</h2>
 <p>Just like with <a class="el" href="page_dispatch.html#page_dispatch_message_object_polymorphic">Polymorphic</a> dispatch of the message object, <b>polymorphic</b> dispatch of the message type generates similar dispatch tables with virtual functions for O(1) or O(log(n)) runtime complexity depending on how sparse the IDs in the provided tuple are. </p><div class="fragment"><div class="line">MyHandler handler;</div>
 <div class="line"><span class="keywordtype">bool</span> typeFound = dispatchMsgTypePolymorphic&lt;AllMessages&gt;(<span class="keywordtype">id</span>, handler);</div>
 </div><!-- fragment --><p> Please see <a class="el" href="namespacecomms.html#a59f40a3a8b3c14678fa6335a36539b03">comms::dispatchMsgTypePolymorphic()</a> for reference.</p>
-<p>Please note, that in case there are distinct message types with the same numeric ID (multiple forms of the same message), the overloaded function with extra <b>index</b> parameter is also provided. </p><div class="fragment"><div class="line"><span class="keyword">using </span>AllMessages = </div>
+<p>Please note, that in case there are distinct message types with the same numeric ID (multiple forms of the same message), the overloaded function with extra <b>index</b> parameter is also provided. </p><div class="fragment"><div class="line"><span class="keyword">using </span>AllMessages =</div>
 <div class="line">    std::tuple&lt;</div>
 <div class="line">        Message1&lt;MyMessage&gt;, <span class="comment">// Has ID 1</span></div>
 <div class="line">        Message2&lt;MyMessage&gt;, <span class="comment">// Has ID 2</span></div>
@@ -373,7 +373,7 @@ Static Binary Search</h2>
 <p>Similar to <a class="el" href="page_dispatch.html#page_dispatch_message_object_static_bin_search">Static Binary Search</a> dispatch of the message object, <b>static binary search</b> dispatch of the message type generates code equivalent to mentioned folded <b>if</b> statements with O(log(n)) runtime complexity. </p><div class="fragment"><div class="line">MyHandler handler;</div>
 <div class="line"><span class="keywordtype">bool</span> typeFound = dispatchMsgTypeStaticBinSearch&lt;AllMessages&gt;(<span class="keywordtype">id</span>, handler);</div>
 </div><!-- fragment --><p> Please see <a class="el" href="namespacecomms.html#af051115c21a00a6502177712cf2e63cb">comms::dispatchMsgTypeStaticBinSearch()</a> for reference.</p>
-<p>Please note, that in case there are distinct message types with the same numeric ID (multiple forms of the same message), the overloaded function with extra <b>index</b> parameter is also provided. </p><div class="fragment"><div class="line"><span class="keyword">using </span>AllMessages = </div>
+<p>Please note, that in case there are distinct message types with the same numeric ID (multiple forms of the same message), the overloaded function with extra <b>index</b> parameter is also provided. </p><div class="fragment"><div class="line"><span class="keyword">using </span>AllMessages =</div>
 <div class="line">    std::tuple&lt;</div>
 <div class="line">        Message1&lt;MyMessage&gt;, <span class="comment">// Has ID 1</span></div>
 <div class="line">        Message2&lt;MyMessage&gt;, <span class="comment">// Has ID 2</span></div>
@@ -393,7 +393,7 @@ Linear Switch</h2>
 <p>Similar to <a class="el" href="page_dispatch.html#page_dispatch_message_object_linear_switch">Linear Switch</a> dispatch of the message object, <b>linear switch</b> dispatch of the message type generates code equivalent to mentioned folded <b>switch</b> statements with O(1) runtime complexity when compiled with <b>clang</b> compiler <b>v3.9</b> and above, and O(n) runtime complexity for other major compilers. </p><div class="fragment"><div class="line">MyHandler handler;</div>
 <div class="line"><span class="keywordtype">bool</span> typeFound = dispatchMsgTypeLinearSwitch&lt;AllMessages&gt;(<span class="keywordtype">id</span>, handler);</div>
 </div><!-- fragment --><p> Please see <a class="el" href="namespacecomms.html#a5ca49c981c039de029515c9f7398cef4">comms::dispatchMsgTypeLinearSwitch()</a> for reference.</p>
-<p>Please note, that in case there are distinct message types with the same numeric ID (multiple forms of the same message), the overloaded function with extra <b>index</b> parameter is also provided. </p><div class="fragment"><div class="line"><span class="keyword">using </span>AllMessages = </div>
+<p>Please note, that in case there are distinct message types with the same numeric ID (multiple forms of the same message), the overloaded function with extra <b>index</b> parameter is also provided. </p><div class="fragment"><div class="line"><span class="keyword">using </span>AllMessages =</div>
 <div class="line">    std::tuple&lt;</div>
 <div class="line">        Message1&lt;MyMessage&gt;, <span class="comment">// Has ID 1</span></div>
 <div class="line">        Message2&lt;MyMessage&gt;, <span class="comment">// Has ID 2</span></div>
@@ -418,7 +418,7 @@ Default Way to Dispatch</h2>
 <div class="line"> </div>
 <div class="line">comms::dispatchMsgType&lt;AllMessages&gt;(<span class="keywordtype">id</span>, handler);</div>
 </div><!-- fragment --><p> In such case the <b>COMMS</b> library will check whether the condition of O(1) <b>polymorphic</b> dispatch tables holds true (no more than 10% holes in the used IDs) and use <b>polymorphic</b> dispatch in this case. Otherwise <b>static binary search</b> one will be used.</p>
-<p>In case there are distinct message types with the same numeric ID (multiple forms of the same message), the overloaded function with extra <b>index</b> parameter is provided similar to other dispatch methods described above. </p><div class="fragment"><div class="line"><span class="keyword">using </span>AllMessages1 = </div>
+<p>In case there are distinct message types with the same numeric ID (multiple forms of the same message), the overloaded function with extra <b>index</b> parameter is provided similar to other dispatch methods described above. </p><div class="fragment"><div class="line"><span class="keyword">using </span>AllMessages1 =</div>
 <div class="line">    std::tuple&lt;</div>
 <div class="line">        Message1&lt;MyMessage&gt;,</div>
 <div class="line">        Message2&lt;MyMessage&gt;,</div>
@@ -426,7 +426,7 @@ Default Way to Dispatch</h2>
 <div class="line">    &gt;;</div>
 <div class="line">comms::dispatchMsgType&lt;AllMessages1&gt;(1, handler); <span class="comment">// Equivalent to using comms::dispatchMsgTypePolymorphic()</span></div>
 <div class="line"> </div>
-<div class="line"><span class="keyword">using </span>AllMessages2 = </div>
+<div class="line"><span class="keyword">using </span>AllMessages2 =</div>
 <div class="line">    std::tuple&lt;</div>
 <div class="line">        Message1&lt;MyMessage&gt;,</div>
 <div class="line">        Message2&lt;MyMessage&gt;,</div>

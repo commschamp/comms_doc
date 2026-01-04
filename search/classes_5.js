@@ -14,6 +14,8 @@ var searchData=
   ['framelayerbase_11',['FrameLayerBase',['../classcomms_1_1frame_1_1FrameLayerBase.html',1,'comms::frame']]],
   ['framelayerdisallowreaduntildatasplit_12',['FrameLayerDisallowReadUntilDataSplit',['../structcomms_1_1option_1_1def_1_1FrameLayerDisallowReadUntilDataSplit.html',1,'comms::option::def']]],
   ['framelayerforcereaduntildatasplit_13',['FrameLayerForceReadUntilDataSplit',['../structcomms_1_1option_1_1def_1_1FrameLayerForceReadUntilDataSplit.html',1,'comms::option::def']]],
-  ['framelayersuppressreaduntildatasplitforcing_14',['FrameLayerSuppressReadUntilDataSplitForcing',['../structcomms_1_1option_1_1def_1_1FrameLayerSuppressReadUntilDataSplitForcing.html',1,'comms::option::def']]],
-  ['frequency_15',['Frequency',['../structcomms_1_1traits_1_1units_1_1Frequency.html',1,'comms::traits::units']]]
+  ['framelayerseekfield_14',['FrameLayerSeekField',['../structcomms_1_1option_1_1def_1_1FrameLayerSeekField.html',1,'comms::option::def']]],
+  ['framelayersuppressreaduntildatasplitforcing_15',['FrameLayerSuppressReadUntilDataSplitForcing',['../structcomms_1_1option_1_1def_1_1FrameLayerSuppressReadUntilDataSplitForcing.html',1,'comms::option::def']]],
+  ['framelayerverifybeforeread_16',['FrameLayerVerifyBeforeRead',['../structcomms_1_1option_1_1def_1_1FrameLayerVerifyBeforeRead.html',1,'comms::option::def']]],
+  ['frequency_17',['Frequency',['../structcomms_1_1traits_1_1units_1_1Frequency.html',1,'comms::traits::units']]]
 ];

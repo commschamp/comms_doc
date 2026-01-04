@@ -106,7 +106,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>{</div>
 <div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span> </div>
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TMessage&gt;</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="keyword">using </span>MessageStaticNumIdBoolType = </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="keyword">using </span>MessageStaticNumIdBoolType =</div>
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <span class="keyword">typename</span> comms::util::LazyDeepConditional&lt;</div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        comms::isMessageBase&lt;TMessage&gt;()</div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    &gt;::template Type&lt;</div>
@@ -123,12 +123,12 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="keyword">    </span>{</div>
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>        <span class="keywordflow">return</span> value &amp;&amp; MessageStaticNumIdBoolType&lt;TMessage&gt;::value;</div>
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    }</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>};    </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>};</div>
 <div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TMessages&gt;</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="keyword">using </span>AllMessagesHaveStaticNumIdBoolType = </div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="keyword">using </span>AllMessagesHaveStaticNumIdBoolType =</div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    std::integral_constant&lt;</div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>        bool, </div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>        bool,</div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        <a class="code hl_function" href="namespacecomms_1_1util.html#a00e3842066fb2e5efabadc77144e360a">comms::util::tupleTypeAccumulate</a>&lt;std::tuple&lt;TMessages...&gt; &gt;(<span class="keyword">true</span>, MessageStaticNumIdCheckHelper&lt;&gt;())</div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    &gt;;</div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
@@ -159,7 +159,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span><span class="keyword">template</span> &lt;<span class="keywordtype">bool</span> TMoreThanOne, <span class="keyword">typename</span>... TParams&gt;</div>
 <div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span><span class="keyword">class </span>AllMessagesStrongSortedCheckHelper&lt;false, TMoreThanOne, TParams...&gt;</div>
 <div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>{</div>
-<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span><span class="keyword">public</span>:    </div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span>...&gt;</div>
 <div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    <span class="keyword">using </span>Type = std::false_type;</div>
 <div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>};</div>
@@ -167,7 +167,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TParams&gt;</div>
 <div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span><span class="keyword">class </span>AllMessagesStrongSortedCheckHelper&lt;true, false, TParams...&gt;</div>
 <div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>{</div>
-<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span><span class="keyword">public</span>:    </div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span>...&gt;</div>
 <div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>    <span class="keyword">using </span>Type = std::true_type;</div>
 <div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>};</div>
@@ -177,7 +177,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>{</div>
 <div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TMsg1, <span class="keyword">typename</span> TMsg2, <span class="keyword">typename</span>... TRest&gt;</div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    <span class="keyword">using </span>Type = </div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    <span class="keyword">using </span>Type =</div>
 <div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>        <span class="keyword">typename</span> <a class="code hl_struct" href="structcomms_1_1util_1_1Conditional.html">comms::util::Conditional</a>&lt;</div>
 <div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>            (TMsg1::staticMsgId() &lt; TMsg2::staticMsgId())</div>
 <div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>        &gt;::template Type&lt;</div>
@@ -192,7 +192,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span><span class="keyword">template</span> &lt;<span class="keywordtype">bool</span> TMoreThanOne, <span class="keyword">typename</span>... TParams    &gt;</div>
 <div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span><span class="keyword">class </span>AllMessagesWeakSortedCheckHelper&lt;false, TMoreThanOne, TParams...&gt;</div>
 <div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>{</div>
-<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span><span class="keyword">public</span>:    </div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TRest&gt;</div>
 <div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>    <span class="keyword">using </span>Type = std::false_type;</div>
 <div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>};</div>
@@ -200,7 +200,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TParams&gt;</div>
 <div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span><span class="keyword">class </span>AllMessagesWeakSortedCheckHelper&lt;true, false, TParams...&gt;</div>
 <div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>{</div>
-<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span><span class="keyword">public</span>:    </div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TRest&gt;</div>
 <div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>    <span class="keyword">using </span>Type = std::true_type;</div>
 <div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>};</div>
@@ -210,7 +210,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>{</div>
 <div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TMsg1, <span class="keyword">typename</span> TMsg2, <span class="keyword">typename</span>... TRest&gt;</div>
-<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>    <span class="keyword">using </span>Type = </div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>    <span class="keyword">using </span>Type =</div>
 <div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>        <span class="keyword">typename</span> <a class="code hl_struct" href="structcomms_1_1util_1_1Conditional.html">comms::util::Conditional</a>&lt;</div>
 <div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>            (TMsg1::staticMsgId() &lt;= TMsg2::staticMsgId())</div>
 <div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>        &gt;::template Type&lt;</div>
@@ -225,7 +225,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TAllMessages&gt;</div>
 <div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span><span class="keyword">struct </span>AllMessagesStrongSortedCheckHelperWrap&lt;<a class="code hl_namespace" href="namespacestd.html">std</a>::tuple&lt;TAllMessages...&gt; &gt;</div>
 <div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>{</div>
-<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> Value = </div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> Value =</div>
 <div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>        AllMessagesStrongSortedCheckHelper&lt;</div>
 <div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>            (AllMessagesHaveStaticNumIdBoolType&lt;TAllMessages...&gt;::value),</div>
 <div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>            (1U &lt; <span class="keyword">sizeof</span>...(TAllMessages))</div>
@@ -238,7 +238,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TAllMessages&gt;</div>
 <div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span><span class="keyword">struct </span>AllMessagesWeakSortedCheckHelperWrap&lt;<a class="code hl_namespace" href="namespacestd.html">std</a>::tuple&lt;TAllMessages...&gt; &gt;</div>
 <div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>{</div>
-<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> Value = </div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> Value =</div>
 <div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>        AllMessagesWeakSortedCheckHelper&lt;</div>
 <div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>            (AllMessagesHaveStaticNumIdBoolType&lt;TAllMessages...&gt;::value),</div>
 <div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>            (1U &lt; <span class="keyword">sizeof</span>...(TAllMessages))</div>
@@ -263,7 +263,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="ttc" id="aAssert_8h_html"><div class="ttname"><a href="Assert_8h.html">Assert.h</a></div><div class="ttdoc">This file contains classes required for generic custom assertion functionality.</div></div>
 <div class="ttc" id="aMessageBase_8h_html"><div class="ttname"><a href="MessageBase_8h.html">MessageBase.h</a></div><div class="ttdoc">Provides common base class for the custom messages with default implementation.</div></div>
 <div class="ttc" id="aTuple_8h_html"><div class="ttname"><a href="Tuple_8h.html">Tuple.h</a></div><div class="ttdoc">Contains various tuple type manipulation classes and functions.</div></div>
-<div class="ttc" id="anamespacecomms_1_1util_html_a00e3842066fb2e5efabadc77144e360a"><div class="ttname"><a href="namespacecomms_1_1util.html#a00e3842066fb2e5efabadc77144e360a">comms::util::tupleTypeAccumulate</a></div><div class="ttdeci">constexpr TValue tupleTypeAccumulate(const TValue &amp;value, TFunc &amp;&amp;func)</div><div class="ttdoc">Performs &quot;accumulate&quot; algorithm on every type of the tuple.</div><div class="ttdef"><b>Definition</b> Tuple.h:685</div></div>
+<div class="ttc" id="anamespacecomms_1_1util_html_a00e3842066fb2e5efabadc77144e360a"><div class="ttname"><a href="namespacecomms_1_1util.html#a00e3842066fb2e5efabadc77144e360a">comms::util::tupleTypeAccumulate</a></div><div class="ttdeci">constexpr TValue tupleTypeAccumulate(const TValue &amp;value, TFunc &amp;&amp;func)</div><div class="ttdoc">Performs &quot;accumulate&quot; algorithm on every type of the tuple.</div><div class="ttdef"><b>Definition</b> Tuple.h:683</div></div>
 <div class="ttc" id="anamespacecomms_html"><div class="ttname"><a href="namespacecomms.html">comms</a></div><div class="ttdoc">Main namespace for all classes / functions of COMMS library.</div></div>
 <div class="ttc" id="anamespacestd_html"><div class="ttname"><a href="namespacestd.html">std</a></div><div class="ttdoc">STL namespace.</div></div>
 <div class="ttc" id="astructcomms_1_1util_1_1Conditional_html"><div class="ttname"><a href="structcomms_1_1util_1_1Conditional.html">comms::util::Conditional</a></div><div class="ttdoc">Replacement to std::conditional.</div><div class="ttdef"><b>Definition</b> type_traits.h:29</div></div>

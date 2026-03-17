@@ -1623,9 +1623,9 @@ template&lt;typename TMsg , typename TIter , typename... TExtraValues&gt; </div>
 <div class="line">    ... <span class="comment">// internal logic after next layer read if applicable</span></div>
 <div class="line">    <span class="keywordflow">return</span> es;</div>
 <div class="line">};</div>
-<div class="ttc" id="aclasscomms_1_1frame_1_1ChecksumPrefixLayer_html_a42282b6dc3a6e8cf6830237e5398509f"><div class="ttname"><a href="classcomms_1_1frame_1_1ChecksumPrefixLayer.html#a42282b6dc3a6e8cf6830237e5398509f">comms::frame::ChecksumPrefixLayer::doRead</a></div><div class="ttdeci">comms::ErrorStatus doRead(Field &amp;field, TMsg &amp;msg, TIter &amp;iter, std::size_t size, TNextLayerReader &amp;&amp;nextLayerReader, TExtraValues... extraValues)</div><div class="ttdoc">Customized read functionality, invoked by read().</div><div class="ttdef"><b>Definition</b> ChecksumPrefixLayer.h:141</div></div>
-<div class="ttc" id="aclasscomms_1_1frame_1_1ChecksumPrefixLayer_html_aca7418673e234ff8e9f116ee9c29e0dc"><div class="ttname"><a href="classcomms_1_1frame_1_1ChecksumPrefixLayer.html#aca7418673e234ff8e9f116ee9c29e0dc">comms::frame::ChecksumPrefixLayer::Field</a></div><div class="ttdeci">typename BaseImpl::Field Field</div><div class="ttdoc">Type of the field object used to read/write checksum value.</div><div class="ttdef"><b>Definition</b> ChecksumPrefixLayer.h:73</div></div>
-<div class="ttc" id="anamespacecomms_html_a0a259a03d68bce98b4a129fb34aaa2e1"><div class="ttname"><a href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1">comms::ErrorStatus</a></div><div class="ttdeci">ErrorStatus</div><div class="ttdoc">Error statuses reported by the Communication module.</div><div class="ttdef"><b>Definition</b> ErrorStatus.h:17</div></div>
+<div class="ttc" id="aclasscomms_1_1frame_1_1ChecksumPrefixLayer_html_a42282b6dc3a6e8cf6830237e5398509f"><div class="ttname"><a href="classcomms_1_1frame_1_1ChecksumPrefixLayer.html#a42282b6dc3a6e8cf6830237e5398509f">comms::frame::ChecksumPrefixLayer::doRead</a></div><div class="ttdeci">comms::ErrorStatus doRead(Field &amp;field, TMsg &amp;msg, TIter &amp;iter, std::size_t size, TNextLayerReader &amp;&amp;nextLayerReader, TExtraValues... extraValues)</div><div class="ttdoc">Customized read functionality, invoked by read().</div><div class="ttdef"><b>Definition</b> ChecksumPrefixLayer.h:144</div></div>
+<div class="ttc" id="aclasscomms_1_1frame_1_1ChecksumPrefixLayer_html_aca7418673e234ff8e9f116ee9c29e0dc"><div class="ttname"><a href="classcomms_1_1frame_1_1ChecksumPrefixLayer.html#aca7418673e234ff8e9f116ee9c29e0dc">comms::frame::ChecksumPrefixLayer::Field</a></div><div class="ttdeci">typename BaseImpl::Field Field</div><div class="ttdoc">Type of the field object used to read/write checksum value.</div><div class="ttdef"><b>Definition</b> ChecksumPrefixLayer.h:76</div></div>
+<div class="ttc" id="anamespacecomms_html_a0a259a03d68bce98b4a129fb34aaa2e1"><div class="ttname"><a href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1">comms::ErrorStatus</a></div><div class="ttdeci">ErrorStatus</div><div class="ttdoc">Error statuses reported by the Communication module.</div><div class="ttdef"><b>Definition</b> ErrorStatus.h:19</div></div>
 </div><!-- fragment --><p> The signature of the <b>nextLayerReader.read()</b> function is the same as the signature of this <b><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#acba89d4affe6bec7637ee8c0b82b358d" title="Deserialise message from the input data sequence.">read()</a></b> member function. The implemented <b><a class="el" href="classcomms_1_1frame_1_1ChecksumPrefixLayer.html#a42282b6dc3a6e8cf6830237e5398509f" title="Customized read functionality, invoked by read().">doRead()</a></b> member function also may use the following inherited protected member to set values of variadic parameters in case they are provided. </p><ul>
 <li><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a8e2375d4960ee9b59f0b059ccb43a31e">updateMissingSize()</a> - to calculate update missing size if such is requested. </li>
 <li><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a4b3dc4d11099ca235fa82fc099d5eae5">setMissingSize()</a> - to set specific value as missing size if suce information is requested. </li>
@@ -1717,7 +1717,7 @@ template&lt;typename TMsg , typename TIter &gt; </div>
   </dd>
 </dl>
 <dl class="section note"><dt>Note</dt><dd>May be static in the extending class </dd></dl>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000003">Deprecated:</a></b></dt><dd>Override <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac4c4e7ddfbadca13b1fb358dfce0c25a">doReadField()</a> instead </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000004">Deprecated:</a></b></dt><dd>Override <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac4c4e7ddfbadca13b1fb358dfce0c25a">doReadField()</a> instead </dd></dl>
 
 </div>
 </div>
@@ -2465,7 +2465,7 @@ template&lt;typename TIter &gt; </div>
 <div class="line">    ... <span class="comment">// internal logic after next layer write if applicable</span></div>
 <div class="line">    <span class="keywordflow">return</span> es;</div>
 <div class="line">};</div>
-<div class="ttc" id="aclasscomms_1_1frame_1_1ChecksumPrefixLayer_html_a7f3feec6b2561dc717ba99fbdb15b5b2"><div class="ttname"><a href="classcomms_1_1frame_1_1ChecksumPrefixLayer.html#a7f3feec6b2561dc717ba99fbdb15b5b2">comms::frame::ChecksumPrefixLayer::doUpdate</a></div><div class="ttdeci">comms::ErrorStatus doUpdate(Field &amp;field, TIter &amp;iter, std::size_t size, TNextLayerUpdater &amp;&amp;nextLayerUpdater) const</div><div class="ttdoc">Customized update functionality, invoked by update().</div><div class="ttdef"><b>Definition</b> ChecksumPrefixLayer.h:236</div></div>
+<div class="ttc" id="aclasscomms_1_1frame_1_1ChecksumPrefixLayer_html_a7f3feec6b2561dc717ba99fbdb15b5b2"><div class="ttname"><a href="classcomms_1_1frame_1_1ChecksumPrefixLayer.html#a7f3feec6b2561dc717ba99fbdb15b5b2">comms::frame::ChecksumPrefixLayer::doUpdate</a></div><div class="ttdeci">comms::ErrorStatus doUpdate(Field &amp;field, TIter &amp;iter, std::size_t size, TNextLayerUpdater &amp;&amp;nextLayerUpdater) const</div><div class="ttdoc">Customized update functionality, invoked by update().</div><div class="ttdef"><b>Definition</b> ChecksumPrefixLayer.h:239</div></div>
 </div><!-- fragment --><p> The signature of the <b>nextLayerUpdater.update()</b> function is the same as the signature of this <b><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a18fb6a05acc5d1091b7c8e419d06cb59" title="Update recently written (using write()) message contents data.">update()</a></b> member function. </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in,out]</td><td class="paramname">iter</td><td>Any random access iterator. </td></tr>
@@ -2784,7 +2784,7 @@ template&lt;typename TMsg , typename TIter &gt; </div>
 <div class="line">    ... <span class="comment">// internal logic after next layer write if applicable</span></div>
 <div class="line">    <span class="keywordflow">return</span> es;</div>
 <div class="line">};</div>
-<div class="ttc" id="aclasscomms_1_1frame_1_1ChecksumPrefixLayer_html_a4ceacb376cb99694bfddd94927178dc2"><div class="ttname"><a href="classcomms_1_1frame_1_1ChecksumPrefixLayer.html#a4ceacb376cb99694bfddd94927178dc2">comms::frame::ChecksumPrefixLayer::doWrite</a></div><div class="ttdeci">comms::ErrorStatus doWrite(Field &amp;field, const TMsg &amp;msg, TIter &amp;iter, std::size_t size, TNextLayerWriter &amp;&amp;nextLayerWriter) const</div><div class="ttdoc">Customized write functionality, invoked by write().</div><div class="ttdef"><b>Definition</b> ChecksumPrefixLayer.h:213</div></div>
+<div class="ttc" id="aclasscomms_1_1frame_1_1ChecksumPrefixLayer_html_a4ceacb376cb99694bfddd94927178dc2"><div class="ttname"><a href="classcomms_1_1frame_1_1ChecksumPrefixLayer.html#a4ceacb376cb99694bfddd94927178dc2">comms::frame::ChecksumPrefixLayer::doWrite</a></div><div class="ttdeci">comms::ErrorStatus doWrite(Field &amp;field, const TMsg &amp;msg, TIter &amp;iter, std::size_t size, TNextLayerWriter &amp;&amp;nextLayerWriter) const</div><div class="ttdoc">Customized write functionality, invoked by write().</div><div class="ttdef"><b>Definition</b> ChecksumPrefixLayer.h:216</div></div>
 </div><!-- fragment --><p> The signature of the <b>nextLayerWriter.write()</b> function is the same as the signature of this <b><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a13f74156f9545929fb01967ff9e10da2" title="Serialise message into output data sequence.">write()</a></b> member function. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">TMsg</td><td>Type of the message being written. </td></tr>
@@ -2868,7 +2868,7 @@ template&lt;typename TMsg , typename TIter &gt; </div>
   </dd>
 </dl>
 <dl class="section note"><dt>Note</dt><dd>May be static in the extending class, but needs to be const. </dd></dl>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000005">Deprecated:</a></b></dt><dd>Override <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a7022da54d93eb0dcaca71c525e899a3c">doWriteField()</a> instead </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000006">Deprecated:</a></b></dt><dd>Override <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a7022da54d93eb0dcaca71c525e899a3c">doWriteField()</a> instead </dd></dl>
 
 </div>
 </div>

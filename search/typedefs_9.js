@@ -1,10 +1,10 @@
 var searchData=
 [
-  ['kiloampsratio_0',['KiloampsRatio',['../namespacecomms_1_1traits_1_1units.html#aa94f326bfe9bc9d93b289bf31866ad73',1,'comms::traits::units']]],
-  ['kilobytesratio_1',['KilobytesRatio',['../namespacecomms_1_1traits_1_1units.html#a4bd3d3ed64c0067703cebf37ed9cf6c9',1,'comms::traits::units']]],
-  ['kilohzratio_2',['KiloHzRatio',['../namespacecomms_1_1traits_1_1units.html#a050de089523451d909a41f6528a6373e',1,'comms::traits::units']]],
-  ['kilometersperhourratio_3',['KilometersPerHourRatio',['../namespacecomms_1_1traits_1_1units.html#a5d17ec3400ed3bfa198f0ad598518a00',1,'comms::traits::units']]],
-  ['kilometerspersecondratio_4',['KilometersPerSecondRatio',['../namespacecomms_1_1traits_1_1units.html#a5cc130eb6f13011eeb49774bed095beb',1,'comms::traits::units']]],
-  ['kilometersratio_5',['KilometersRatio',['../namespacecomms_1_1traits_1_1units.html#a7ce6579883ca3885f693524b90816d22',1,'comms::traits::units']]],
-  ['kilovoltsratio_6',['KilovoltsRatio',['../namespacecomms_1_1traits_1_1units.html#a0e6ad62809e4ad1d8ed42ba3697c1cfc',1,'comms::traits::units']]]
+  ['kiloampsratio_0',['KiloampsRatio',['../namespacecomms_1_1traits_1_1units.html#af962b3a606d7fc5bc71a73394b760653',1,'comms::traits::units']]],
+  ['kilobytesratio_1',['KilobytesRatio',['../namespacecomms_1_1traits_1_1units.html#a0dc072e57f1494d245583560f70ee77c',1,'comms::traits::units']]],
+  ['kilohzratio_2',['KiloHzRatio',['../namespacecomms_1_1traits_1_1units.html#a8e1806f066b49cb4ddd5fa7e39b768c6',1,'comms::traits::units']]],
+  ['kilometersperhourratio_3',['KilometersPerHourRatio',['../namespacecomms_1_1traits_1_1units.html#a12797855f0a8760ccd22c9eb852782fe',1,'comms::traits::units']]],
+  ['kilometerspersecondratio_4',['KilometersPerSecondRatio',['../namespacecomms_1_1traits_1_1units.html#ac5fc5d12aa46ef926024981d6aabc9da',1,'comms::traits::units']]],
+  ['kilometersratio_5',['KilometersRatio',['../namespacecomms_1_1traits_1_1units.html#ae511d2dc16565deff4d76f38822813fb',1,'comms::traits::units']]],
+  ['kilovoltsratio_6',['KilovoltsRatio',['../namespacecomms_1_1traits_1_1units.html#ae5bf3c1db65c099858577f10b3945332',1,'comms::traits::units']]]
 ];

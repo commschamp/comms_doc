@@ -1,6 +1,4 @@
 var searchData=
 [
-  ['message_20dispatching_0',['Advanced Guide to Message Dispatching',['../page_dispatch.html',1,'']]],
-  ['message_20id_20frame_20layer_1',['Defining Custom Message ID Frame Layer',['../page_custom_id_layer.html',1,'']]],
-  ['message_20size_20frame_20layer_2',['Defining Custom Message Size Frame Layer',['../page_custom_size_layer.html',1,'']]]
+  ['keeping_20message_20contents_20in_20a_20consistent_20state_0',['Keeping Message Contents in a Consistent State',['../page_use_prot.html#page_use_prot_interface_refresh',1,'']]]
 ];

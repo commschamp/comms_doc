@@ -1,9 +1,8 @@
 var searchData=
 [
-  ['basicsum_0',['BasicSum',['../namespacecomms_1_1protocol_1_1checksum.html#ac58ca1a9082534f7b7ac0894e4cef019',1,'comms::protocol::checksum']]],
-  ['basicxor_1',['BasicXor',['../namespacecomms_1_1protocol_1_1checksum.html#ab458539138ed007d4107dd0633616af0',1,'comms::protocol::checksum']]],
-  ['big_2',['Big',['../namespacecomms_1_1traits_1_1endian.html#afa6fdddda6db9a35758f2131a0659363',1,'comms::traits::endian']]],
-  ['bigendian_3',['bigendian',['../namespacecomms_1_1option_1_1def.html#a606d8afcd788b9c39088709e9be2f546',1,'comms::option::def::BigEndian'],['../namespacecomms_1_1option.html#a72475497c973093b3639a4e8e624fc16',1,'comms::option::BigEndian']]],
-  ['bitmaskreservedbits_4',['bitmaskreservedbits',['../namespacecomms_1_1option_1_1def.html#ab250f5104df4cfe83741d63e6db70505',1,'comms::option::def::BitmaskReservedBits'],['../namespacecomms_1_1option.html#ae8856ea0c82cda2bf0ff1f024c524093',1,'comms::option::BitmaskReservedBits']]],
-  ['bytesratio_5',['BytesRatio',['../namespacecomms_1_1traits_1_1units.html#a461b0997fd3e3762fe86399cb8ec9ae5',1,'comms::traits::units']]]
+  ['basicsum_0',['BasicSum',['../namespacecomms_1_1protocol_1_1checksum.html#a3fd4d05486d81e7f2c583a4b65fd74d2',1,'comms::protocol::checksum']]],
+  ['basicxor_1',['BasicXor',['../namespacecomms_1_1protocol_1_1checksum.html#afa3d9b9d032ae0ef0a8aac5dc8c112aa',1,'comms::protocol::checksum']]],
+  ['bigendian_2',['BigEndian',['../namespacecomms_1_1option_1_1def.html#a2ff3de3a26832193d0e4877d52472e83',1,'comms::option::def::BigEndian'],['../namespacecomms_1_1option.html#a3adaaaf988bafc696dbf19531e90f639',1,'comms::option::BigEndian']]],
+  ['bitmaskreservedbits_3',['BitmaskReservedBits',['../namespacecomms_1_1option_1_1def.html#adab9e0421c1240c5614057ce97d60b96',1,'comms::option::def::BitmaskReservedBits'],['../namespacecomms_1_1option.html#a7701cf2e04820e6da215454112270ee8',1,'comms::option::BitmaskReservedBits']]],
+  ['bytesratio_4',['BytesRatio',['../namespacecomms_1_1traits_1_1units.html#aabfc983824856d87870c4742f902e47e',1,'comms::traits::units']]]
 ];

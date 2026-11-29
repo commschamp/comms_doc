@@ -1,5 +1,26 @@
 var searchData=
 [
-  ['prefix_20frame_20layer_0',['Defining Custom Sync Prefix Frame Layer',['../page_custom_sync_prefix_layer.html',1,'']]],
-  ['protocol_1',['protocol',['../page_define_prot.html',1,'How to Define New Custom Protocol'],['../page_use_prot.html',1,'How to Use Defined Custom Protocol']]]
+  ['message_0',['Using Generic Message',['../page_use_prot.html#page_use_prot_transport_generic_msg',1,'']]],
+  ['message_20contents_20in_20a_20consistent_20state_1',['Keeping Message Contents in a Consistent State',['../page_use_prot.html#page_use_prot_interface_refresh',1,'']]],
+  ['message_20definition_2',['Aliases to Field Names Inside Message Definition',['../page_define_prot.html#page_define_prot_field_aliases_messages',1,'']]],
+  ['message_20dispatching_3',['Advanced Guide to Message Dispatching',['../page_dispatch.html',1,'']]],
+  ['message_20fields_4',['Message Fields',['../page_use_prot.html#page_use_prot_fields',1,'']]],
+  ['message_20for_20handling_5',['Polymorphic Dispatch Message for Handling',['../page_use_prot.html#page_use_prot_interface_handle',1,'']]],
+  ['message_20handling_6',['Message Handling',['../page_use_prot.html#page_use_prot_handling',1,'']]],
+  ['message_20id_7',['Polymorphic Retrieval of Message ID',['../page_use_prot.html#page_use_prot_interface_id_retrieve',1,'']]],
+  ['message_20id_20frame_20layer_8',['Defining Custom Message ID Frame Layer',['../page_custom_id_layer.html',1,'']]],
+  ['message_20implementation_20class_9',['Message Implementation Class',['../page_define_prot.html#page_define_prot_message_base',1,'']]],
+  ['message_20interface_20class_10',['Defining Message Interface Class',['../page_use_prot.html#page_use_prot_interface',1,'']]],
+  ['message_20interface_20extension_11',['Message Interface Extension',['../page_use_prot.html#page_use_prot_msg_extension',1,'']]],
+  ['message_20name_12',['Reporting Message Name',['../page_define_prot.html#page_define_prot_message_base_name',1,'']]],
+  ['message_20name_20retrieval_13',['Polymorphic Message Name Retrieval',['../page_use_prot.html#page_use_prot_interface_name',1,'']]],
+  ['message_20object_14',['Dispatch of the Message Object',['../page_dispatch.html#page_dispatch_message_object',1,'']]],
+  ['message_20object_20allocation_15',['Message Object Allocation',['../page_use_prot.html#page_use_prot_transport_msg_alloc',1,'']]],
+  ['message_20payload_16',['Message Payload',['../page_use_prot.html#page_use_prot_transport_read',1,'Reading Transport Framing and Message Payload'],['../page_use_prot.html#page_use_prot_transport_write',1,'Writing Transport Framing and Message Payload']]],
+  ['message_20size_20frame_20layer_17',['Defining Custom Message Size Frame Layer',['../page_custom_size_layer.html',1,'']]],
+  ['message_20type_18',['Dispatch of the Message Type',['../page_dispatch.html#page_dispatch_message_type',1,'']]],
+  ['messages_19',['Messages',['../page_use_prot.html#page_use_prot_msg_customisation',1,'Application Specific Customisation of Messages'],['../page_use_prot.html#page_use_prot_messages',1,'Protocol Messages']]],
+  ['modifications_20for_20the_20fields_20',['Common Options or Modifications for the Fields',['../page_field_tutorial.html#sec_field_tutorial_common_options',1,'']]],
+  ['modifying_20serialisation_20length_21',['Modifying Serialisation Length',['../page_field_tutorial.html#sec_field_tutorial_int_value_fixed_length',1,'']]],
+  ['multiple_20handlers_22',['Having Multiple Handlers',['../page_use_prot.html#page_use_prot_handling_multi',1,'']]]
 ];

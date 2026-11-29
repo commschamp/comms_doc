@@ -1,6 +1,5 @@
 var searchData=
 [
-  ['lengthinfointerface_0',['LengthInfoInterface',['../namespacecomms_1_1option.html#adf3a68ac5e1b3c10e4cd92ea8cd3b7b0',1,'comms::option']]],
-  ['little_1',['Little',['../namespacecomms_1_1traits_1_1endian.html#a078efe895c2b77731901604f5c1e01f3',1,'comms::traits::endian']]],
-  ['littleendian_2',['littleendian',['../namespacecomms_1_1option_1_1def.html#af84304efc306dc824db55e16a92f016d',1,'comms::option::def::LittleEndian'],['../namespacecomms_1_1option.html#ae04afab7275960c5449de36dbb2542a6',1,'comms::option::LittleEndian']]]
+  ['lengthinfointerface_0',['LengthInfoInterface',['../namespacecomms_1_1option.html#a64c4bb91a3a9511f8cffbd0af686f76e',1,'comms::option']]],
+  ['littleendian_1',['LittleEndian',['../namespacecomms_1_1option_1_1def.html#a66330f8128889c389fab37afe57d0eb4',1,'comms::option::def::LittleEndian'],['../namespacecomms_1_1option.html#aaca84c3e665e5df135bc41b4991c56dd',1,'comms::option::LittleEndian']]]
 ];

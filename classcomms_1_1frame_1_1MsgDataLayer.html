@@ -87,19 +87,20 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p><code>#include &quot;<a class="el" href="frame_2MsgDataLayer_8h_source.html">comms/frame/MsgDataLayer.h</a>&quot;</code></p>
+<p><code>#include &quot;<a class="el" href="MsgDataLayer_8h_source.html">comms/frame/MsgDataLayer.h</a>&quot;</code></p>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename... TOptions&gt;<br />
 class comms::frame::MsgDataLayer&lt; TOptions &gt;</div><p><a class="el" href="classcomms_1_1Message.html" title="Main interface class for all the messages.">Message</a> data layer. </p>
 <p>Must always be the last layer in frame. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">TOptions</td><td>Default functionality extension options. Supported options are: <ul>
-<li><a class="el" href="structcomms_1_1option_1_1def_1_1FieldType.html">comms::option::def::FieldType</a> - Use this option to override default field type. </li>
+<li><a class="el" href="structcomms_1_1option_1_1def_1_1FieldType.html">comms::option::def::FieldType</a> - Use this option to override default field type.</li>
 </ul>
 </td></tr>
   </table>
   </dd>
 </dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespacecomms_1_1frame.html#a44d536aba052becad2cc895e55f695bc">comms::frame::isMsgDataLayer()</a> </dd></dl>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
@@ -145,9 +146,9 @@ const <a class="el" href="#a0529b848e06015ae42f2221ff016d942">ThisLayer</a> &amp
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
-<tr class="memitem:a76f7ac98784156f6e94ab94e517ffffb" id="r_a76f7ac98784156f6e94ab94e517ffffb"><td class="memTemplParams" colspan="2">template&lt;typename TAllFields&gt; </td></tr>
-<tr class="memitem:a76f7ac98784156f6e94ab94e517ffffb template"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a76f7ac98784156f6e94ab94e517ffffb">accessCachedField</a> (TAllFields &amp;allFields) -&gt; decltype(std::get&lt; std::tuple_size&lt; typename std::decay&lt; TAllFields &gt;::type &gt;::value - std::tuple_size&lt; <a class="el" href="#a132d7fe6f2ba42a399cccaf2e828b37f">AllFields</a> &gt;::value &gt;(allFields))</td></tr>
-<tr class="memdesc:a76f7ac98784156f6e94ab94e517ffffb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Access appropriate field from "cached" bundle of all the frame fields.  <br /></td></tr>
+<tr class="memitem:aad98cc181b27a0ef0253f058cde5a7a2" id="r_aad98cc181b27a0ef0253f058cde5a7a2"><td class="memTemplParams" colspan="2">template&lt;typename TAllFields&gt; </td></tr>
+<tr class="memitem:aad98cc181b27a0ef0253f058cde5a7a2 template"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aad98cc181b27a0ef0253f058cde5a7a2">accessCachedField</a> (TAllFields &amp;allFields) -&gt; decltype(std::get&lt; std::tuple_size&lt; std::decay_t&lt; TAllFields &gt; &gt;::value - std::tuple_size&lt; <a class="el" href="#a132d7fe6f2ba42a399cccaf2e828b37f">AllFields</a> &gt;::value &gt;(allFields))</td></tr>
+<tr class="memdesc:aad98cc181b27a0ef0253f058cde5a7a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Access appropriate field from "cached" bundle of all the frame fields.  <br /></td></tr>
 <tr class="memitem:af6d909ded92589fdcf7a99b105ffb7e6" id="r_af6d909ded92589fdcf7a99b105ffb7e6"><td class="memItemLeft" align="right" valign="top">static constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af6d909ded92589fdcf7a99b105ffb7e6">canSplitRead</a> ()</td></tr>
 <tr class="memdesc:af6d909ded92589fdcf7a99b105ffb7e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time check whether split read "until" and "from" data layer is allowed.  <br /></td></tr>
 <tr class="memitem:a09a563afe0a0e812bb6733127a33f2b7" id="r_a09a563afe0a0e812bb6733127a33f2b7"><td class="memItemLeft" align="right" valign="top">static constexpr std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a09a563afe0a0e812bb6733127a33f2b7">length</a> ()</td></tr>
@@ -202,10 +203,14 @@ static const std::size_t&#160;</td><td class="memItemRight" valign="bottom"><b>N
 Related Symbols</h2></td></tr>
 <tr><td class="ititle" colspan="2"><p>(Note that these are not member symbols.) </p>
 </td></tr>
-<tr class="memitem:a0c2ec1d318a03050c9a3c0a61b787f64" id="r_a0c2ec1d318a03050c9a3c0a61b787f64"><td class="memTemplParams" colspan="2"><a id="a0c2ec1d318a03050c9a3c0a61b787f64" name="a0c2ec1d318a03050c9a3c0a61b787f64"></a>
-template&lt;typename T&gt; </td></tr>
-<tr class="memitem:a0c2ec1d318a03050c9a3c0a61b787f64 template"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>isMsgDataLayer</b> ()</td></tr>
-<tr class="memdesc:a0c2ec1d318a03050c9a3c0a61b787f64"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time check of whether the provided type is a variant of <a class="el" href="classcomms_1_1frame_1_1MsgDataLayer.html">MsgDataLayer</a>. <br /></td></tr>
+<tr class="memitem:a82dddf8f378fecd6fcd58ee554ad369a" id="r_a82dddf8f378fecd6fcd58ee554ad369a"><td class="memTemplParams" colspan="2"><a id="a82dddf8f378fecd6fcd58ee554ad369a" name="a82dddf8f378fecd6fcd58ee554ad369a"></a>
+template&lt;typename... TExtraOpts&gt; </td></tr>
+<tr class="memitem:a82dddf8f378fecd6fcd58ee554ad369a template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><b>toFrameLayerBase</b> (const <a class="el" href="#a06203bb5c831c3feb958db66f83b4fe2">MsgDataLayer</a>&lt; TExtraOpts... &gt; &amp;layer) -&gt; decltype(layer)</td></tr>
+<tr class="memdesc:a82dddf8f378fecd6fcd58ee554ad369a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the layer definition to its parent <a class="el" href="classcomms_1_1frame_1_1MsgDataLayer.html">comms::frame::MsgDataLayer</a> type in order to have access to its internal types and functions. <br /></td></tr>
+<tr class="memitem:a901a0ca28a467e9054108ec6120d2b89" id="r_a901a0ca28a467e9054108ec6120d2b89"><td class="memTemplParams" colspan="2"><a id="a901a0ca28a467e9054108ec6120d2b89" name="a901a0ca28a467e9054108ec6120d2b89"></a>
+template&lt;typename... TExtraOpts&gt; </td></tr>
+<tr class="memitem:a901a0ca28a467e9054108ec6120d2b89 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><b>toFrameLayerBase</b> (<a class="el" href="#a06203bb5c831c3feb958db66f83b4fe2">MsgDataLayer</a>&lt; TExtraOpts... &gt; &amp;layer) -&gt; decltype(layer)</td></tr>
+<tr class="memdesc:a901a0ca28a467e9054108ec6120d2b89"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the layer definition to its parent <a class="el" href="classcomms_1_1frame_1_1MsgDataLayer.html">comms::frame::MsgDataLayer</a> type in order to have access to its internal types and functions. <br /></td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
 <a id="a63bec584551ae0074e1168204a81ae81" name="a63bec584551ae0074e1168204a81ae81"></a>
@@ -266,8 +271,8 @@ template&lt;typename... TOptions&gt; </div>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a76f7ac98784156f6e94ab94e517ffffb" name="a76f7ac98784156f6e94ab94e517ffffb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a76f7ac98784156f6e94ab94e517ffffb">&#9670;&#160;</a></span>accessCachedField()</h2>
+<a id="aad98cc181b27a0ef0253f058cde5a7a2" name="aad98cc181b27a0ef0253f058cde5a7a2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aad98cc181b27a0ef0253f058cde5a7a2">&#9670;&#160;</a></span>accessCachedField()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -283,7 +288,7 @@ template&lt;typename TAllFields&gt; </div>
           <td class="memname">auto <a class="el" href="classcomms_1_1frame_1_1MsgDataLayer.html">comms::frame::MsgDataLayer</a>&lt; TOptions &gt;::accessCachedField </td>
           <td>(</td>
           <td class="paramtype">TAllFields &amp;</td>          <td class="paramname"><span class="paramname"><em>allFields</em></span></td><td>)</td>
-          <td>-&gt;decltype(std::get&lt; std::tuple_size&lt; typenamestd::decay&lt; TAllFields &gt;::type &gt;::value-std::tuple_size&lt; <a class="el" href="#a132d7fe6f2ba42a399cccaf2e828b37f">AllFields</a> &gt;::value &gt;(allFields))</td>
+          <td>-&gt;decltype(std::get&lt; std::tuple_size&lt; std::decay_t&lt; TAllFields &gt; &gt;::value-std::tuple_size&lt; <a class="el" href="#a132d7fe6f2ba42a399cccaf2e828b37f">AllFields</a> &gt;::value &gt;(allFields))</td>
         </tr>
       </table>
   </td>
@@ -1073,7 +1078,7 @@ template&lt;typename TAllFields, typename TMsg, typename TIter&gt; </div>
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/comms/frame/<a class="el" href="frame_2MsgDataLayer_8h_source.html">MsgDataLayer.h</a></li>
+<li>include/comms/frame/<a class="el" href="MsgDataLayer_8h_source.html">MsgDataLayer.h</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

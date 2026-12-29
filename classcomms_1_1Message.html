@@ -82,6 +82,7 @@ $(function() {
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pro-methods">Protected Member Functions</a> &#124;
 <a href="#pro-static-methods">Static Protected Member Functions</a> &#124;
+<a href="#related">Related Symbols</a> &#124;
 <a href="classcomms_1_1Message-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">comms::Message&lt; TOptions &gt; Class Template Reference<span class="mlabels"><span class="mlabel abstract">abstract</span></span></div></div>
 </div><!--header-->
@@ -98,7 +99,7 @@ class comms::Message&lt; TOptions &gt;</div><p>Main interface class for all the 
 <li><a class="el" href="structcomms_1_1option_1_1def_1_1MsgIdType.html">comms::option::def::MsgIdType</a> - an option used to specify type of the ID value used to identify the message. If this option is used, the <a class="el" href="#aa7bb56b0758dfa9a8f9be12d3b8295a2">MsgIdType</a> and <a class="el" href="#aa99780161941773e6bbe2767675c4a03">MsgIdParamType</a> types get defined. </li>
 <li><a class="el" href="structcomms_1_1option_1_1def_1_1ExtraTransportFields.html">comms::option::def::ExtraTransportFields</a> - Provide extra fields that are read / written by transport layers, but may influence the way the message being serialized / deserialized and/or handled. </li>
 <li><a class="el" href="structcomms_1_1option_1_1def_1_1VersionInExtraTransportFields.html">comms::option::def::VersionInExtraTransportFields</a> - Provide index of the version field in extra transport fields. </li>
-<li><a class="el" href="structcomms_1_1option_1_1app_1_1IdInfoInterface.html">comms::option::app::IdInfoInterface</a> - an option used to provide polymorphic id retrieval functionality. If this option is used in conjunction with <a class="el" href="namespacecomms_1_1option.html#aa162e37facf2de7f82c610670e69ce82" title="Same as comms::option::def::MsgIdType.">comms::option::MsgIdType</a>, the <a class="el" href="#aaac9fd890f4efb1263179c3799d52098" title="Retrieve ID of the message.">getId()</a> member function is defined. </li>
+<li><a class="el" href="structcomms_1_1option_1_1app_1_1IdInfoInterface.html">comms::option::app::IdInfoInterface</a> - an option used to provide polymorphic id retrieval functionality. If this option is used in conjunction with <a class="el" href="structcomms_1_1option_1_1def_1_1MsgIdType.html" title="Option used to specify type of the ID.">comms::option::def::MsgIdType</a>, the <a class="el" href="#aaac9fd890f4efb1263179c3799d52098" title="Retrieve ID of the message.">getId()</a> member function is defined. </li>
 <li><a class="el" href="structcomms_1_1option_1_1app_1_1ReadIterator.html">comms::option::app::ReadIterator</a> - an option used to specify type of iterator used for reading. If this option is not used, then <a class="el" href="#a77396db2ec7a29de4bf335af49e1d760">read()</a> member function doesn't exist. </li>
 <li><a class="el" href="structcomms_1_1option_1_1app_1_1WriteIterator.html">comms::option::app::WriteIterator</a> - an option used to specify type of iterator used for writing. If this option is not used, then <a class="el" href="#ac861cf1ef73973117f7842e567b05a13">write()</a> member function doesn't exist. </li>
 <li><a class="el" href="structcomms_1_1option_1_1app_1_1ValidCheckInterface.html">comms::option::app::ValidCheckInterface</a> - an option used to add <a class="el" href="#aeb62f73f8c7db3745491ce668171af5f">valid()</a> member function to the default interface. </li>
@@ -112,7 +113,9 @@ class comms::Message&lt; TOptions &gt;</div><p>Main interface class for all the 
   </table>
   </dd>
 </dl>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="Message_8h.html#a00912bb201d47afbb0c3e51fff95b338" title="Provide names for extra transport fields.">COMMS_MSG_TRANSPORT_FIELDS_NAMES()</a> </dd>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespacecomms.html#a3ed34619c9153ce1e4f5243e63825cb6">comms::isMessage()</a> </dd>
+<dd>
+<a class="el" href="Message_8h.html#a00912bb201d47afbb0c3e51fff95b338" title="Provide names for extra transport fields.">COMMS_MSG_TRANSPORT_FIELDS_NAMES()</a> </dd>
 <dd>
 <a class="el" href="Message_8h.html#ada784673f02d483a88fcf0c451cb72bd" title="Add convenience access enum and functions to extra transport fields.">COMMS_MSG_TRANSPORT_FIELDS_ACCESS()</a> </dd></dl>
 </div><div class="dynheader">
@@ -256,6 +259,19 @@ Static Protected Member Functions</h2></td></tr>
 <tr class="memitem:a5ebf1dd77a1c6458392a9001d187ad45" id="r_a5ebf1dd77a1c6458392a9001d187ad45"><td class="memTemplParams" colspan="2">template&lt;typename T, typename TIter&gt; </td></tr>
 <tr class="memitem:a5ebf1dd77a1c6458392a9001d187ad45 template"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5ebf1dd77a1c6458392a9001d187ad45">writeData</a> (T value, TIter &amp;iter)</td></tr>
 <tr class="memdesc:a5ebf1dd77a1c6458392a9001d187ad45"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write data into the output area.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-related" class="groupheader"><a id="related" name="related"></a>
+Related Symbols</h2></td></tr>
+<tr><td class="ititle" colspan="2"><p>(Note that these are not member symbols.) </p>
+</td></tr>
+<tr class="memitem:ab0be20a6bc74dab27d76b23f0d7a251e" id="r_ab0be20a6bc74dab27d76b23f0d7a251e"><td class="memTemplParams" colspan="2"><a id="ab0be20a6bc74dab27d76b23f0d7a251e" name="ab0be20a6bc74dab27d76b23f0d7a251e"></a>
+template&lt;typename... TOptions&gt; </td></tr>
+<tr class="memitem:ab0be20a6bc74dab27d76b23f0d7a251e template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><b>toMessage</b> (const <a class="el" href="classcomms_1_1Message.html">Message</a>&lt; TOptions... &gt; &amp;msg) -&gt; decltype(msg)</td></tr>
+<tr class="memdesc:ab0be20a6bc74dab27d76b23f0d7a251e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the message object to <a class="el" href="classcomms_1_1Message.html">comms::Message</a> in order to have access to its internal types. <br /></td></tr>
+<tr class="memitem:afc97407dcdd6ad60418aabccb0741fe2" id="r_afc97407dcdd6ad60418aabccb0741fe2"><td class="memTemplParams" colspan="2"><a id="afc97407dcdd6ad60418aabccb0741fe2" name="afc97407dcdd6ad60418aabccb0741fe2"></a>
+template&lt;typename... TOptions&gt; </td></tr>
+<tr class="memitem:afc97407dcdd6ad60418aabccb0741fe2 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><b>toMessage</b> (<a class="el" href="classcomms_1_1Message.html">Message</a>&lt; TOptions... &gt; &amp;msg) -&gt; decltype(msg)</td></tr>
+<tr class="memdesc:afc97407dcdd6ad60418aabccb0741fe2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the message object to <a class="el" href="classcomms_1_1Message.html">comms::Message</a> in order to have access to its internal types. <br /></td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
 <a id="a43d474f5037090d6d749419c51f2e100" name="a43d474f5037090d6d749419c51f2e100"></a>

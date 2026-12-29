@@ -11,9 +11,7 @@ var searchData=
   ['enumvalue_8',['EnumValue',['../classcomms_1_1field_1_1EnumValue.html',1,'comms::field']]],
   ['existsbetweenversions_9',['ExistsBetweenVersions',['../structcomms_1_1option_1_1def_1_1ExistsBetweenVersions.html',1,'comms::option::def']]],
   ['existsbetweenversions_3c_200_2c_20tver_20_3e_10',['ExistsBetweenVersions&lt; 0, TVer &gt;',['../structcomms_1_1option_1_1def_1_1ExistsBetweenVersions.html',1,'comms::option::def']]],
-  ['existsbetweenversions_3c_200_2c_20tver_20_3e_3c_20tver_20_3e_11',['ExistsBetweenVersions&lt; 0, TVer &gt;&lt; TVer &gt;',['../structcomms_1_1option_1_1def_1_1ExistsBetweenVersions.html',1,'comms::option::def']]],
-  ['existsbetweenversions_3c_20tver_20_3e_12',['ExistsBetweenVersions&lt; TVer &gt;',['../structcomms_1_1option_1_1def_1_1ExistsBetweenVersions.html',1,'comms::option::def']]],
-  ['existsbetweenversions_3c_20tver_2c_20std_3a_3anumeric_5flimits_3c_20std_3a_3auintmax_5ft_20_3e_3a_3amax_28_29_3e_13',['ExistsBetweenVersions&lt; TVer, std::numeric_limits&lt; std::uintmax_t &gt;::max()&gt;',['../structcomms_1_1option_1_1def_1_1ExistsBetweenVersions.html',1,'comms::option::def']]],
-  ['extendingclass_14',['ExtendingClass',['../structcomms_1_1option_1_1def_1_1ExtendingClass.html',1,'comms::option::def']]],
-  ['extratransportfields_15',['ExtraTransportFields',['../structcomms_1_1option_1_1def_1_1ExtraTransportFields.html',1,'comms::option::def']]]
+  ['existsbetweenversions_3c_20tver_2c_20std_3a_3anumeric_5flimits_3c_20std_3a_3auintmax_5ft_20_3e_3a_3amax_28_29_3e_11',['ExistsBetweenVersions&lt; TVer, std::numeric_limits&lt; std::uintmax_t &gt;::max()&gt;',['../structcomms_1_1option_1_1def_1_1ExistsBetweenVersions.html',1,'comms::option::def']]],
+  ['extendingclass_12',['ExtendingClass',['../structcomms_1_1option_1_1def_1_1ExtendingClass.html',1,'comms::option::def']]],
+  ['extratransportfields_13',['ExtraTransportFields',['../structcomms_1_1option_1_1def_1_1ExtraTransportFields.html',1,'comms::option::def']]]
 ];

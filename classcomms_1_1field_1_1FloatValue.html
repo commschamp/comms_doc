@@ -97,8 +97,8 @@ class comms::field::FloatValue&lt; TFieldBase, T, TOptions &gt;</div><p><a class
     <tr><td class="paramname">T</td><td>Basic underlying floating point type, must be either float or double. </td></tr>
     <tr><td class="paramname">TOptions</td><td>Zero or more options that modify/refine default behaviour of the field. If no option is provided The field's value is serialised as is. <div class="fragment"><div class="line"><span class="keyword">using </span>MyFieldBase = <a class="code hl_class" href="classcomms_1_1Field.html">comms::Field&lt;comms::option::def::BigEndian&gt;</a>;</div>
 <div class="line"><span class="keyword">using </span>MyField =<a class="code hl_class" href="classcomms_1_1field_1_1FloatValue.html">comms::field::FloatValue&lt;MyFieldBase, float&gt;</a>;</div>
-<div class="ttc" id="aclasscomms_1_1Field_html"><div class="ttname"><a href="classcomms_1_1Field.html">comms::Field</a></div><div class="ttdoc">Base class to all the field classes.</div><div class="ttdef"><b>Definition</b> Field.h:36</div></div>
-<div class="ttc" id="aclasscomms_1_1field_1_1FloatValue_html"><div class="ttname"><a href="classcomms_1_1field_1_1FloatValue.html">comms::field::FloatValue</a></div><div class="ttdoc">Field that represent floating point value.</div><div class="ttdef"><b>Definition</b> FloatValue.h:71</div></div>
+<div class="ttc" id="aclasscomms_1_1Field_html"><div class="ttname"><a href="classcomms_1_1Field.html">comms::Field</a></div><div class="ttdoc">Base class to all the field classes.</div><div class="ttdef"><b>Definition</b> Field.h:38</div></div>
+<div class="ttc" id="aclasscomms_1_1field_1_1FloatValue_html"><div class="ttname"><a href="classcomms_1_1field_1_1FloatValue.html">comms::field::FloatValue</a></div><div class="ttdoc">Field that represent floating point value.</div><div class="ttdef"><b>Definition</b> FloatValue.h:72</div></div>
 </div><!-- fragment --> In the example above it will consume 4 bytes (because sizeof(float) == 4) and will be serialised using big endian notation.<br  />
  Supported options are: <ul>
 <li><a class="el" href="structcomms_1_1option_1_1def_1_1DefaultValueInitialiser.html">comms::option::def::DefaultValueInitialiser</a> or <a class="el" href="namespacecomms_1_1option_1_1def.html#a77fe29d6d824e8f79bd38e09be79457d">comms::option::def::DefaultNumValue</a>. </li>
@@ -116,12 +116,13 @@ class comms::field::FloatValue&lt; TFieldBase, T, TOptions &gt;</div><p><a class
 <li><a class="el" href="structcomms_1_1option_1_1def_1_1ValidNumValueRange.html">comms::option::def::ValidNumValueRange</a>, <a class="el" href="namespacecomms_1_1option_1_1def.html#a1ed236d7c63e70b34ee6ee23de63d7c1">comms::option::def::ValidNumValue</a>, <a class="el" href="structcomms_1_1option_1_1def_1_1ValidBigUnsignedNumValueRange.html">comms::option::def::ValidBigUnsignedNumValueRange</a>, <a class="el" href="namespacecomms_1_1option_1_1def.html#a349a48cbd83b05470390281a7efbf505">comms::option::def::ValidBigUnsignedNumValue</a> </li>
 <li><a class="el" href="structcomms_1_1option_1_1def_1_1ValidRangesClear.html">comms::option::def::ValidRangesClear</a> </li>
 <li><a class="el" href="structcomms_1_1option_1_1def_1_1VersionStorage.html">comms::option::def::VersionStorage</a> </li>
-<li><a class="el" href="structcomms_1_1option_1_1def_1_1WritePadAlign.html">comms::option::def::WritePadAlign</a> </li>
+<li><a class="el" href="structcomms_1_1option_1_1def_1_1WritePadAlign.html">comms::option::def::WritePadAlign</a></li>
 </ul>
 </td></tr>
   </table>
   </dd>
 </dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespacecomms_1_1field.html#a0a06cf957030bc02588a57272ceee796">comms::field::isFloatValue()</a> </dd></dl>
 </div><div class="dynheader">
 Inheritance diagram for comms::field::FloatValue&lt; TFieldBase, T, TOptions &gt;:</div>
 <div class="dyncontent">
@@ -162,9 +163,6 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>VersionType</b> = ty
 Public Member Functions</h2></td></tr>
 <tr class="memitem:aa5ae47f6e9b3ed4d860d92df4ec3a367" id="r_aa5ae47f6e9b3ed4d860d92df4ec3a367"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa5ae47f6e9b3ed4d860d92df4ec3a367">FloatValue</a> ()=default</td></tr>
 <tr class="memdesc:aa5ae47f6e9b3ed4d860d92df4ec3a367"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor.  <br /></td></tr>
-<tr class="memitem:ab727b215ac86d2fb434df585371658c4" id="r_ab727b215ac86d2fb434df585371658c4"><td class="memItemLeft" align="right" valign="top"><a id="ab727b215ac86d2fb434df585371658c4" name="ab727b215ac86d2fb434df585371658c4"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>FloatValue</b> (const <a class="el" href="#a206a174ea37e86caa7fc6b94b9ef5a95">ValueType</a> &amp;val)</td></tr>
-<tr class="memdesc:ab727b215ac86d2fb434df585371658c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor. <br /></td></tr>
 <tr class="memitem:ade66dca440a480373f214ba49af75bef" id="r_ade66dca440a480373f214ba49af75bef"><td class="memItemLeft" align="right" valign="top"><a id="ade66dca440a480373f214ba49af75bef" name="ade66dca440a480373f214ba49af75bef"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>canWrite</b> () const</td></tr>
 <tr class="memdesc:ade66dca440a480373f214ba49af75bef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check of whether the field has a consistent value for writing. <br /></td></tr>
@@ -274,9 +272,6 @@ Static Protected Member Functions</h2></td></tr>
 Related Symbols</h2></td></tr>
 <tr><td class="ititle" colspan="2"><p>(Note that these are not member symbols.) </p>
 </td></tr>
-<tr class="memitem:a216218e776485dadda9453d0dc217f1e" id="r_a216218e776485dadda9453d0dc217f1e"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
-<tr class="memitem:a216218e776485dadda9453d0dc217f1e template"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a216218e776485dadda9453d0dc217f1e">isFloatValue</a> ()</td></tr>
-<tr class="memdesc:a216218e776485dadda9453d0dc217f1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time check function of whether a provided type is any variant of <a class="el" href="classcomms_1_1field_1_1FloatValue.html" title="Field that represent floating point value.">comms::field::FloatValue</a>.  <br /></td></tr>
 <tr class="memitem:a3658aa5def4f01d9bdd393bcd5d4a2ff" id="r_a3658aa5def4f01d9bdd393bcd5d4a2ff"><td class="memTemplParams" colspan="2">template&lt;typename TFieldBase, typename T, typename... TOptions&gt; </td></tr>
 <tr class="memitem:a3658aa5def4f01d9bdd393bcd5d4a2ff template"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3658aa5def4f01d9bdd393bcd5d4a2ff">operator!=</a> (const <a class="el" href="#aa5ae47f6e9b3ed4d860d92df4ec3a367">FloatValue</a>&lt; TFieldBase, T, TOptions... &gt; &amp;field1, const <a class="el" href="#aa5ae47f6e9b3ed4d860d92df4ec3a367">FloatValue</a>&lt; TFieldBase, T, TOptions... &gt; &amp;field2) noexcept</td></tr>
 <tr class="memdesc:a3658aa5def4f01d9bdd393bcd5d4a2ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Non-equality comparison operator.  <br /></td></tr>
@@ -286,14 +281,14 @@ Related Symbols</h2></td></tr>
 <tr class="memitem:a524952ede09cfce20289eb9c41d6b2f0" id="r_a524952ede09cfce20289eb9c41d6b2f0"><td class="memTemplParams" colspan="2">template&lt;typename TFieldBase, typename T, typename... TOptions&gt; </td></tr>
 <tr class="memitem:a524952ede09cfce20289eb9c41d6b2f0 template"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a524952ede09cfce20289eb9c41d6b2f0">operator==</a> (const <a class="el" href="#aa5ae47f6e9b3ed4d860d92df4ec3a367">FloatValue</a>&lt; TFieldBase, T, TOptions... &gt; &amp;field1, const <a class="el" href="#aa5ae47f6e9b3ed4d860d92df4ec3a367">FloatValue</a>&lt; TFieldBase, T, TOptions... &gt; &amp;field2) noexcept</td></tr>
 <tr class="memdesc:a524952ede09cfce20289eb9c41d6b2f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Equality comparison operator.  <br /></td></tr>
-<tr class="memitem:af42c8d3f0bb23bf8db846ba08344faed" id="r_af42c8d3f0bb23bf8db846ba08344faed"><td class="memTemplParams" colspan="2"><a id="af42c8d3f0bb23bf8db846ba08344faed" name="af42c8d3f0bb23bf8db846ba08344faed"></a>
+<tr class="memitem:aaa681a07b98b5ed34b12043400b9fe92" id="r_aaa681a07b98b5ed34b12043400b9fe92"><td class="memTemplParams" colspan="2"><a id="aaa681a07b98b5ed34b12043400b9fe92" name="aaa681a07b98b5ed34b12043400b9fe92"></a>
 template&lt;typename TFieldBase, typename T, typename... TOptions&gt; </td></tr>
-<tr class="memitem:af42c8d3f0bb23bf8db846ba08344faed template"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="#aa5ae47f6e9b3ed4d860d92df4ec3a367">FloatValue</a>&lt; TFieldBase, T, TOptions... &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>toFieldBase</b> (const <a class="el" href="#aa5ae47f6e9b3ed4d860d92df4ec3a367">FloatValue</a>&lt; TFieldBase, T, TOptions... &gt; &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
-<tr class="memdesc:af42c8d3f0bb23bf8db846ba08344faed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the field definition to its parent <a class="el" href="classcomms_1_1field_1_1FloatValue.html" title="Field that represent floating point value.">comms::field::FloatValue</a> type in order to have access to its internal types. <br /></td></tr>
-<tr class="memitem:a24ae70a48ac00bf579b35ac44a7ea1d8" id="r_a24ae70a48ac00bf579b35ac44a7ea1d8"><td class="memTemplParams" colspan="2"><a id="a24ae70a48ac00bf579b35ac44a7ea1d8" name="a24ae70a48ac00bf579b35ac44a7ea1d8"></a>
+<tr class="memitem:aaa681a07b98b5ed34b12043400b9fe92 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><b>toFieldBase</b> (const <a class="el" href="#aa5ae47f6e9b3ed4d860d92df4ec3a367">FloatValue</a>&lt; TFieldBase, T, TOptions... &gt; &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>) -&gt; decltype(<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
+<tr class="memdesc:aaa681a07b98b5ed34b12043400b9fe92"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the field definition to its parent <a class="el" href="classcomms_1_1field_1_1FloatValue.html">comms::field::FloatValue</a> type in order to have access to its internal types. <br /></td></tr>
+<tr class="memitem:ac2cc766a37b8481ebe1ff3c587ddb74e" id="r_ac2cc766a37b8481ebe1ff3c587ddb74e"><td class="memTemplParams" colspan="2"><a id="ac2cc766a37b8481ebe1ff3c587ddb74e" name="ac2cc766a37b8481ebe1ff3c587ddb74e"></a>
 template&lt;typename TFieldBase, typename T, typename... TOptions&gt; </td></tr>
-<tr class="memitem:a24ae70a48ac00bf579b35ac44a7ea1d8 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#aa5ae47f6e9b3ed4d860d92df4ec3a367">FloatValue</a>&lt; TFieldBase, T, TOptions... &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>toFieldBase</b> (<a class="el" href="#aa5ae47f6e9b3ed4d860d92df4ec3a367">FloatValue</a>&lt; TFieldBase, T, TOptions... &gt; &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
-<tr class="memdesc:a24ae70a48ac00bf579b35ac44a7ea1d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the field definition to its parent <a class="el" href="classcomms_1_1field_1_1FloatValue.html" title="Field that represent floating point value.">comms::field::FloatValue</a> type in order to have access to its internal types. <br /></td></tr>
+<tr class="memitem:ac2cc766a37b8481ebe1ff3c587ddb74e template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><b>toFieldBase</b> (<a class="el" href="#aa5ae47f6e9b3ed4d860d92df4ec3a367">FloatValue</a>&lt; TFieldBase, T, TOptions... &gt; &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>) -&gt; decltype(<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
+<tr class="memdesc:ac2cc766a37b8481ebe1ff3c587ddb74e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the field definition to its parent <a class="el" href="classcomms_1_1field_1_1FloatValue.html">comms::field::FloatValue</a> type in order to have access to its internal types. <br /></td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
 <a id="afc47dd584d27327273ae2c46d99e1868" name="afc47dd584d27327273ae2c46d99e1868"></a>
@@ -1037,42 +1032,6 @@ template&lt;typename TIter&gt; </div>
 </div>
 </div>
 <a name="doc-related-members" id="doc-related-members"></a><h2 id="header-doc-related-members" class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="a216218e776485dadda9453d0dc217f1e" name="a216218e776485dadda9453d0dc217f1e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a216218e776485dadda9453d0dc217f1e">&#9670;&#160;</a></span>isFloatValue()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;typename T&gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool isFloatValue </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel related">related</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Compile time check function of whether a provided type is any variant of <a class="el" href="classcomms_1_1field_1_1FloatValue.html" title="Field that represent floating point value.">comms::field::FloatValue</a>. </p>
-<dl class="tparams"><dt>Template Parameters</dt><dd>
-  <table class="tparams">
-    <tr><td class="paramname">T</td><td>Any type. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>true in case provided type is any variant of <a class="el" href="classcomms_1_1field_1_1FloatValue.html">FloatValue</a> </dd></dl>
-
-</div>
-</div>
 <a id="a3658aa5def4f01d9bdd393bcd5d4a2ff" name="a3658aa5def4f01d9bdd393bcd5d4a2ff"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3658aa5def4f01d9bdd393bcd5d4a2ff">&#9670;&#160;</a></span>operator!=()</h2>
 

@@ -152,12 +152,12 @@ template&lt;typename T&gt; </td></tr>
 <tr class="memitem:acf59ca5a23253d6a0acb92d9eed7520a" id="r_acf59ca5a23253d6a0acb92d9eed7520a"><td class="memTemplParams" colspan="2">template&lt;typename TType&gt; </td></tr>
 <tr class="memitem:acf59ca5a23253d6a0acb92d9eed7520a template"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acf59ca5a23253d6a0acb92d9eed7520a">isTuple</a> ()</td></tr>
 <tr class="memdesc:acf59ca5a23253d6a0acb92d9eed7520a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check whether provided type is a variant of <a href="http://en.cppreference.com/w/cpp/utility/tuple">std::tuple</a>.  <br /></td></tr>
-<tr class="memitem:a79869db9aadf7c2f365f6728a7fbb9a2" id="r_a79869db9aadf7c2f365f6728a7fbb9a2"><td class="memTemplParams" colspan="2">template&lt;typename TFunc, typename... TParams&gt; </td></tr>
-<tr class="memitem:a79869db9aadf7c2f365f6728a7fbb9a2 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcomms_1_1util_1_1ScopeGuard.html#a79869db9aadf7c2f365f6728a7fbb9a2">makeScopeGuard</a> (TFunc &amp;&amp;func, TParams... args) -&gt; <a class="el" href="classcomms_1_1util_1_1ScopeGuard.html">ScopeGuard</a>&lt; decltype(std::bind(std::forward&lt; TFunc &gt;(func), std::forward&lt; TParams &gt;(args)...))&gt;</td></tr>
-<tr class="memdesc:a79869db9aadf7c2f365f6728a7fbb9a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create scope guard by binding the provided function and all the arguments.  <br /></td></tr>
-<tr class="memitem:ab28065061c97acdea5eb567b64ed6a89" id="r_ab28065061c97acdea5eb567b64ed6a89"><td class="memTemplParams" colspan="2">template&lt;typename TFunctor&gt; </td></tr>
-<tr class="memitem:ab28065061c97acdea5eb567b64ed6a89 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classcomms_1_1util_1_1ScopeGuard.html">ScopeGuard</a>&lt; TFunctor &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcomms_1_1util_1_1ScopeGuard.html#ab28065061c97acdea5eb567b64ed6a89">makeScopeGuard</a> (TFunctor &amp;&amp;func)</td></tr>
-<tr class="memdesc:ab28065061c97acdea5eb567b64ed6a89"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create scope guard with provided functor.  <br /></td></tr>
+<tr class="memitem:a4c5c3c96e9fee442f62a1eb0c3d93036" id="r_a4c5c3c96e9fee442f62a1eb0c3d93036"><td class="memTemplParams" colspan="2">template&lt;typename TFunc, typename... TParams&gt; </td></tr>
+<tr class="memitem:a4c5c3c96e9fee442f62a1eb0c3d93036 template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4c5c3c96e9fee442f62a1eb0c3d93036">makeScopeGuard</a> (TFunc &amp;&amp;func, TParams... args)</td></tr>
+<tr class="memdesc:a4c5c3c96e9fee442f62a1eb0c3d93036"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create scope guard by binding the provided function and all the arguments.  <br /></td></tr>
+<tr class="memitem:ab6d775f04a491926b020b2b939332b92" id="r_ab6d775f04a491926b020b2b939332b92"><td class="memTemplParams" colspan="2">template&lt;typename TFunctor&gt; </td></tr>
+<tr class="memitem:ab6d775f04a491926b020b2b939332b92 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classcomms_1_1util_1_1ScopeGuard.html">ScopeGuard</a>&lt; TFunctor &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab6d775f04a491926b020b2b939332b92">makeScopeGuard</a> (TFunctor &amp;&amp;func)</td></tr>
+<tr class="memdesc:ab6d775f04a491926b020b2b939332b92"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create scope guard with provided functor.  <br /></td></tr>
 <tr class="memitem:a0cc9496e85706b21b89da7fa26ab822c" id="r_a0cc9496e85706b21b89da7fa26ab822c"><td class="memTemplParams" colspan="2"><a id="a0cc9496e85706b21b89da7fa26ab822c" name="a0cc9496e85706b21b89da7fa26ab822c"></a>
 template&lt;typename T&gt; </td></tr>
 <tr class="memitem:a0cc9496e85706b21b89da7fa26ab822c template"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><b>operator!=</b> (const <a class="el" href="classcomms_1_1util_1_1ArrayView.html">ArrayView</a>&lt; T &gt; &amp;view1, const <a class="el" href="classcomms_1_1util_1_1ArrayView.html">ArrayView</a>&lt; T &gt; &amp;view2) noexcept</td></tr>
@@ -511,6 +511,89 @@ template&lt;typename TType&gt; </div>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="a4c5c3c96e9fee442f62a1eb0c3d93036" name="a4c5c3c96e9fee442f62a1eb0c3d93036"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4c5c3c96e9fee442f62a1eb0c3d93036">&#9670;&#160;</a></span>makeScopeGuard() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename TFunc, typename... TParams&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">decltype(auto) comms::util::makeScopeGuard </td>
+          <td>(</td>
+          <td class="paramtype">TFunc &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>func</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TParams...</td>          <td class="paramname"><span class="paramname"><em>args</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Create scope guard by binding the provided function and all the arguments. </p>
+<p>Use this function to create a scope guard when some function with one or more arguments needs to be called. For example: </p><div class="fragment"><div class="line"><span class="comment">// Binding function with parameters:</span></div>
+<div class="line"><span class="keyword">auto</span> guard = <a class="code hl_function" href="#ab6d775f04a491926b020b2b939332b92">comms::util::makeScopeGuard</a>(&amp;func, std::ref(arg1), arg2);</div>
+<div class="ttc" id="anamespacecomms_1_1util_html_ab6d775f04a491926b020b2b939332b92"><div class="ttname"><a href="#ab6d775f04a491926b020b2b939332b92">comms::util::makeScopeGuard</a></div><div class="ttdeci">ScopeGuard&lt; TFunctor &gt; makeScopeGuard(TFunctor &amp;&amp;func)</div><div class="ttdoc">Create scope guard with provided functor.</div><div class="ttdef"><b>Definition</b> ScopeGuard.h:131</div></div>
+</div><!-- fragment --><p> Note that all the bound parameters are passed by value, if there is any need to bind function with reference to some object, use "std::ref()" or "std::cref()" for const reference. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">TFunc</td><td>Pointer to function type. </td></tr>
+    <tr><td class="paramname">TParams</td><td>Types of other arguments. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">func</td><td>Functor </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">args</td><td>Function arguments </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd><a class="el" href="classcomms_1_1util_1_1ScopeGuard.html">comms::util::ScopeGuard</a> object. </dd></dl>
+
+</div>
+</div>
+<a id="ab6d775f04a491926b020b2b939332b92" name="ab6d775f04a491926b020b2b939332b92"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab6d775f04a491926b020b2b939332b92">&#9670;&#160;</a></span>makeScopeGuard() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename TFunctor&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classcomms_1_1util_1_1ScopeGuard.html">ScopeGuard</a>&lt; TFunctor &gt; comms::util::makeScopeGuard </td>
+          <td>(</td>
+          <td class="paramtype">TFunctor &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>func</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Create scope guard with provided functor. </p>
+<p>Use this function to create a scope guard with lambda function. For example: </p><div class="fragment"><div class="line"><span class="keyword">auto</span> guard =</div>
+<div class="line">    <a class="code hl_function" href="#ab6d775f04a491926b020b2b939332b92">comms::util::makeScopeGuard</a>(</div>
+<div class="line">        [&amp;argByRef, argByValue]()</div>
+<div class="line">        {</div>
+<div class="line">            ...<span class="comment">// Some code here</span></div>
+<div class="line">        });</div>
+</div><!-- fragment --> <dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">TFunctor</td><td>Functor type, should be deduced automatically based on provided argument. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">func</td><td>Functor </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd><a class="el" href="classcomms_1_1util_1_1ScopeGuard.html">comms::util::ScopeGuard</a> object. </dd></dl>
 
 </div>
 </div>

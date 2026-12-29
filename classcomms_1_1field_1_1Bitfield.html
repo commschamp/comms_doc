@@ -116,10 +116,10 @@ class comms::field::Bitfield&lt; TFieldBase, TMembers, TOptions &gt;</div><p><a 
 <div class="line">            &gt;</div>
 <div class="line">        &gt;</div>
 <div class="line">    &gt;;</div>
-<div class="ttc" id="aclasscomms_1_1Field_html"><div class="ttname"><a href="classcomms_1_1Field.html">comms::Field</a></div><div class="ttdoc">Base class to all the field classes.</div><div class="ttdef"><b>Definition</b> Field.h:36</div></div>
-<div class="ttc" id="aclasscomms_1_1field_1_1Bitfield_html"><div class="ttname"><a href="classcomms_1_1field_1_1Bitfield.html">comms::field::Bitfield</a></div><div class="ttdoc">Bitfield field.</div><div class="ttdef"><b>Definition</b> Bitfield.h:109</div></div>
-<div class="ttc" id="aclasscomms_1_1field_1_1EnumValue_html"><div class="ttname"><a href="classcomms_1_1field_1_1EnumValue.html">comms::field::EnumValue</a></div><div class="ttdoc">Enumerator value field.</div><div class="ttdef"><b>Definition</b> EnumValue.h:81</div></div>
-<div class="ttc" id="aclasscomms_1_1field_1_1IntValue_html"><div class="ttname"><a href="classcomms_1_1field_1_1IntValue.html">comms::field::IntValue</a></div><div class="ttdoc">Field that represent integral value.</div><div class="ttdef"><b>Definition</b> IntValue.h:82</div></div>
+<div class="ttc" id="aclasscomms_1_1Field_html"><div class="ttname"><a href="classcomms_1_1Field.html">comms::Field</a></div><div class="ttdoc">Base class to all the field classes.</div><div class="ttdef"><b>Definition</b> Field.h:38</div></div>
+<div class="ttc" id="aclasscomms_1_1field_1_1Bitfield_html"><div class="ttname"><a href="classcomms_1_1field_1_1Bitfield.html">comms::field::Bitfield</a></div><div class="ttdoc">Bitfield field.</div><div class="ttdef"><b>Definition</b> Bitfield.h:108</div></div>
+<div class="ttc" id="aclasscomms_1_1field_1_1EnumValue_html"><div class="ttname"><a href="classcomms_1_1field_1_1EnumValue.html">comms::field::EnumValue</a></div><div class="ttdoc">Enumerator value field.</div><div class="ttdef"><b>Definition</b> EnumValue.h:82</div></div>
+<div class="ttc" id="aclasscomms_1_1field_1_1IntValue_html"><div class="ttname"><a href="classcomms_1_1field_1_1IntValue.html">comms::field::IntValue</a></div><div class="ttdoc">Field that represent integral value.</div><div class="ttdef"><b>Definition</b> IntValue.h:83</div></div>
 <div class="ttc" id="astructcomms_1_1option_1_1def_1_1FixedBitLength_html"><div class="ttname"><a href="structcomms_1_1option_1_1def_1_1FixedBitLength.html">comms::option::def::FixedBitLength</a></div><div class="ttdoc">Option used to specify number of bits that is used for field serialisation when a field is a member o...</div><div class="ttdef"><b>Definition</b> options.h:315</div></div>
 </div><!-- fragment --><p> Note, that bitfield members fields specify their length in bits using <a class="el" href="structcomms_1_1option_1_1def_1_1FixedBitLength.html">comms::option::def::FixedBitLength</a> option. Also note, that all bitfield member's lengths in bits combined create a round number of bytes, i.e all the bits must sum up to 8, 16, 24, 32, ... bits.</p>
 <p>Refer to <a class="el" href="page_field_tutorial.html#sec_field_tutorial_bitfield">Bitfield Fields</a> for tutorial and usage examples. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
@@ -146,11 +146,9 @@ class comms::field::Bitfield&lt; TFieldBase, TMembers, TOptions &gt;</div><p><a 
 <dl class="section pre"><dt>Precondition</dt><dd>TMember is a variant of std::tuple, that contains other fields. </dd>
 <dd>
 Every field member specifies its length in bits using <a class="el" href="structcomms_1_1option_1_1def_1_1FixedBitLength.html">comms::option::def::FixedBitLength</a> option.</dd></dl>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="Field_8h.html#af74198f06b52d3f58c92e795b2ff7129" title="Provide names for member fields of composite fields, such as comms::field::Bundle or comms::field::Bi...">COMMS_FIELD_MEMBERS_NAMES()</a> </dd>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespacecomms_1_1field.html#a84bd3e5fb79164142e87bba227d5d2e9">comms::field::isBitfield()</a> </dd>
 <dd>
-<a class="el" href="Field_8h.html#a96226a2c000a3145a48ce074b6a7f847" title="Add convenience access enum and functions to the members of composite fields, such as comms::field::B...">COMMS_FIELD_MEMBERS_ACCESS()</a> </dd>
-<dd>
-<a class="el" href="Field_8h.html#a83dcd24efc7be6d3a95eadfb259a6b33" title="Similar to COMMS_FIELD_MEMBERS_ACCESS(), but dedicated for non-template classes.">COMMS_FIELD_MEMBERS_ACCESS_NOTEMPLATE()</a> </dd>
+<a class="el" href="Field_8h.html#af74198f06b52d3f58c92e795b2ff7129" title="Provide names for member fields of composite fields, such as comms::field::Bundle or comms::field::Bi...">COMMS_FIELD_MEMBERS_NAMES()</a> </dd>
 <dd>
 <a class="el" href="Field_8h.html#a7adc16bdcc59b3f0a646c106816c9cab" title="Generate convinience alias access member functions for other member fields.">COMMS_FIELD_ALIAS()</a> </dd></dl>
 </div><div class="dynheader">
@@ -189,10 +187,6 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>VersionType</b> = ty
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a1c0260285b8a2d7958c39ab8f455ee28" id="r_a1c0260285b8a2d7958c39ab8f455ee28"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1c0260285b8a2d7958c39ab8f455ee28">Bitfield</a> ()=default</td></tr>
 <tr class="memdesc:a1c0260285b8a2d7958c39ab8f455ee28"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor.  <br /></td></tr>
-<tr class="memitem:a2b689c3e5fa25ae5093f68bff1883574" id="r_a2b689c3e5fa25ae5093f68bff1883574"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2b689c3e5fa25ae5093f68bff1883574">Bitfield</a> (const <a class="el" href="#a7d94711fcc0ef8a6fe831cb8d2fd551a">ValueType</a> &amp;val)</td></tr>
-<tr class="memdesc:a2b689c3e5fa25ae5093f68bff1883574"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor.  <br /></td></tr>
-<tr class="memitem:a664a80ba7c55d2ce2ae0662cde469853" id="r_a664a80ba7c55d2ce2ae0662cde469853"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a664a80ba7c55d2ce2ae0662cde469853">Bitfield</a> (<a class="el" href="#a7d94711fcc0ef8a6fe831cb8d2fd551a">ValueType</a> &amp;&amp;val)</td></tr>
-<tr class="memdesc:a664a80ba7c55d2ce2ae0662cde469853"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor.  <br /></td></tr>
 <tr class="memitem:a85d96c56154c041bcbf75dbf9a252860" id="r_a85d96c56154c041bcbf75dbf9a252860"><td class="memItemLeft" align="right" valign="top"><a id="a85d96c56154c041bcbf75dbf9a252860" name="a85d96c56154c041bcbf75dbf9a252860"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>canWrite</b> () const</td></tr>
 <tr class="memdesc:a85d96c56154c041bcbf75dbf9a252860"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check of whether the field has a consistent value for writing. <br /></td></tr>
@@ -300,9 +294,6 @@ Static Protected Member Functions</h2></td></tr>
 Related Symbols</h2></td></tr>
 <tr><td class="ititle" colspan="2"><p>(Note that these are not member symbols.) </p>
 </td></tr>
-<tr class="memitem:a53af4544b98de91f768dc4bc1a3d4910" id="r_a53af4544b98de91f768dc4bc1a3d4910"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
-<tr class="memitem:a53af4544b98de91f768dc4bc1a3d4910 template"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a53af4544b98de91f768dc4bc1a3d4910">isBitfield</a> ()</td></tr>
-<tr class="memdesc:a53af4544b98de91f768dc4bc1a3d4910"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time check function of whether a provided type is any variant of <a class="el" href="classcomms_1_1field_1_1Bitfield.html" title="Bitfield field.">comms::field::Bitfield</a>.  <br /></td></tr>
 <tr class="memitem:a8d5cc8543d226264773dcd44e421721c" id="r_a8d5cc8543d226264773dcd44e421721c"><td class="memTemplParams" colspan="2">template&lt;typename TFieldBase, typename TMembers, typename... TOptions&gt; </td></tr>
 <tr class="memitem:a8d5cc8543d226264773dcd44e421721c template"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8d5cc8543d226264773dcd44e421721c">operator!=</a> (const <a class="el" href="#a1c0260285b8a2d7958c39ab8f455ee28">Bitfield</a>&lt; TFieldBase, TMembers, TOptions... &gt; &amp;field1, const <a class="el" href="#a1c0260285b8a2d7958c39ab8f455ee28">Bitfield</a>&lt; TFieldBase, TMembers, TOptions... &gt; &amp;field2) noexcept</td></tr>
 <tr class="memdesc:a8d5cc8543d226264773dcd44e421721c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Non-equality comparison operator.  <br /></td></tr>
@@ -312,14 +303,14 @@ Related Symbols</h2></td></tr>
 <tr class="memitem:a36b4b3c91e558d059cde3ea0b53fe104" id="r_a36b4b3c91e558d059cde3ea0b53fe104"><td class="memTemplParams" colspan="2">template&lt;typename TFieldBase, typename TMembers, typename... TOptions&gt; </td></tr>
 <tr class="memitem:a36b4b3c91e558d059cde3ea0b53fe104 template"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a36b4b3c91e558d059cde3ea0b53fe104">operator==</a> (const <a class="el" href="#a1c0260285b8a2d7958c39ab8f455ee28">Bitfield</a>&lt; TFieldBase, TMembers, TOptions... &gt; &amp;field1, const <a class="el" href="#a1c0260285b8a2d7958c39ab8f455ee28">Bitfield</a>&lt; TFieldBase, TMembers, TOptions... &gt; &amp;field2) noexcept</td></tr>
 <tr class="memdesc:a36b4b3c91e558d059cde3ea0b53fe104"><td class="mdescLeft">&#160;</td><td class="mdescRight">Equality comparison operator.  <br /></td></tr>
-<tr class="memitem:a35312e11cb668e91ccd867031b7683fb" id="r_a35312e11cb668e91ccd867031b7683fb"><td class="memTemplParams" colspan="2"><a id="a35312e11cb668e91ccd867031b7683fb" name="a35312e11cb668e91ccd867031b7683fb"></a>
+<tr class="memitem:a58a4fcaacd776a6ab64a94b939eff19e" id="r_a58a4fcaacd776a6ab64a94b939eff19e"><td class="memTemplParams" colspan="2"><a id="a58a4fcaacd776a6ab64a94b939eff19e" name="a58a4fcaacd776a6ab64a94b939eff19e"></a>
 template&lt;typename TFieldBase, typename TMembers, typename... TOptions&gt; </td></tr>
-<tr class="memitem:a35312e11cb668e91ccd867031b7683fb template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a1c0260285b8a2d7958c39ab8f455ee28">Bitfield</a>&lt; TFieldBase, TMembers, TOptions... &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>toFieldBase</b> (<a class="el" href="#a1c0260285b8a2d7958c39ab8f455ee28">Bitfield</a>&lt; TFieldBase, TMembers, TOptions... &gt; &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
-<tr class="memdesc:a35312e11cb668e91ccd867031b7683fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the field definition to its parent <a class="el" href="classcomms_1_1field_1_1Bitfield.html" title="Bitfield field.">comms::field::Bitfield</a> type in order to have access to its internal types. <br /></td></tr>
-<tr class="memitem:a9806f9a996cf17660fddb5a5ae363f46" id="r_a9806f9a996cf17660fddb5a5ae363f46"><td class="memTemplParams" colspan="2"><a id="a9806f9a996cf17660fddb5a5ae363f46" name="a9806f9a996cf17660fddb5a5ae363f46"></a>
+<tr class="memitem:a58a4fcaacd776a6ab64a94b939eff19e template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><b>toFieldBase</b> (<a class="el" href="#a1c0260285b8a2d7958c39ab8f455ee28">Bitfield</a>&lt; TFieldBase, TMembers, TOptions... &gt; &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>) -&gt; decltype(<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
+<tr class="memdesc:a58a4fcaacd776a6ab64a94b939eff19e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the field definition to its parent <a class="el" href="classcomms_1_1field_1_1Bitfield.html">comms::field::Bitfield</a> type in order to have access to its internal types. <br /></td></tr>
+<tr class="memitem:ac0dc5e9ff77d7111a0e4036023049076" id="r_ac0dc5e9ff77d7111a0e4036023049076"><td class="memTemplParams" colspan="2"><a id="ac0dc5e9ff77d7111a0e4036023049076" name="ac0dc5e9ff77d7111a0e4036023049076"></a>
 template&lt;typename TFieldBase, typename TMembers, typename... TOptions&gt; </td></tr>
-<tr class="memitem:a9806f9a996cf17660fddb5a5ae363f46 template"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="#a1c0260285b8a2d7958c39ab8f455ee28">Bitfield</a>&lt; TFieldBase, TMembers, TOptions... &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>toFieldBase</b> (const <a class="el" href="#a1c0260285b8a2d7958c39ab8f455ee28">Bitfield</a>&lt; TFieldBase, TMembers, TOptions... &gt; &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
-<tr class="memdesc:a9806f9a996cf17660fddb5a5ae363f46"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the field definition to its parent <a class="el" href="classcomms_1_1field_1_1Bitfield.html" title="Bitfield field.">comms::field::Bitfield</a> type in order to have access to its internal types. <br /></td></tr>
+<tr class="memitem:ac0dc5e9ff77d7111a0e4036023049076 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><b>toFieldBase</b> (const <a class="el" href="#a1c0260285b8a2d7958c39ab8f455ee28">Bitfield</a>&lt; TFieldBase, TMembers, TOptions... &gt; &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>) -&gt; decltype(<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
+<tr class="memdesc:ac0dc5e9ff77d7111a0e4036023049076"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the field definition to its parent <a class="el" href="classcomms_1_1field_1_1Bitfield.html">comms::field::Bitfield</a> type in order to have access to its internal types. <br /></td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
 <a id="ad3afcf04fa3ae1277eb6d7a80cde4e0f" name="ad3afcf04fa3ae1277eb6d7a80cde4e0f"></a>
@@ -362,7 +353,7 @@ template&lt;typename TFieldBase, typename TMembers, typename... TOptions&gt; </d
 </div>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a1c0260285b8a2d7958c39ab8f455ee28" name="a1c0260285b8a2d7958c39ab8f455ee28"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1c0260285b8a2d7958c39ab8f455ee28">&#9670;&#160;</a></span>Bitfield() <span class="overload">[1/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c0260285b8a2d7958c39ab8f455ee28">&#9670;&#160;</a></span>Bitfield()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -388,76 +379,6 @@ template&lt;typename TFieldBase, typename TMembers, typename... TOptions&gt; </d
 
 <p>Default constructor. </p>
 <p>All field members are initialised using their default constructors. </p>
-
-</div>
-</div>
-<a id="a2b689c3e5fa25ae5093f68bff1883574" name="a2b689c3e5fa25ae5093f68bff1883574"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2b689c3e5fa25ae5093f68bff1883574">&#9670;&#160;</a></span>Bitfield() <span class="overload">[2/3]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;typename TFieldBase, typename TMembers, typename... TOptions&gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="classcomms_1_1field_1_1Bitfield.html">comms::field::Bitfield</a>&lt; TFieldBase, TMembers, TOptions &gt;::Bitfield </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="#a7d94711fcc0ef8a6fe831cb8d2fd551a">ValueType</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>val</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel explicit">explicit</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Constructor. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">val</td><td>Value of the field to initialise it with. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-</div>
-</div>
-<a id="a664a80ba7c55d2ce2ae0662cde469853" name="a664a80ba7c55d2ce2ae0662cde469853"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a664a80ba7c55d2ce2ae0662cde469853">&#9670;&#160;</a></span>Bitfield() <span class="overload">[3/3]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;typename TFieldBase, typename TMembers, typename... TOptions&gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="classcomms_1_1field_1_1Bitfield.html">comms::field::Bitfield</a>&lt; TFieldBase, TMembers, TOptions &gt;::Bitfield </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="#a7d94711fcc0ef8a6fe831cb8d2fd551a">ValueType</a> &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>val</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel explicit">explicit</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Constructor. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">val</td><td>Value of the field to initialise it with. </td></tr>
-  </table>
-  </dd>
-</dl>
 
 </div>
 </div>
@@ -1177,42 +1098,6 @@ template&lt;typename TIter&gt; </div>
 </div>
 </div>
 <a name="doc-related-members" id="doc-related-members"></a><h2 id="header-doc-related-members" class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="a53af4544b98de91f768dc4bc1a3d4910" name="a53af4544b98de91f768dc4bc1a3d4910"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a53af4544b98de91f768dc4bc1a3d4910">&#9670;&#160;</a></span>isBitfield()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;typename T&gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool isBitfield </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel related">related</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Compile time check function of whether a provided type is any variant of <a class="el" href="classcomms_1_1field_1_1Bitfield.html" title="Bitfield field.">comms::field::Bitfield</a>. </p>
-<dl class="tparams"><dt>Template Parameters</dt><dd>
-  <table class="tparams">
-    <tr><td class="paramname">T</td><td>Any type. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>true in case provided type is any variant of <a class="el" href="classcomms_1_1field_1_1Bitfield.html">Bitfield</a> </dd></dl>
-
-</div>
-</div>
 <a id="a8d5cc8543d226264773dcd44e421721c" name="a8d5cc8543d226264773dcd44e421721c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8d5cc8543d226264773dcd44e421721c">&#9670;&#160;</a></span>operator!=()</h2>
 

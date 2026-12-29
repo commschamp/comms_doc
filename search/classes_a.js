@@ -15,9 +15,7 @@ var searchData=
   ['msgfactory_3c_20tmessage_2c_20tallmessages_20_3e_12',['MsgFactory&lt; TMessage, TAllMessages &gt;',['../classcomms_1_1MsgFactory.html',1,'comms']]],
   ['msgfactorytempl_13',['MsgFactoryTempl',['../structcomms_1_1option_1_1app_1_1MsgFactoryTempl.html',1,'comms::option::app']]],
   ['msgidlayer_14',['MsgIdLayer',['../classcomms_1_1frame_1_1MsgIdLayer.html',1,'comms::frame']]],
-  ['msgidlayer_3c_20tfield_2c_20tmessage_2c_20tallmessages_2c_20tnextlayer_2c_20toptions_2e_2e_2e_20_3e_15',['MsgIdLayer&lt; TField, TMessage, TAllMessages, TNextLayer, TOptions... &gt;',['../classcomms_1_1frame_1_1MsgIdLayer.html',1,'comms::frame']]],
-  ['msgidtype_16',['MsgIdType',['../structcomms_1_1option_1_1def_1_1MsgIdType.html',1,'comms::option::def']]],
-  ['msgsizelayer_17',['MsgSizeLayer',['../classcomms_1_1frame_1_1MsgSizeLayer.html',1,'comms::frame']]],
-  ['msgsizelayer_3c_20tfield_2c_20tnextlayer_2c_20toptions_2e_2e_2e_20_3e_18',['MsgSizeLayer&lt; TField, TNextLayer, TOptions... &gt;',['../classcomms_1_1frame_1_1MsgSizeLayer.html',1,'comms::frame']]],
-  ['msgtype_19',['MsgType',['../structcomms_1_1option_1_1def_1_1MsgType.html',1,'comms::option::def']]]
+  ['msgidtype_15',['MsgIdType',['../structcomms_1_1option_1_1def_1_1MsgIdType.html',1,'comms::option::def']]],
+  ['msgsizelayer_16',['MsgSizeLayer',['../classcomms_1_1frame_1_1MsgSizeLayer.html',1,'comms::frame']]],
+  ['msgtype_17',['MsgType',['../structcomms_1_1option_1_1def_1_1MsgType.html',1,'comms::option::def']]]
 ];

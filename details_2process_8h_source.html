@@ -102,7 +102,7 @@ $(function() {
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>{</div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
 <div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="keyword">using </span>ProcessMsgDecayType = <span class="keyword">typename</span> std::decay&lt;T&gt;::type;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="keyword">using </span>ProcessMsgDecayType = std::decay_t&lt;T&gt;;</div>
 <div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span> </div>
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="keyword">template</span> &lt;<span class="keywordtype">bool</span> TIsMessage, <span class="keywordtype">bool</span> TIsMsgPtr&gt;</div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="keyword">struct </span>ProcessMsgIdRetrieveHelper</div>
@@ -143,7 +143,7 @@ $(function() {
 <div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span><span class="keyword">struct </span>ProcessMsgCastToMsgObjHelper&lt;true, false&gt;</div>
 <div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>{</div>
 <div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <span class="keyword">static</span> <span class="keyword">auto</span> cast(T&amp; msg) -&gt; <span class="keyword">decltype</span>(msg)</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <span class="keyword">static</span> <span class="keyword">decltype</span>(<span class="keyword">auto</span>) cast(T&amp; msg)</div>
 <div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    {</div>
 <div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>        <span class="keywordflow">return</span> msg;</div>
 <div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    }</div>
@@ -153,7 +153,7 @@ $(function() {
 <div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span><span class="keyword">struct </span>ProcessMsgCastToMsgObjHelper&lt;false, true&gt;</div>
 <div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>{</div>
 <div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
-<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    <span class="keyword">static</span> <span class="keyword">auto</span> cast(T&amp; msg) -&gt; <span class="keyword">decltype</span>(*msg)</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    <span class="keyword">static</span> <span class="keyword">decltype</span>(<span class="keyword">auto</span>) cast(T&amp; msg)</div>
 <div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    {</div>
 <div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>        <span class="keywordflow">return</span> *msg;</div>
 <div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    }</div>
@@ -174,18 +174,17 @@ $(function() {
 <div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>    &gt;;</div>
 <div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span> </div>
 <div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
-<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span><span class="keyword">auto</span> processMsgCastToMsgObj(T&amp; msg) -&gt;</div>
-<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>    <span class="keyword">decltype</span>(ProcessMsgCastToMsgObjHelper&lt;ProcessMsgCastParamIsMessage&lt;T&gt;::value, ProcessMsgCastParamIsMsgPtr&lt;T&gt;::value&gt;::cast(msg))</div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>{</div>
-<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    <span class="keywordflow">return</span> ProcessMsgCastToMsgObjHelper&lt;ProcessMsgCastParamIsMessage&lt;T&gt;::value, ProcessMsgCastParamIsMsgPtr&lt;T&gt;::value&gt;::cast(msg);</div>
-<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>}</div>
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span> </div>
-<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>} <span class="comment">// namespace details</span></div>
-<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span> </div>
-<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>} <span class="comment">// namespace  comms</span></div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span><span class="keyword">decltype</span>(<span class="keyword">auto</span>) processMsgCastToMsgObj(T&amp; msg)</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>{</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    <span class="keywordflow">return</span> ProcessMsgCastToMsgObjHelper&lt;ProcessMsgCastParamIsMessage&lt;T&gt;::value, ProcessMsgCastParamIsMsgPtr&lt;T&gt;::value&gt;::cast(msg);</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>}</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span> </div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>} <span class="comment">// namespace details</span></div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span> </div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>} <span class="comment">// namespace  comms</span></div>
 <div class="ttc" id="aMessage_8h_html"><div class="ttname"><a href="Message_8h.html">Message.h</a></div><div class="ttdoc">Contains definition of Message object interface and various base classes for custom messages.</div></div>
 <div class="ttc" id="anamespacecomms_html"><div class="ttname"><a href="namespacecomms.html">comms</a></div><div class="ttdoc">Main namespace for all classes / functions of COMMS library.</div></div>
-<div class="ttc" id="anamespacecomms_html_a3ed34619c9153ce1e4f5243e63825cb6"><div class="ttname"><a href="namespacecomms.html#a3ed34619c9153ce1e4f5243e63825cb6">comms::isMessage</a></div><div class="ttdeci">constexpr bool isMessage()</div><div class="ttdoc">Compile time check of of whether the type is a message.</div><div class="ttdef"><b>Definition</b> Message.h:543</div></div>
+<div class="ttc" id="anamespacecomms_html_a3ed34619c9153ce1e4f5243e63825cb6"><div class="ttname"><a href="namespacecomms.html#a3ed34619c9153ce1e4f5243e63825cb6">comms::isMessage</a></div><div class="ttdeci">constexpr bool isMessage()</div><div class="ttdoc">Compile time check of of whether the type is a message extending comms::Message.</div><div class="ttdef"><b>Definition</b> Message.h:543</div></div>
 <div class="ttc" id="anamespacecomms_html_aca0b53d2a545830ede5d778eb0cb355e"><div class="ttname"><a href="namespacecomms.html#aca0b53d2a545830ede5d778eb0cb355e">comms::MessageIdType</a></div><div class="ttdeci">typename comms::util::LazyDeepConditional&lt; TMsg::InterfaceOptions::HasMsgIdType &gt;::template Type&lt; comms::details::MessageIdTypeRetriever, comms::util::AliasType, TDefaultType, TMsg &gt; MessageIdType</div><div class="ttdoc">Get type of message ID used by interface class.</div><div class="ttdef"><b>Definition</b> Message.h:557</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->

@@ -127,16 +127,22 @@ $(function() {
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <span class="keyword">using </span>Base = TopBase;</div>
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>};</div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TField, <span class="keyword">typename</span> TNextLayer, <span class="keyword">typename</span>... TOptions&gt;</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="keyword">using </span>SyncSuffixLayerBase = <span class="keyword">typename</span> SyncSuffixLayerBaseHelper&lt;TField, TNextLayer, TOptions...&gt;::Base;</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>} <span class="comment">// namespace details</span></div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>} <span class="comment">// namespace frame</span></div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span> </div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>} <span class="comment">// namespace comms</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="keyword">struct </span>SyncSuffixLayerDetectBase {};</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TField, <span class="keyword">typename</span> TNextLayer, <span class="keyword">typename</span>... TOptions&gt;</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="keyword">struct </span>SyncSuffixLayerBase :</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <span class="keyword">public</span> SyncSuffixLayerBaseHelper&lt;TField, TNextLayer, TOptions...&gt;::Base,</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="keyword">public</span> SyncSuffixLayerDetectBase</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>{</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>};</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span> </div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>} <span class="comment">// namespace details</span></div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span> </div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>} <span class="comment">// namespace frame</span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span> </div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>} <span class="comment">// namespace comms</span></div>
 <div class="ttc" id="aFrameLayerBase_8h_html"><div class="ttname"><a href="FrameLayerBase_8h.html">FrameLayerBase.h</a></div><div class="ttdoc">Contains definition of comms::frame::FrameLayerBase.</div></div>
-<div class="ttc" id="aclasscomms_1_1frame_1_1SyncSuffixLayer_html"><div class="ttname"><a href="classcomms_1_1frame_1_1SyncSuffixLayer.html">comms::frame::SyncSuffixLayer</a></div><div class="ttdoc">Frame layer that uses &quot;sync&quot; field as a suffix (after message payload) to all the preceding data writ...</div><div class="ttdef"><b>Definition</b> SyncSuffixLayer.h:64</div></div>
+<div class="ttc" id="aclasscomms_1_1frame_1_1SyncSuffixLayer_html"><div class="ttname"><a href="classcomms_1_1frame_1_1SyncSuffixLayer.html">comms::frame::SyncSuffixLayer</a></div><div class="ttdoc">Frame layer that uses &quot;sync&quot; field as a suffix (after message payload) to all the preceding data writ...</div><div class="ttdef"><b>Definition</b> SyncSuffixLayer.h:66</div></div>
 <div class="ttc" id="anamespacecomms_1_1frame_html"><div class="ttname"><a href="namespacecomms_1_1frame.html">comms::frame</a></div><div class="ttdoc">Namespace that contains definition of layers that can be used to wrap message data with transport dat...</div></div>
 <div class="ttc" id="anamespacecomms_html"><div class="ttname"><a href="namespacecomms.html">comms</a></div><div class="ttdoc">Main namespace for all classes / functions of COMMS library.</div></div>
 </div><!-- fragment --></div><!-- contents -->

@@ -92,7 +92,8 @@ class comms::Field&lt; TOptions &gt;</div><p>Base class to all the field classes
 <p>Every custom "field" class should inherit from this one. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">TOptions</td><td>Zero or more options. The supported options are: <ul>
-<li><a class="el" href="namespacecomms_1_1option_1_1def.html#a2ff3de3a26832193d0e4877d52472e83" title="Alias option to Endian specifying Big endian.">comms::option::def::BigEndian</a> or <a class="el" href="namespacecomms_1_1option_1_1def.html#a66330f8128889c389fab37afe57d0eb4" title="Alias option to Endian specifying Little endian.">comms::option::def::LittleEndian</a> - Option to specify serialisation endian. If none is provided "Big" endian is assumed. </li>
+<li><a class="el" href="namespacecomms_1_1option_1_1def.html#a2ff3de3a26832193d0e4877d52472e83">comms::option::def::BigEndian</a>, <a class="el" href="namespacecomms_1_1option_1_1def.html#a66330f8128889c389fab37afe57d0eb4">comms::option::def::LittleEndian</a>, or <a class="el" href="namespacecomms_1_1option_1_1def.html#a1a6b38725b1237136b477879ef078baf">comms::option::def::SystemEndian</a> - Option to specify serialisation endian. If none is provided "Big" endian is assumed. </li>
+<li><a class="el" href="structcomms_1_1option_1_1def_1_1VersionType.html">comms::option::def::VersionType</a> - Option to specify type used to store protocol version </li>
 </ul>
 </td></tr>
   </table>
@@ -104,20 +105,20 @@ Inheritance diagram for comms::Field&lt; TOptions &gt;:</div>
  <div class="center">
   <img src="classcomms_1_1Field.png" usemap="#comms_3A_3AField_3C_20TOptions_20_3E_map" alt=""/>
   <map id="comms_3A_3AField_3C_20TOptions_20_3E_map" name="comms_3A_3AField_3C_20TOptions_20_3E_map">
-<area href="classcomms_1_1field_1_1ArrayList.html" alt="comms::field::ArrayList&lt; comms::Field&lt; comms::option::def::BigEndian &gt;, std::uint8_t, comms::option::HasName &gt;" shape="rect" coords="648,56,1286,80"/>
-<area href="classcomms_1_1field_1_1IntValue.html" alt="comms::field::IntValue&lt; TFieldBase, SerializedType, comms::option::def::FixedLength&lt; Length &gt; &gt;" shape="rect" coords="648,112,1286,136"/>
-<area href="classcomms_1_1field_1_1IntValue.html" alt="comms::field::IntValue&lt; TFieldBase, SerializedType &gt;" shape="rect" coords="648,168,1286,192"/>
-<area href="classcomms_1_1field_1_1IntValue.html" alt="comms::field::IntValue&lt; TFieldBase, IntValueType, TOptions... &gt;" shape="rect" coords="648,224,1286,248"/>
-<area href="classcomms_1_1field_1_1ArrayList.html" title="Field that represents a sequential collection of fields." alt="comms::field::ArrayList&lt; TFieldBase, TElement, TOptions &gt;" shape="rect" coords="648,280,1286,304"/>
-<area href="classcomms_1_1field_1_1Bitfield.html" title="Bitfield field." alt="comms::field::Bitfield&lt; TFieldBase, TMembers, TOptions &gt;" shape="rect" coords="648,336,1286,360"/>
-<area href="classcomms_1_1field_1_1BitmaskValue.html" title="Bitmask value field." alt="comms::field::BitmaskValue&lt; TFieldBase, TOptions &gt;" shape="rect" coords="648,392,1286,416"/>
-<area href="classcomms_1_1field_1_1Bundle.html" title="Bundles multiple fields into a single field." alt="comms::field::Bundle&lt; TFieldBase, TMembers, TOptions &gt;" shape="rect" coords="648,448,1286,472"/>
-<area href="classcomms_1_1field_1_1EnumValue.html" title="Enumerator value field." alt="comms::field::EnumValue&lt; TFieldBase, TEnum, TOptions &gt;" shape="rect" coords="648,504,1286,528"/>
-<area href="classcomms_1_1field_1_1FloatValue.html" title="Field that represent floating point value." alt="comms::field::FloatValue&lt; TFieldBase, T, TOptions &gt;" shape="rect" coords="648,560,1286,584"/>
-<area href="classcomms_1_1field_1_1IntValue.html" title="Field that represent integral value." alt="comms::field::IntValue&lt; TFieldBase, T, TOptions &gt;" shape="rect" coords="648,616,1286,640"/>
-<area href="classcomms_1_1field_1_1Optional.html" title="Adaptor class to any other field, that makes the field optional." alt="comms::field::Optional&lt; TField, TOptions &gt;" shape="rect" coords="648,672,1286,696"/>
-<area href="classcomms_1_1field_1_1String.html" title="Field that represents a string." alt="comms::field::String&lt; TFieldBase, TOptions &gt;" shape="rect" coords="648,728,1286,752"/>
-<area href="classcomms_1_1field_1_1Variant.html" title="Defines a &quot;variant&quot; field, that can contain any of the provided ones." alt="comms::field::Variant&lt; TFieldBase, TMembers, TOptions &gt;" shape="rect" coords="648,784,1286,808"/>
+<area href="classcomms_1_1field_1_1ArrayList.html" alt="comms::field::ArrayList&lt; comms::Field&lt; comms::option::def::BigEndian &gt;, std::uint8_t, comms::option::def::HasName &gt;" shape="rect" coords="672,56,1334,80"/>
+<area href="classcomms_1_1field_1_1IntValue.html" alt="comms::field::IntValue&lt; TFieldBase, SerializedType, comms::option::def::FixedLength&lt; Length &gt; &gt;" shape="rect" coords="672,112,1334,136"/>
+<area href="classcomms_1_1field_1_1IntValue.html" alt="comms::field::IntValue&lt; TFieldBase, SerializedType &gt;" shape="rect" coords="672,168,1334,192"/>
+<area href="classcomms_1_1field_1_1IntValue.html" alt="comms::field::IntValue&lt; TFieldBase, IntValueType, TOptions... &gt;" shape="rect" coords="672,224,1334,248"/>
+<area href="classcomms_1_1field_1_1ArrayList.html" title="Field that represents a sequential collection of fields." alt="comms::field::ArrayList&lt; TFieldBase, TElement, TOptions &gt;" shape="rect" coords="672,280,1334,304"/>
+<area href="classcomms_1_1field_1_1Bitfield.html" title="Bitfield field." alt="comms::field::Bitfield&lt; TFieldBase, TMembers, TOptions &gt;" shape="rect" coords="672,336,1334,360"/>
+<area href="classcomms_1_1field_1_1BitmaskValue.html" title="Bitmask value field." alt="comms::field::BitmaskValue&lt; TFieldBase, TOptions &gt;" shape="rect" coords="672,392,1334,416"/>
+<area href="classcomms_1_1field_1_1Bundle.html" title="Bundles multiple fields into a single field." alt="comms::field::Bundle&lt; TFieldBase, TMembers, TOptions &gt;" shape="rect" coords="672,448,1334,472"/>
+<area href="classcomms_1_1field_1_1EnumValue.html" title="Enumerator value field." alt="comms::field::EnumValue&lt; TFieldBase, TEnum, TOptions &gt;" shape="rect" coords="672,504,1334,528"/>
+<area href="classcomms_1_1field_1_1FloatValue.html" title="Field that represent floating point value." alt="comms::field::FloatValue&lt; TFieldBase, T, TOptions &gt;" shape="rect" coords="672,560,1334,584"/>
+<area href="classcomms_1_1field_1_1IntValue.html" title="Field that represent integral value." alt="comms::field::IntValue&lt; TFieldBase, T, TOptions &gt;" shape="rect" coords="672,616,1334,640"/>
+<area href="classcomms_1_1field_1_1Optional.html" title="Adaptor class to any other field, that makes the field optional." alt="comms::field::Optional&lt; TField, TOptions &gt;" shape="rect" coords="672,672,1334,696"/>
+<area href="classcomms_1_1field_1_1String.html" title="Field that represents a string." alt="comms::field::String&lt; TFieldBase, TOptions &gt;" shape="rect" coords="672,728,1334,752"/>
+<area href="classcomms_1_1field_1_1Variant.html" title="Defines a &quot;variant&quot; field, that can contain any of the provided ones." alt="comms::field::Variant&lt; TFieldBase, TMembers, TOptions &gt;" shape="rect" coords="672,784,1334,808"/>
   </map>
 </div></div>
 <table class="memberdecls">

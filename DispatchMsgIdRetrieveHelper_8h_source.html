@@ -116,7 +116,7 @@ $(function() {
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="keyword">static</span> <span class="keyword">typename</span> TMessage::MsgIdParamType doGetId()</div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    {</div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>        <span class="keyword">static_assert</span>(TMessage::hasMsgIdType(), <span class="stringliteral">&quot;Message interface class must define its id type&quot;</span>);</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>        <span class="keyword">static_assert</span>(!std::is_same&lt;Tag&lt;TMessage&gt;, NoIdTag&lt;&gt; &gt;::value, <span class="stringliteral">&quot;Must be able to retrieve ID&quot;</span>);</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>        <span class="keyword">static_assert</span>(!std::is_same_v&lt;Tag&lt;TMessage&gt;, NoIdTag&lt;&gt; &gt;, <span class="stringliteral">&quot;Must be able to retrieve ID&quot;</span>);</div>
 <div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
 <div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>        <span class="keywordflow">return</span> doGetIdInternal&lt;TMessage&gt;(Tag&lt;TMessage&gt;());</div>
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    }</div>
@@ -171,7 +171,7 @@ $(function() {
 <div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>};</div>
 <div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span> </div>
 <div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TMessage&gt;</div>
-<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span><span class="keyword">auto</span> dispatchMsgGetMsgId() -&gt; <span class="keyword">decltype</span>(DispatchMsgIdRetrieveHelper&lt;&gt;::template doGetId&lt;TMessage&gt;())</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span><span class="keyword">decltype</span>(<span class="keyword">auto</span>) dispatchMsgGetMsgId()</div>
 <div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>{</div>
 <div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>    <span class="keywordflow">return</span> DispatchMsgIdRetrieveHelper&lt;&gt;::template doGetId&lt;TMessage&gt;();</div>
 <div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>}</div>
@@ -185,8 +185,8 @@ $(function() {
 <div class="ttc" id="aTuple_8h_html"><div class="ttname"><a href="Tuple_8h.html">Tuple.h</a></div><div class="ttdoc">Contains various tuple type manipulation classes and functions.</div></div>
 <div class="ttc" id="amessage__check_8h_html"><div class="ttname"><a href="message__check_8h.html">message_check.h</a></div></div>
 <div class="ttc" id="anamespacecomms_html"><div class="ttname"><a href="namespacecomms.html">comms</a></div><div class="ttdoc">Main namespace for all classes / functions of COMMS library.</div></div>
-<div class="ttc" id="anamespacecomms_html_a3ed34619c9153ce1e4f5243e63825cb6"><div class="ttname"><a href="namespacecomms.html#a3ed34619c9153ce1e4f5243e63825cb6">comms::isMessage</a></div><div class="ttdeci">constexpr bool isMessage()</div><div class="ttdoc">Compile time check of of whether the type is a message.</div><div class="ttdef"><b>Definition</b> Message.h:543</div></div>
-<div class="ttc" id="anamespacecomms_html_ade869d4b71e53aca05174f25be60257d"><div class="ttname"><a href="namespacecomms.html#ade869d4b71e53aca05174f25be60257d">comms::isMessageBase</a></div><div class="ttdeci">constexpr bool isMessageBase()</div><div class="ttdoc">Compile time check of of whether the type is a message extending comms::MessageBase.</div><div class="ttdef"><b>Definition</b> MessageBase.h:928</div></div>
+<div class="ttc" id="anamespacecomms_html_a3ed34619c9153ce1e4f5243e63825cb6"><div class="ttname"><a href="namespacecomms.html#a3ed34619c9153ce1e4f5243e63825cb6">comms::isMessage</a></div><div class="ttdeci">constexpr bool isMessage()</div><div class="ttdoc">Compile time check of of whether the type is a message extending comms::Message.</div><div class="ttdef"><b>Definition</b> Message.h:543</div></div>
+<div class="ttc" id="anamespacecomms_html_ade869d4b71e53aca05174f25be60257d"><div class="ttname"><a href="namespacecomms.html#ade869d4b71e53aca05174f25be60257d">comms::isMessageBase</a></div><div class="ttdeci">constexpr bool isMessageBase()</div><div class="ttdoc">Compile time check of of whether the type is a message extending comms::MessageBase.</div><div class="ttdef"><b>Definition</b> MessageBase.h:925</div></div>
 <div class="ttc" id="atype__traits_8h_html"><div class="ttname"><a href="type__traits_8h.html">type_traits.h</a></div><div class="ttdoc">Replacement to some types from standard type_traits.</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->

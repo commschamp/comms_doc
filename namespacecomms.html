@@ -95,8 +95,6 @@ Namespaces</h2></td></tr>
 <tr class="memdesc:namespacecomms_1_1frame"><td class="mdescLeft">&#160;</td><td class="mdescRight">Namespace that contains definition of layers that can be used to wrap message data with transport data. <br /></td></tr>
 <tr class="memitem:option" id="r_option"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacecomms_1_1option.html">option</a></td></tr>
 <tr class="memdesc:namespacecomms_1_1option"><td class="mdescLeft">&#160;</td><td class="mdescRight">Namespace that contains all the options used to define protocol as well as customize application specific configuration. <br /></td></tr>
-<tr class="memitem:protocol" id="r_protocol"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacecomms_1_1protocol.html">protocol</a></td></tr>
-<tr class="memdesc:namespacecomms_1_1protocol"><td class="mdescLeft">&#160;</td><td class="mdescRight">Defines aliases to classes in the <a class="el" href="namespacecomms_1_1frame.html">comms::frame</a>. <br /></td></tr>
 <tr class="memitem:traits" id="r_traits"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacecomms_1_1traits.html">traits</a></td></tr>
 <tr class="memdesc:namespacecomms_1_1traits"><td class="mdescLeft">&#160;</td><td class="mdescRight">Namespace for various traits tag classes. <br /></td></tr>
 <tr class="memitem:units" id="r_units"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacecomms_1_1units.html">units</a></td></tr>
@@ -162,63 +160,66 @@ Enumerations</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a88978ddb256ee94184732032dc95241a" id="r_a88978ddb256ee94184732032dc95241a"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
-<tr class="memitem:a88978ddb256ee94184732032dc95241a template"><td class="memItemLeft" align="right" valign="top">details::ValueAssignWrapper&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a88978ddb256ee94184732032dc95241a">cast_assign</a> (T &amp;value)</td></tr>
-<tr class="memdesc:a88978ddb256ee94184732032dc95241a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper function to assign value with static_cast to appropriate type.  <br /></td></tr>
-<tr class="memitem:a157c91f0dbf389c13f01975886124916" id="r_a157c91f0dbf389c13f01975886124916"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </td></tr>
-<tr class="memitem:a157c91f0dbf389c13f01975886124916 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a157c91f0dbf389c13f01975886124916">dispatchMsg</a> (TId &amp;&amp;id, std::size_t index, TMsg &amp;msg, THandler &amp;handler) -&gt; details::MessageInterfaceDispatchRetType&lt; typename std::decay&lt; decltype(handler)&gt;::type &gt;</td></tr>
-<tr class="memdesc:a157c91f0dbf389c13f01975886124916"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using either "polymorphic" or "static binary search" behavior.  <br /></td></tr>
-<tr class="memitem:a2452362a2fe3788e868e4f40e54cf102" id="r_a2452362a2fe3788e868e4f40e54cf102"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </td></tr>
-<tr class="memitem:a2452362a2fe3788e868e4f40e54cf102 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2452362a2fe3788e868e4f40e54cf102">dispatchMsg</a> (TId &amp;&amp;id, TMsg &amp;msg, THandler &amp;handler) -&gt; details::MessageInterfaceDispatchRetType&lt; typename std::decay&lt; decltype(handler)&gt;::type &gt;</td></tr>
-<tr class="memdesc:a2452362a2fe3788e868e4f40e54cf102"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using either "polymorphic" or "static binary search" behavior.  <br /></td></tr>
-<tr class="memitem:afa1fdd50cb9a0cc15c108dfba57a23a4" id="r_afa1fdd50cb9a0cc15c108dfba57a23a4"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TMsg, typename THandler&gt; </td></tr>
-<tr class="memitem:afa1fdd50cb9a0cc15c108dfba57a23a4 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afa1fdd50cb9a0cc15c108dfba57a23a4">dispatchMsg</a> (TMsg &amp;msg, THandler &amp;handler) -&gt; details::MessageInterfaceDispatchRetType&lt; typename std::decay&lt; decltype(handler)&gt;::type &gt;</td></tr>
-<tr class="memdesc:afa1fdd50cb9a0cc15c108dfba57a23a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using either "polymorphic" or "static binary search" behavior.  <br /></td></tr>
+<tr class="memitem:ac57d424d0f1ac1413b548d57cce9b5f1" id="r_ac57d424d0f1ac1413b548d57cce9b5f1"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:ac57d424d0f1ac1413b548d57cce9b5f1 template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac57d424d0f1ac1413b548d57cce9b5f1">cast_assign</a> (T &amp;value)</td></tr>
+<tr class="memdesc:ac57d424d0f1ac1413b548d57cce9b5f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper function to assign value with static_cast to appropriate type.  <br /></td></tr>
+<tr class="memitem:a47402fa81a4145faff1f6d93dd4ec05f" id="r_a47402fa81a4145faff1f6d93dd4ec05f"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a47402fa81a4145faff1f6d93dd4ec05f template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a47402fa81a4145faff1f6d93dd4ec05f">castAssign</a> (T &amp;value)</td></tr>
+<tr class="memdesc:a47402fa81a4145faff1f6d93dd4ec05f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Same as <a class="el" href="#ac57d424d0f1ac1413b548d57cce9b5f1">comms::cast_assign()</a>.  <br /></td></tr>
+<tr class="memitem:a0101567e175913b4e88945dbbc1dc179" id="r_a0101567e175913b4e88945dbbc1dc179"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </td></tr>
+<tr class="memitem:a0101567e175913b4e88945dbbc1dc179 template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0101567e175913b4e88945dbbc1dc179">dispatchMsg</a> (TId &amp;&amp;id, std::size_t index, TMsg &amp;msg, THandler &amp;handler)</td></tr>
+<tr class="memdesc:a0101567e175913b4e88945dbbc1dc179"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using either "polymorphic" or "static binary search" behavior.  <br /></td></tr>
+<tr class="memitem:a9a7db2c7b01df33141e9ec4b0e514242" id="r_a9a7db2c7b01df33141e9ec4b0e514242"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </td></tr>
+<tr class="memitem:a9a7db2c7b01df33141e9ec4b0e514242 template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9a7db2c7b01df33141e9ec4b0e514242">dispatchMsg</a> (TId &amp;&amp;id, TMsg &amp;msg, THandler &amp;handler)</td></tr>
+<tr class="memdesc:a9a7db2c7b01df33141e9ec4b0e514242"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using either "polymorphic" or "static binary search" behavior.  <br /></td></tr>
+<tr class="memitem:acf820f5858f1182372c493f2298969d8" id="r_acf820f5858f1182372c493f2298969d8"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TMsg, typename THandler&gt; </td></tr>
+<tr class="memitem:acf820f5858f1182372c493f2298969d8 template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acf820f5858f1182372c493f2298969d8">dispatchMsg</a> (TMsg &amp;msg, THandler &amp;handler)</td></tr>
+<tr class="memdesc:acf820f5858f1182372c493f2298969d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using either "polymorphic" or "static binary search" behavior.  <br /></td></tr>
 <tr class="memitem:a0c2c64f47246460f460f2b7c7d3031df" id="r_a0c2c64f47246460f460f2b7c7d3031df"><td class="memTemplParams" colspan="2">template&lt;typename TMsg, typename THandler&gt; </td></tr>
 <tr class="memitem:a0c2c64f47246460f460f2b7c7d3031df template"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0c2c64f47246460f460f2b7c7d3031df">dispatchMsgIsDirect</a> ()</td></tr>
-<tr class="memdesc:a0c2c64f47246460f460f2b7c7d3031df"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time check whether the message object can use its own polymorphic <b>dispatch()</b> (see <a class="el" href="page_use_prot.html#page_use_prot_interface_handle">Polymorphic Dispatch Message for Handling</a>) when <a class="el" href="#a2452362a2fe3788e868e4f40e54cf102">dispatchMsg()</a> is invoked.  <br /></td></tr>
+<tr class="memdesc:a0c2c64f47246460f460f2b7c7d3031df"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time check whether the message object can use its own polymorphic <b>dispatch()</b> (see <a class="el" href="page_use_prot.html#page_use_prot_interface_handle">Polymorphic Dispatch Message for Handling</a>) when <a class="el" href="#a9a7db2c7b01df33141e9ec4b0e514242">dispatchMsg()</a> is invoked.  <br /></td></tr>
 <tr class="memitem:a5e8c9c182e141da40135598e5f54ccfb" id="r_a5e8c9c182e141da40135598e5f54ccfb"><td class="memTemplParams" colspan="2">template&lt;typename TMsg, typename THandler&gt; </td></tr>
 <tr class="memitem:a5e8c9c182e141da40135598e5f54ccfb template"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5e8c9c182e141da40135598e5f54ccfb">dispatchMsgIsDirect</a> (TMsg &amp;&amp;msg, THandler &amp;&amp;handler)</td></tr>
 <tr class="memdesc:a5e8c9c182e141da40135598e5f54ccfb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Similar to other <a class="el" href="#a0c2c64f47246460f460f2b7c7d3031df">dispatchMsgIsDirect()</a>, but can help in deducing template arguments.  <br /></td></tr>
 <tr class="memitem:a0616720714175c82e10a6725d62393a5" id="r_a0616720714175c82e10a6725d62393a5"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TMsg, typename THandler&gt; </td></tr>
 <tr class="memitem:a0616720714175c82e10a6725d62393a5 template"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0616720714175c82e10a6725d62393a5">dispatchMsgIsPolymorphic</a> ()</td></tr>
-<tr class="memdesc:a0616720714175c82e10a6725d62393a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time check whether the <a class="el" href="#a2452362a2fe3788e868e4f40e54cf102">dispatchMsg()</a> will use "polymorphic" (including "direct") dispatch for provided tuple of messages and handler.  <br /></td></tr>
+<tr class="memdesc:a0616720714175c82e10a6725d62393a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time check whether the <a class="el" href="#a9a7db2c7b01df33141e9ec4b0e514242">dispatchMsg()</a> will use "polymorphic" (including "direct") dispatch for provided tuple of messages and handler.  <br /></td></tr>
 <tr class="memitem:a3a4130b5e308065717b8d71356fbd91f" id="r_a3a4130b5e308065717b8d71356fbd91f"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TMsg, typename THandler&gt; </td></tr>
 <tr class="memitem:a3a4130b5e308065717b8d71356fbd91f template"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3a4130b5e308065717b8d71356fbd91f">dispatchMsgIsPolymorphic</a> (TMsg &amp;&amp;msg, THandler &amp;&amp;handler)</td></tr>
 <tr class="memdesc:a3a4130b5e308065717b8d71356fbd91f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Similar to other <a class="el" href="#a0616720714175c82e10a6725d62393a5">dispatchMsgIsPolymorphic()</a>, but can help in deducing template arguments.  <br /></td></tr>
 <tr class="memitem:a61c7f05f508ffaa6e3de6c7249c7f607" id="r_a61c7f05f508ffaa6e3de6c7249c7f607"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TMsg, typename THandler&gt; </td></tr>
 <tr class="memitem:a61c7f05f508ffaa6e3de6c7249c7f607 template"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a61c7f05f508ffaa6e3de6c7249c7f607">dispatchMsgIsStaticBinSearch</a> ()</td></tr>
-<tr class="memdesc:a61c7f05f508ffaa6e3de6c7249c7f607"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time check whether the <a class="el" href="#a2452362a2fe3788e868e4f40e54cf102">dispatchMsg()</a> will use "static binary search" dispatch for provided tuple of messages and handler.  <br /></td></tr>
+<tr class="memdesc:a61c7f05f508ffaa6e3de6c7249c7f607"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time check whether the <a class="el" href="#a9a7db2c7b01df33141e9ec4b0e514242">dispatchMsg()</a> will use "static binary search" dispatch for provided tuple of messages and handler.  <br /></td></tr>
 <tr class="memitem:ac60741f830029beea5c6e38ef741b073" id="r_ac60741f830029beea5c6e38ef741b073"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TMsg, typename THandler&gt; </td></tr>
 <tr class="memitem:ac60741f830029beea5c6e38ef741b073 template"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac60741f830029beea5c6e38ef741b073">dispatchMsgIsStaticBinSearch</a> (TMsg &amp;&amp;msg, THandler &amp;&amp;handler)</td></tr>
 <tr class="memdesc:ac60741f830029beea5c6e38ef741b073"><td class="mdescLeft">&#160;</td><td class="mdescRight">Similar to other <a class="el" href="#a61c7f05f508ffaa6e3de6c7249c7f607">dispatchMsgIsStaticBinSearch()</a>, but can help in deducing template arguments.  <br /></td></tr>
-<tr class="memitem:a3f596641d4143e5fae65c5eea8f9a828" id="r_a3f596641d4143e5fae65c5eea8f9a828"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </td></tr>
-<tr class="memitem:a3f596641d4143e5fae65c5eea8f9a828 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3f596641d4143e5fae65c5eea8f9a828">dispatchMsgLinearSwitch</a> (TId &amp;&amp;id, std::size_t index, TMsg &amp;msg, THandler &amp;handler) -&gt; details::MessageInterfaceDispatchRetType&lt; typename std::decay&lt; decltype(handler)&gt;::type &gt;</td></tr>
-<tr class="memdesc:a3f596641d4143e5fae65c5eea8f9a828"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using linear switch behavior.  <br /></td></tr>
-<tr class="memitem:ad73708f2fe7ad6c62b9294106dd44fe5" id="r_ad73708f2fe7ad6c62b9294106dd44fe5"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </td></tr>
-<tr class="memitem:ad73708f2fe7ad6c62b9294106dd44fe5 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad73708f2fe7ad6c62b9294106dd44fe5">dispatchMsgLinearSwitch</a> (TId &amp;&amp;id, TMsg &amp;msg, THandler &amp;handler) -&gt; details::MessageInterfaceDispatchRetType&lt; typename std::decay&lt; decltype(handler)&gt;::type &gt;</td></tr>
-<tr class="memdesc:ad73708f2fe7ad6c62b9294106dd44fe5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using linear switch behavior.  <br /></td></tr>
-<tr class="memitem:af13cfefc96018a937a529e4e951033cb" id="r_af13cfefc96018a937a529e4e951033cb"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TMsg, typename THandler&gt; </td></tr>
-<tr class="memitem:af13cfefc96018a937a529e4e951033cb template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af13cfefc96018a937a529e4e951033cb">dispatchMsgLinearSwitch</a> (TMsg &amp;msg, THandler &amp;handler) -&gt; details::MessageInterfaceDispatchRetType&lt; typename std::decay&lt; decltype(handler)&gt;::type &gt;</td></tr>
-<tr class="memdesc:af13cfefc96018a937a529e4e951033cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using linear switch behavior.  <br /></td></tr>
-<tr class="memitem:ad16d04b7d414caf729daa52a710b74ed" id="r_ad16d04b7d414caf729daa52a710b74ed"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </td></tr>
-<tr class="memitem:ad16d04b7d414caf729daa52a710b74ed template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad16d04b7d414caf729daa52a710b74ed">dispatchMsgPolymorphic</a> (TId &amp;&amp;id, std::size_t index, TMsg &amp;msg, THandler &amp;handler) -&gt; details::MessageInterfaceDispatchRetType&lt; typename std::decay&lt; decltype(handler)&gt;::type &gt;</td></tr>
-<tr class="memdesc:ad16d04b7d414caf729daa52a710b74ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using polymorphic behavior.  <br /></td></tr>
-<tr class="memitem:ad0286f72522d7804868bb551505a08e1" id="r_ad0286f72522d7804868bb551505a08e1"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </td></tr>
-<tr class="memitem:ad0286f72522d7804868bb551505a08e1 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad0286f72522d7804868bb551505a08e1">dispatchMsgPolymorphic</a> (TId &amp;&amp;id, TMsg &amp;msg, THandler &amp;handler) -&gt; details::MessageInterfaceDispatchRetType&lt; typename std::decay&lt; decltype(handler)&gt;::type &gt;</td></tr>
-<tr class="memdesc:ad0286f72522d7804868bb551505a08e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using polymorphic behavior.  <br /></td></tr>
-<tr class="memitem:ab7e57563068fbb504b49e5ad9835a692" id="r_ab7e57563068fbb504b49e5ad9835a692"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TMsg, typename THandler&gt; </td></tr>
-<tr class="memitem:ab7e57563068fbb504b49e5ad9835a692 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab7e57563068fbb504b49e5ad9835a692">dispatchMsgPolymorphic</a> (TMsg &amp;msg, THandler &amp;handler) -&gt; details::MessageInterfaceDispatchRetType&lt; typename std::decay&lt; decltype(handler)&gt;::type &gt;</td></tr>
-<tr class="memdesc:ab7e57563068fbb504b49e5ad9835a692"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using polymorphic behavior.  <br /></td></tr>
-<tr class="memitem:a31149d8672043acec9acc15cb8072af9" id="r_a31149d8672043acec9acc15cb8072af9"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </td></tr>
-<tr class="memitem:a31149d8672043acec9acc15cb8072af9 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a31149d8672043acec9acc15cb8072af9">dispatchMsgStaticBinSearch</a> (TId &amp;&amp;id, std::size_t index, TMsg &amp;msg, THandler &amp;handler) -&gt; details::MessageInterfaceDispatchRetType&lt; typename std::decay&lt; decltype(handler)&gt;::type &gt;</td></tr>
-<tr class="memdesc:a31149d8672043acec9acc15cb8072af9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using static binary search behavior.  <br /></td></tr>
-<tr class="memitem:aa770bd45a42589ce57a2263c48e89b48" id="r_aa770bd45a42589ce57a2263c48e89b48"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </td></tr>
-<tr class="memitem:aa770bd45a42589ce57a2263c48e89b48 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa770bd45a42589ce57a2263c48e89b48">dispatchMsgStaticBinSearch</a> (TId &amp;&amp;id, TMsg &amp;msg, THandler &amp;handler) -&gt; details::MessageInterfaceDispatchRetType&lt; typename std::decay&lt; decltype(handler)&gt;::type &gt;</td></tr>
-<tr class="memdesc:aa770bd45a42589ce57a2263c48e89b48"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using static binary search behavior.  <br /></td></tr>
-<tr class="memitem:ac3c95eaab170e35647ca537cd13f4d83" id="r_ac3c95eaab170e35647ca537cd13f4d83"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TMsg, typename THandler&gt; </td></tr>
-<tr class="memitem:ac3c95eaab170e35647ca537cd13f4d83 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac3c95eaab170e35647ca537cd13f4d83">dispatchMsgStaticBinSearch</a> (TMsg &amp;msg, THandler &amp;handler) -&gt; details::MessageInterfaceDispatchRetType&lt; typename std::decay&lt; decltype(handler)&gt;::type &gt;</td></tr>
-<tr class="memdesc:ac3c95eaab170e35647ca537cd13f4d83"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using static binary search behavior.  <br /></td></tr>
+<tr class="memitem:a2fa7c62a85098237d9832e1d19c3ebd8" id="r_a2fa7c62a85098237d9832e1d19c3ebd8"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </td></tr>
+<tr class="memitem:a2fa7c62a85098237d9832e1d19c3ebd8 template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2fa7c62a85098237d9832e1d19c3ebd8">dispatchMsgLinearSwitch</a> (TId &amp;&amp;id, std::size_t index, TMsg &amp;msg, THandler &amp;handler)</td></tr>
+<tr class="memdesc:a2fa7c62a85098237d9832e1d19c3ebd8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using linear switch behavior.  <br /></td></tr>
+<tr class="memitem:a27c68111973b9b2ae324ca38afbd5ec1" id="r_a27c68111973b9b2ae324ca38afbd5ec1"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </td></tr>
+<tr class="memitem:a27c68111973b9b2ae324ca38afbd5ec1 template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a27c68111973b9b2ae324ca38afbd5ec1">dispatchMsgLinearSwitch</a> (TId &amp;&amp;id, TMsg &amp;msg, THandler &amp;handler)</td></tr>
+<tr class="memdesc:a27c68111973b9b2ae324ca38afbd5ec1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using linear switch behavior.  <br /></td></tr>
+<tr class="memitem:ae0542d57baf39fbd5a28042b64ad063f" id="r_ae0542d57baf39fbd5a28042b64ad063f"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TMsg, typename THandler&gt; </td></tr>
+<tr class="memitem:ae0542d57baf39fbd5a28042b64ad063f template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae0542d57baf39fbd5a28042b64ad063f">dispatchMsgLinearSwitch</a> (TMsg &amp;msg, THandler &amp;handler)</td></tr>
+<tr class="memdesc:ae0542d57baf39fbd5a28042b64ad063f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using linear switch behavior.  <br /></td></tr>
+<tr class="memitem:a407940961493c70dc4b580c8091065fc" id="r_a407940961493c70dc4b580c8091065fc"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </td></tr>
+<tr class="memitem:a407940961493c70dc4b580c8091065fc template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a407940961493c70dc4b580c8091065fc">dispatchMsgPolymorphic</a> (TId &amp;&amp;id, std::size_t index, TMsg &amp;msg, THandler &amp;handler)</td></tr>
+<tr class="memdesc:a407940961493c70dc4b580c8091065fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using polymorphic behavior.  <br /></td></tr>
+<tr class="memitem:a61d0b5c308ae45b49225a00d78cc2495" id="r_a61d0b5c308ae45b49225a00d78cc2495"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </td></tr>
+<tr class="memitem:a61d0b5c308ae45b49225a00d78cc2495 template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a61d0b5c308ae45b49225a00d78cc2495">dispatchMsgPolymorphic</a> (TId &amp;&amp;id, TMsg &amp;msg, THandler &amp;handler)</td></tr>
+<tr class="memdesc:a61d0b5c308ae45b49225a00d78cc2495"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using polymorphic behavior.  <br /></td></tr>
+<tr class="memitem:ab1f71d016a36a376cbb70ffc73987c53" id="r_ab1f71d016a36a376cbb70ffc73987c53"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TMsg, typename THandler&gt; </td></tr>
+<tr class="memitem:ab1f71d016a36a376cbb70ffc73987c53 template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab1f71d016a36a376cbb70ffc73987c53">dispatchMsgPolymorphic</a> (TMsg &amp;msg, THandler &amp;handler)</td></tr>
+<tr class="memdesc:ab1f71d016a36a376cbb70ffc73987c53"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using polymorphic behavior.  <br /></td></tr>
+<tr class="memitem:ab604379d40cfc2b667b7b2a75dd72a50" id="r_ab604379d40cfc2b667b7b2a75dd72a50"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </td></tr>
+<tr class="memitem:ab604379d40cfc2b667b7b2a75dd72a50 template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab604379d40cfc2b667b7b2a75dd72a50">dispatchMsgStaticBinSearch</a> (TId &amp;&amp;id, std::size_t index, TMsg &amp;msg, THandler &amp;handler)</td></tr>
+<tr class="memdesc:ab604379d40cfc2b667b7b2a75dd72a50"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using static binary search behavior.  <br /></td></tr>
+<tr class="memitem:a1a2313f80a19ce747fa024efe93ac042" id="r_a1a2313f80a19ce747fa024efe93ac042"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </td></tr>
+<tr class="memitem:a1a2313f80a19ce747fa024efe93ac042 template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1a2313f80a19ce747fa024efe93ac042">dispatchMsgStaticBinSearch</a> (TId &amp;&amp;id, TMsg &amp;msg, THandler &amp;handler)</td></tr>
+<tr class="memdesc:a1a2313f80a19ce747fa024efe93ac042"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using static binary search behavior.  <br /></td></tr>
+<tr class="memitem:a1ed61bdfc41654990eccee81f3889676" id="r_a1ed61bdfc41654990eccee81f3889676"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TMsg, typename THandler&gt; </td></tr>
+<tr class="memitem:a1ed61bdfc41654990eccee81f3889676 template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1ed61bdfc41654990eccee81f3889676">dispatchMsgStaticBinSearch</a> (TMsg &amp;msg, THandler &amp;handler)</td></tr>
+<tr class="memdesc:a1ed61bdfc41654990eccee81f3889676"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message object into appropriate <b>handle()</b> function in the provided handler using static binary search behavior.  <br /></td></tr>
 <tr class="memitem:ab1de1104c31ee7b06c782dd84c9746e9" id="r_ab1de1104c31ee7b06c782dd84c9746e9"><td class="memTemplParams" colspan="2">template&lt;typename TAllMessages, typename TId, typename THandler&gt; </td></tr>
 <tr class="memitem:ab1de1104c31ee7b06c782dd84c9746e9 template"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab1de1104c31ee7b06c782dd84c9746e9">dispatchMsgType</a> (TId &amp;&amp;id, std::size_t index, THandler &amp;handler)</td></tr>
 <tr class="memdesc:ab1de1104c31ee7b06c782dd84c9746e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch message id into appropriate <b>handle()</b> function in the provided handler using either "polymorphic" or "static binary search" behavior.  <br /></td></tr>
@@ -255,16 +256,19 @@ Functions</h2></td></tr>
 <tr class="memitem:a503a7696e8a2d355614c52f5f01db177" id="r_a503a7696e8a2d355614c52f5f01db177"><td class="memTemplParams" colspan="2">template&lt;typename TFieldTo, typename TFieldFrom&gt; </td></tr>
 <tr class="memitem:a503a7696e8a2d355614c52f5f01db177 template"><td class="memItemLeft" align="right" valign="top">TFieldTo&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a503a7696e8a2d355614c52f5f01db177">field_cast</a> (const TFieldFrom &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
 <tr class="memdesc:a503a7696e8a2d355614c52f5f01db177"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cast between fields.  <br /></td></tr>
+<tr class="memitem:adcd03f8400ac0c1925350ad7224f2bf6" id="r_adcd03f8400ac0c1925350ad7224f2bf6"><td class="memTemplParams" colspan="2">template&lt;typename TFieldTo, typename TFieldFrom&gt; </td></tr>
+<tr class="memitem:adcd03f8400ac0c1925350ad7224f2bf6 template"><td class="memItemLeft" align="right" valign="top">TFieldTo&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adcd03f8400ac0c1925350ad7224f2bf6">fieldCast</a> (const TFieldFrom &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
+<tr class="memdesc:adcd03f8400ac0c1925350ad7224f2bf6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Same as <a class="el" href="#a503a7696e8a2d355614c52f5f01db177">comms::field_cast()</a>.  <br /></td></tr>
 <tr class="memitem:a3ed34619c9153ce1e4f5243e63825cb6" id="r_a3ed34619c9153ce1e4f5243e63825cb6"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
 <tr class="memitem:a3ed34619c9153ce1e4f5243e63825cb6 template"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3ed34619c9153ce1e4f5243e63825cb6">isMessage</a> ()</td></tr>
-<tr class="memdesc:a3ed34619c9153ce1e4f5243e63825cb6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time check of of whether the type is a message.  <br /></td></tr>
+<tr class="memdesc:a3ed34619c9153ce1e4f5243e63825cb6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time check of of whether the type is a message extending <a class="el" href="classcomms_1_1Message.html">comms::Message</a>.  <br /></td></tr>
 <tr class="memitem:ade869d4b71e53aca05174f25be60257d" id="r_ade869d4b71e53aca05174f25be60257d"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
 <tr class="memitem:ade869d4b71e53aca05174f25be60257d template"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ade869d4b71e53aca05174f25be60257d">isMessageBase</a> ()</td></tr>
 <tr class="memdesc:ade869d4b71e53aca05174f25be60257d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time check of of whether the type is a message extending <a class="el" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>.  <br /></td></tr>
-<tr class="memitem:a12c56afd77e6f55f227702d3757b218e" id="r_a12c56afd77e6f55f227702d3757b218e"><td class="memTemplParams" colspan="2"><a id="a12c56afd77e6f55f227702d3757b218e" name="a12c56afd77e6f55f227702d3757b218e"></a>
+<tr class="memitem:af25a730e67ac3fc73a59c9859db143d1" id="r_af25a730e67ac3fc73a59c9859db143d1"><td class="memTemplParams" colspan="2"><a id="af25a730e67ac3fc73a59c9859db143d1" name="af25a730e67ac3fc73a59c9859db143d1"></a>
 template&lt;typename T&gt; </td></tr>
-<tr class="memitem:a12c56afd77e6f55f227702d3757b218e template"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>isMsgDispatcher</b> ()</td></tr>
-<tr class="memdesc:a12c56afd77e6f55f227702d3757b218e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time check whether the provided class is a variant of <a class="el" href="classcomms_1_1MsgDispatcher.html">comms::MsgDispatcher</a>. <br /></td></tr>
+<tr class="memitem:af25a730e67ac3fc73a59c9859db143d1 template"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>isMsgDispatcher</b> ()</td></tr>
+<tr class="memdesc:af25a730e67ac3fc73a59c9859db143d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time check whether the provided class is a variant of <a class="el" href="classcomms_1_1MsgDispatcher.html">comms::MsgDispatcher</a>. <br /></td></tr>
 <tr class="memitem:a05ecd276ccd033225ecfdc4909f2d211" id="r_a05ecd276ccd033225ecfdc4909f2d211"><td class="memTemplParams" colspan="2">template&lt;typename TMessage1, typename TMessage2, typename... TOptions&gt; </td></tr>
 <tr class="memitem:a05ecd276ccd033225ecfdc4909f2d211 template"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcomms_1_1MessageBase.html#a05ecd276ccd033225ecfdc4909f2d211">operator!=</a> (const <a class="el" href="classcomms_1_1MessageBase.html">MessageBase</a>&lt; TMessage1, TOptions... &gt; &amp;msg1, const <a class="el" href="classcomms_1_1MessageBase.html">MessageBase</a>&lt; TMessage2, TOptions... &gt; &amp;msg2) noexcept</td></tr>
 <tr class="memdesc:a05ecd276ccd033225ecfdc4909f2d211"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classcomms_1_1Message.html" title="Main interface class for all the messages.">Message</a> object inequality comparison operator.  <br /></td></tr>
@@ -286,28 +290,28 @@ template&lt;typename T&gt; </td></tr>
 <tr class="memitem:a7088de229a0103c1de50a2a1deebad45" id="r_a7088de229a0103c1de50a2a1deebad45"><td class="memTemplParams" colspan="2">template&lt;typename TDispatcher, typename TBufIter, typename TFrame, typename TMsg, typename THandler, typename... TExtraValues&gt; </td></tr>
 <tr class="memitem:a7088de229a0103c1de50a2a1deebad45 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a0a259a03d68bce98b4a129fb34aaa2e1">comms::ErrorStatus</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7088de229a0103c1de50a2a1deebad45">processSingleWithDispatchViaDispatcher</a> (TBufIter &amp;bufIter, std::size_t len, TFrame &amp;&amp;<a class="el" href="namespacecomms_1_1frame.html">frame</a>, TMsg &amp;msg, THandler &amp;handler, TExtraValues... extraValues)</td></tr>
 <tr class="memdesc:a7088de229a0103c1de50a2a1deebad45"><td class="mdescLeft">&#160;</td><td class="mdescRight">Process input until first message is recognized, its object is created and dispatched to appropriate handling function, or missing data is reported.  <br /></td></tr>
-<tr class="memitem:a3fe9279fa541d5bd8d91368a65dc8e52" id="r_a3fe9279fa541d5bd8d91368a65dc8e52"><td class="memTemplParams" colspan="2">template&lt;typename TMessage, typename TIter&gt; </td></tr>
-<tr class="memitem:a3fe9279fa541d5bd8d91368a65dc8e52 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3fe9279fa541d5bd8d91368a65dc8e52">readIteratorFor</a> (TIter &amp;&amp;iter) -&gt; decltype(details::ReadIteratorHelper&lt;&gt;::template get&lt; TMessage &gt;(std::forward&lt; TIter &gt;(iter)))</td></tr>
-<tr class="memdesc:a3fe9279fa541d5bd8d91368a65dc8e52"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create and initialise iterator for message read.  <br /></td></tr>
-<tr class="memitem:a68d878e6b08584d5fb215f20ecae0681" id="r_a68d878e6b08584d5fb215f20ecae0681"><td class="memTemplParams" colspan="2">template&lt;typename TMessage, typename TIter&gt; </td></tr>
-<tr class="memitem:a68d878e6b08584d5fb215f20ecae0681 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a68d878e6b08584d5fb215f20ecae0681">readIteratorFor</a> (TMessage &amp;&amp;msg, TIter &amp;&amp;iter) -&gt; decltype(details::ReadIteratorHelper&lt;&gt;::template get&lt; typename std::decay&lt; decltype(msg)&gt;::type &gt;(std::forward&lt; TIter &gt;(iter)))</td></tr>
-<tr class="memdesc:a68d878e6b08584d5fb215f20ecae0681"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create and initialise iterator for message read.  <br /></td></tr>
-<tr class="memitem:aa1570eb8cd769bea17115377fb10f1c8" id="r_aa1570eb8cd769bea17115377fb10f1c8"><td class="memTemplParams" colspan="2"><a id="aa1570eb8cd769bea17115377fb10f1c8" name="aa1570eb8cd769bea17115377fb10f1c8"></a>
+<tr class="memitem:a741db232b6be7332a372a16acd5a3ff5" id="r_a741db232b6be7332a372a16acd5a3ff5"><td class="memTemplParams" colspan="2">template&lt;typename TMessage, typename TIter&gt; </td></tr>
+<tr class="memitem:a741db232b6be7332a372a16acd5a3ff5 template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a741db232b6be7332a372a16acd5a3ff5">readIteratorFor</a> (TIter &amp;&amp;iter)</td></tr>
+<tr class="memdesc:a741db232b6be7332a372a16acd5a3ff5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create and initialise iterator for message read.  <br /></td></tr>
+<tr class="memitem:a02b94726f48fb9bbfce0dcbdd437c54f" id="r_a02b94726f48fb9bbfce0dcbdd437c54f"><td class="memTemplParams" colspan="2">template&lt;typename TMessage, typename TIter&gt; </td></tr>
+<tr class="memitem:a02b94726f48fb9bbfce0dcbdd437c54f template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a02b94726f48fb9bbfce0dcbdd437c54f">readIteratorFor</a> (TMessage &amp;&amp;msg, TIter &amp;&amp;iter)</td></tr>
+<tr class="memdesc:a02b94726f48fb9bbfce0dcbdd437c54f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create and initialise iterator for message read.  <br /></td></tr>
+<tr class="memitem:ab0be20a6bc74dab27d76b23f0d7a251e" id="r_ab0be20a6bc74dab27d76b23f0d7a251e"><td class="memTemplParams" colspan="2"><a id="ab0be20a6bc74dab27d76b23f0d7a251e" name="ab0be20a6bc74dab27d76b23f0d7a251e"></a>
 template&lt;typename... TOptions&gt; </td></tr>
-<tr class="memitem:aa1570eb8cd769bea17115377fb10f1c8 template"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classcomms_1_1Message.html">Message</a>&lt; TOptions... &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>toMessage</b> (const <a class="el" href="classcomms_1_1Message.html">Message</a>&lt; TOptions... &gt; &amp;msg)</td></tr>
-<tr class="memdesc:aa1570eb8cd769bea17115377fb10f1c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the message object to <a class="el" href="classcomms_1_1Message.html" title="Main interface class for all the messages.">comms::Message</a> in order to have access to its internal types. <br /></td></tr>
-<tr class="memitem:ae8e6a06142a4a0684fa58bc780c9fb8a" id="r_ae8e6a06142a4a0684fa58bc780c9fb8a"><td class="memTemplParams" colspan="2"><a id="ae8e6a06142a4a0684fa58bc780c9fb8a" name="ae8e6a06142a4a0684fa58bc780c9fb8a"></a>
+<tr class="memitem:ab0be20a6bc74dab27d76b23f0d7a251e template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><b>toMessage</b> (const <a class="el" href="classcomms_1_1Message.html">Message</a>&lt; TOptions... &gt; &amp;msg) -&gt; decltype(msg)</td></tr>
+<tr class="memdesc:ab0be20a6bc74dab27d76b23f0d7a251e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the message object to <a class="el" href="classcomms_1_1Message.html">comms::Message</a> in order to have access to its internal types. <br /></td></tr>
+<tr class="memitem:afc97407dcdd6ad60418aabccb0741fe2" id="r_afc97407dcdd6ad60418aabccb0741fe2"><td class="memTemplParams" colspan="2"><a id="afc97407dcdd6ad60418aabccb0741fe2" name="afc97407dcdd6ad60418aabccb0741fe2"></a>
 template&lt;typename... TOptions&gt; </td></tr>
-<tr class="memitem:ae8e6a06142a4a0684fa58bc780c9fb8a template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classcomms_1_1Message.html">Message</a>&lt; TOptions... &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>toMessage</b> (<a class="el" href="classcomms_1_1Message.html">Message</a>&lt; TOptions... &gt; &amp;msg)</td></tr>
-<tr class="memdesc:ae8e6a06142a4a0684fa58bc780c9fb8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the message object to <a class="el" href="classcomms_1_1Message.html" title="Main interface class for all the messages.">comms::Message</a> in order to have access to its internal types. <br /></td></tr>
-<tr class="memitem:a8336a21f88cf2545a13bd805ceb22576" id="r_a8336a21f88cf2545a13bd805ceb22576"><td class="memTemplParams" colspan="2"><a id="a8336a21f88cf2545a13bd805ceb22576" name="a8336a21f88cf2545a13bd805ceb22576"></a>
+<tr class="memitem:afc97407dcdd6ad60418aabccb0741fe2 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><b>toMessage</b> (<a class="el" href="classcomms_1_1Message.html">Message</a>&lt; TOptions... &gt; &amp;msg) -&gt; decltype(msg)</td></tr>
+<tr class="memdesc:afc97407dcdd6ad60418aabccb0741fe2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the message object to <a class="el" href="classcomms_1_1Message.html">comms::Message</a> in order to have access to its internal types. <br /></td></tr>
+<tr class="memitem:af66c6f25dae41eaa1071b01096360ea0" id="r_af66c6f25dae41eaa1071b01096360ea0"><td class="memTemplParams" colspan="2"><a id="af66c6f25dae41eaa1071b01096360ea0" name="af66c6f25dae41eaa1071b01096360ea0"></a>
 template&lt;typename TMessage, typename... TOptions&gt; </td></tr>
-<tr class="memitem:a8336a21f88cf2545a13bd805ceb22576 template"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classcomms_1_1MessageBase.html">MessageBase</a>&lt; TMessage, TOptions... &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>toMessageBase</b> (const <a class="el" href="classcomms_1_1MessageBase.html">MessageBase</a>&lt; TMessage, TOptions... &gt; &amp;msg)</td></tr>
-<tr class="memdesc:a8336a21f88cf2545a13bd805ceb22576"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the message object to <a class="el" href="classcomms_1_1MessageBase.html" title="Base class for all the custom protocol messages.">comms::MessageBase</a> in order to have access to its internal types. <br /></td></tr>
-<tr class="memitem:a338ec4710b2857c6405b293abd4a6b73" id="r_a338ec4710b2857c6405b293abd4a6b73"><td class="memTemplParams" colspan="2"><a id="a338ec4710b2857c6405b293abd4a6b73" name="a338ec4710b2857c6405b293abd4a6b73"></a>
+<tr class="memitem:af66c6f25dae41eaa1071b01096360ea0 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><b>toMessageBase</b> (const <a class="el" href="classcomms_1_1MessageBase.html">MessageBase</a>&lt; TMessage, TOptions... &gt; &amp;msg) -&gt; decltype(msg)</td></tr>
+<tr class="memdesc:af66c6f25dae41eaa1071b01096360ea0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the message object to <a class="el" href="classcomms_1_1MessageBase.html" title="Base class for all the custom protocol messages.">comms::MessageBase</a> in order to have access to its internal types. <br /></td></tr>
+<tr class="memitem:aea1e8370f399f62e69bfd5642ff99374" id="r_aea1e8370f399f62e69bfd5642ff99374"><td class="memTemplParams" colspan="2"><a id="aea1e8370f399f62e69bfd5642ff99374" name="aea1e8370f399f62e69bfd5642ff99374"></a>
 template&lt;typename TMessage, typename... TOptions&gt; </td></tr>
-<tr class="memitem:a338ec4710b2857c6405b293abd4a6b73 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classcomms_1_1MessageBase.html">MessageBase</a>&lt; TMessage, TOptions... &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>toMessageBase</b> (<a class="el" href="classcomms_1_1MessageBase.html">MessageBase</a>&lt; TMessage, TOptions... &gt; &amp;msg)</td></tr>
-<tr class="memdesc:a338ec4710b2857c6405b293abd4a6b73"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the message object to <a class="el" href="classcomms_1_1MessageBase.html" title="Base class for all the custom protocol messages.">comms::MessageBase</a> in order to have access to its internal types. <br /></td></tr>
+<tr class="memitem:aea1e8370f399f62e69bfd5642ff99374 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><b>toMessageBase</b> (<a class="el" href="classcomms_1_1MessageBase.html">MessageBase</a>&lt; TMessage, TOptions... &gt; &amp;msg) -&gt; decltype(msg)</td></tr>
+<tr class="memdesc:aea1e8370f399f62e69bfd5642ff99374"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the message object to <a class="el" href="classcomms_1_1MessageBase.html" title="Base class for all the custom protocol messages.">comms::MessageBase</a> in order to have access to its internal types. <br /></td></tr>
 <tr class="memitem:a124576497d233cf87eb7432190e6c9fe" id="r_a124576497d233cf87eb7432190e6c9fe"><td class="memItemLeft" align="right" valign="top"><a id="a124576497d233cf87eb7432190e6c9fe" name="a124576497d233cf87eb7432190e6c9fe"></a>
 constexpr unsigned&#160;</td><td class="memItemRight" valign="bottom"><b>version</b> ()</td></tr>
 <tr class="memdesc:a124576497d233cf87eb7432190e6c9fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Version of the COMMS library as single numeric value. <br /></td></tr>
@@ -323,12 +327,12 @@ constexpr unsigned&#160;</td><td class="memItemRight" valign="bottom"><b>version
 <tr class="memitem:a674340e07c24316d07df6a3a19e8f9de" id="r_a674340e07c24316d07df6a3a19e8f9de"><td class="memItemLeft" align="right" valign="top"><a id="a674340e07c24316d07df6a3a19e8f9de" name="a674340e07c24316d07df6a3a19e8f9de"></a>
 constexpr unsigned&#160;</td><td class="memItemRight" valign="bottom"><b>versionPatch</b> ()</td></tr>
 <tr class="memdesc:a674340e07c24316d07df6a3a19e8f9de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Patch level of the library. <br /></td></tr>
-<tr class="memitem:abc9bde48100a84b880ef17d4ad02076b" id="r_abc9bde48100a84b880ef17d4ad02076b"><td class="memTemplParams" colspan="2">template&lt;typename TMessage, typename TIter&gt; </td></tr>
-<tr class="memitem:abc9bde48100a84b880ef17d4ad02076b template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc9bde48100a84b880ef17d4ad02076b">writeIteratorFor</a> (TIter &amp;&amp;iter) -&gt; decltype(details::WriteIteratorHelper&lt;&gt;::template get&lt; TMessage &gt;(std::forward&lt; TIter &gt;(iter)))</td></tr>
-<tr class="memdesc:abc9bde48100a84b880ef17d4ad02076b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create and initialise iterator for message write.  <br /></td></tr>
-<tr class="memitem:a3983c2d4181f7c74d2cab5a3d1405db3" id="r_a3983c2d4181f7c74d2cab5a3d1405db3"><td class="memTemplParams" colspan="2">template&lt;typename TMessage, typename TIter&gt; </td></tr>
-<tr class="memitem:a3983c2d4181f7c74d2cab5a3d1405db3 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3983c2d4181f7c74d2cab5a3d1405db3">writeIteratorFor</a> (TMessage &amp;&amp;msg, TIter &amp;&amp;iter) -&gt; decltype(details::WriteIteratorHelper&lt;&gt;::template get&lt; typename std::decay&lt; decltype(msg)&gt;::type &gt;(std::forward&lt; TIter &gt;(iter)))</td></tr>
-<tr class="memdesc:a3983c2d4181f7c74d2cab5a3d1405db3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create and initialise iterator for message write.  <br /></td></tr>
+<tr class="memitem:a4279e930be6859c51af9d8fcdb6a85fb" id="r_a4279e930be6859c51af9d8fcdb6a85fb"><td class="memTemplParams" colspan="2">template&lt;typename TMessage, typename TIter&gt; </td></tr>
+<tr class="memitem:a4279e930be6859c51af9d8fcdb6a85fb template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4279e930be6859c51af9d8fcdb6a85fb">writeIteratorFor</a> (TIter &amp;&amp;iter)</td></tr>
+<tr class="memdesc:a4279e930be6859c51af9d8fcdb6a85fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create and initialise iterator for message write.  <br /></td></tr>
+<tr class="memitem:a415f467b86c63ae913d25f81d7b13170" id="r_a415f467b86c63ae913d25f81d7b13170"><td class="memTemplParams" colspan="2">template&lt;typename TMessage, typename TIter&gt; </td></tr>
+<tr class="memitem:a415f467b86c63ae913d25f81d7b13170 template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a415f467b86c63ae913d25f81d7b13170">writeIteratorFor</a> (TMessage &amp;&amp;msg, TIter &amp;&amp;iter)</td></tr>
+<tr class="memdesc:a415f467b86c63ae913d25f81d7b13170"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create and initialise iterator for message write.  <br /></td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
 <a id="a1cfd152d9862f1f8921f9653ee8aa3af" name="a1cfd152d9862f1f8921f9653ee8aa3af"></a>
@@ -352,7 +356,7 @@ template&lt;typename TFieldBase, typename TExtraOpts = comms::option::app::Empty
 <div class="line">            TExtraOpts</div>
 <div class="line">        &gt;</div>
 <div class="line">    &gt;</div>
-<div class="ttc" id="aclasscomms_1_1field_1_1ArrayList_html"><div class="ttname"><a href="classcomms_1_1field_1_1ArrayList.html">comms::field::ArrayList</a></div><div class="ttdoc">Field that represents a sequential collection of fields.</div><div class="ttdef"><b>Definition</b> ArrayList.h:200</div></div>
+<div class="ttc" id="aclasscomms_1_1field_1_1ArrayList_html"><div class="ttname"><a href="classcomms_1_1field_1_1ArrayList.html">comms::field::ArrayList</a></div><div class="ttdoc">Field that represents a sequential collection of fields.</div><div class="ttdef"><b>Definition</b> ArrayList.h:201</div></div>
 </div><!-- fragment -->
 <p>Definition of fields for <a class="el" href="classcomms_1_1GenericMessage.html">comms::GenericMessage</a> message. </p>
 <p>Defined as single variable length raw bytes sequence (<a class="el" href="classcomms_1_1field_1_1ArrayList.html">comms::field::ArrayList</a>). </p><dl class="tparams"><dt>Template Parameters</dt><dd>
@@ -388,7 +392,7 @@ template&lt;typename TMsg, typename TDefaultType = std::intmax_t&gt; </div>
 <div class="line">    &gt;</div>
 </div><!-- fragment -->
 <p>Get type of message ID used by interface class. </p>
-<p>In case common interface class defines its message ID type (using <a class="el" href="namespacecomms_1_1option.html#aa162e37facf2de7f82c610670e69ce82">comms::option::MsgIdType</a> option) the latter is returned, otherwise the default type (<b>TDefaultType</b>) is reported. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
+<p>In case common interface class defines its message ID type (using <a class="el" href="structcomms_1_1option_1_1def_1_1MsgIdType.html">comms::option::def::MsgIdType</a> option) the latter is returned, otherwise the default type (<b>TDefaultType</b>) is reported. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">TMsg</td><td><a class="el" href="classcomms_1_1Message.html" title="Main interface class for all the messages.">Message</a> interface class (extended or typedef-ed <a class="el" href="classcomms_1_1Message.html">comms::Message</a>) </td></tr>
     <tr><td class="paramname">TDefaultType</td><td>Default type to return in case message interface class doesn't define its ID type </td></tr>
@@ -478,8 +482,8 @@ template&lt;typename TMsg, typename TDefaultType = std::intmax_t&gt; </div>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
-<a id="a88978ddb256ee94184732032dc95241a" name="a88978ddb256ee94184732032dc95241a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a88978ddb256ee94184732032dc95241a">&#9670;&#160;</a></span>cast_assign()</h2>
+<a id="ac57d424d0f1ac1413b548d57cce9b5f1" name="ac57d424d0f1ac1413b548d57cce9b5f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac57d424d0f1ac1413b548d57cce9b5f1">&#9670;&#160;</a></span>cast_assign()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -487,7 +491,7 @@ template&lt;typename TMsg, typename TDefaultType = std::intmax_t&gt; </div>
 template&lt;typename T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">details::ValueAssignWrapper&lt; T &gt; comms::cast_assign </td>
+          <td class="memname">decltype(auto) comms::cast_assign </td>
           <td>(</td>
           <td class="paramtype">T &amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
           <td></td>
@@ -497,15 +501,37 @@ template&lt;typename T&gt; </div>
 
 <p>Helper function to assign value with static_cast to appropriate type. </p>
 <p>Can be used to assign any value, including value of a field. </p><div class="fragment"><div class="line"><span class="keyword">auto</span> someValue = ...;</div>
-<div class="line"><a class="code hl_function" href="#a88978ddb256ee94184732032dc95241a">comms::cast_assign</a>(<a class="code hl_namespace" href="namespacecomms_1_1field.html">field</a>.value()) = someValue; <span class="comment">// Sets field&#39;s value with appropriate static_cast.</span></div>
+<div class="line"><a class="code hl_function" href="#ac57d424d0f1ac1413b548d57cce9b5f1">comms::cast_assign</a>(<a class="code hl_namespace" href="namespacecomms_1_1field.html">field</a>.value()) = someValue; <span class="comment">// Sets field&#39;s value with appropriate static_cast.</span></div>
 <div class="ttc" id="anamespacecomms_1_1field_html"><div class="ttname"><a href="namespacecomms_1_1field.html">comms::field</a></div><div class="ttdoc">Namespace that contains definitions of all message fields.</div></div>
-<div class="ttc" id="anamespacecomms_html_a88978ddb256ee94184732032dc95241a"><div class="ttname"><a href="#a88978ddb256ee94184732032dc95241a">comms::cast_assign</a></div><div class="ttdeci">details::ValueAssignWrapper&lt; T &gt; cast_assign(T &amp;value)</div><div class="ttdoc">Helper function to assign value with static_cast to appropriate type.</div><div class="ttdef"><b>Definition</b> cast.h:30</div></div>
+<div class="ttc" id="anamespacecomms_html_ac57d424d0f1ac1413b548d57cce9b5f1"><div class="ttname"><a href="#ac57d424d0f1ac1413b548d57cce9b5f1">comms::cast_assign</a></div><div class="ttdeci">decltype(auto) cast_assign(T &amp;value)</div><div class="ttdoc">Helper function to assign value with static_cast to appropriate type.</div><div class="ttdef"><b>Definition</b> cast.h:30</div></div>
 </div><!-- fragment --> <dl class="section note"><dt>Note</dt><dd>Defined in "comms/cast.h" headerfile </dd></dl>
 
 </div>
 </div>
-<a id="a157c91f0dbf389c13f01975886124916" name="a157c91f0dbf389c13f01975886124916"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a157c91f0dbf389c13f01975886124916">&#9670;&#160;</a></span>dispatchMsg() <span class="overload">[1/3]</span></h2>
+<a id="a47402fa81a4145faff1f6d93dd4ec05f" name="a47402fa81a4145faff1f6d93dd4ec05f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a47402fa81a4145faff1f6d93dd4ec05f">&#9670;&#160;</a></span>castAssign()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">decltype(auto) comms::castAssign </td>
+          <td>(</td>
+          <td class="paramtype">T &amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Same as <a class="el" href="#ac57d424d0f1ac1413b548d57cce9b5f1">comms::cast_assign()</a>. </p>
+<dl class="section note"><dt>Note</dt><dd>Defined in "comms/cast.h" headerfile </dd></dl>
+
+</div>
+</div>
+<a id="a0101567e175913b4e88945dbbc1dc179" name="a0101567e175913b4e88945dbbc1dc179"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0101567e175913b4e88945dbbc1dc179">&#9670;&#160;</a></span>dispatchMsg() <span class="overload">[1/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -513,7 +539,7 @@ template&lt;typename T&gt; </div>
 template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">auto comms::dispatchMsg </td>
+          <td class="memname">decltype(auto) comms::dispatchMsg </td>
           <td>(</td>
           <td class="paramtype">TId &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
         </tr>
@@ -530,7 +556,7 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)-&gt;details::MessageInterfaceDispatchRetType&lt; typenamestd::decay&lt; decltype(handler)&gt;::type &gt;</td>
+          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -561,8 +587,8 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
 
 </div>
 </div>
-<a id="a2452362a2fe3788e868e4f40e54cf102" name="a2452362a2fe3788e868e4f40e54cf102"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2452362a2fe3788e868e4f40e54cf102">&#9670;&#160;</a></span>dispatchMsg() <span class="overload">[2/3]</span></h2>
+<a id="a9a7db2c7b01df33141e9ec4b0e514242" name="a9a7db2c7b01df33141e9ec4b0e514242"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9a7db2c7b01df33141e9ec4b0e514242">&#9670;&#160;</a></span>dispatchMsg() <span class="overload">[2/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -570,7 +596,7 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
 template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">auto comms::dispatchMsg </td>
+          <td class="memname">decltype(auto) comms::dispatchMsg </td>
           <td>(</td>
           <td class="paramtype">TId &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
         </tr>
@@ -582,7 +608,7 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)-&gt;details::MessageInterfaceDispatchRetType&lt; typenamestd::decay&lt; decltype(handler)&gt;::type &gt;</td>
+          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -612,8 +638,8 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
 
 </div>
 </div>
-<a id="afa1fdd50cb9a0cc15c108dfba57a23a4" name="afa1fdd50cb9a0cc15c108dfba57a23a4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afa1fdd50cb9a0cc15c108dfba57a23a4">&#9670;&#160;</a></span>dispatchMsg() <span class="overload">[3/3]</span></h2>
+<a id="acf820f5858f1182372c493f2298969d8" name="acf820f5858f1182372c493f2298969d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf820f5858f1182372c493f2298969d8">&#9670;&#160;</a></span>dispatchMsg() <span class="overload">[3/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -621,14 +647,14 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
 template&lt;typename TAllMessages, typename TMsg, typename THandler&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">auto comms::dispatchMsg </td>
+          <td class="memname">decltype(auto) comms::dispatchMsg </td>
           <td>(</td>
           <td class="paramtype">TMsg &amp;</td>          <td class="paramname"><span class="paramname"><em>msg</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)-&gt;details::MessageInterfaceDispatchRetType&lt; typenamestd::decay&lt; decltype(handler)&gt;::type &gt;</td>
+          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -682,7 +708,7 @@ template&lt;typename TMsg, typename THandler&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Compile time check whether the message object can use its own polymorphic <b>dispatch()</b> (see <a class="el" href="page_use_prot.html#page_use_prot_interface_handle">Polymorphic Dispatch Message for Handling</a>) when <a class="el" href="#a2452362a2fe3788e868e4f40e54cf102">dispatchMsg()</a> is invoked. </p>
+<p>Compile time check whether the message object can use its own polymorphic <b>dispatch()</b> (see <a class="el" href="page_use_prot.html#page_use_prot_interface_handle">Polymorphic Dispatch Message for Handling</a>) when <a class="el" href="#a9a7db2c7b01df33141e9ec4b0e514242">dispatchMsg()</a> is invoked. </p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">TMsg</td><td>Type of the message interface. </td></tr>
@@ -762,7 +788,7 @@ template&lt;typename TAllMessages, typename TMsg, typename THandler&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Compile time check whether the <a class="el" href="#a2452362a2fe3788e868e4f40e54cf102">dispatchMsg()</a> will use "polymorphic" (including "direct") dispatch for provided tuple of messages and handler. </p>
+<p>Compile time check whether the <a class="el" href="#a9a7db2c7b01df33141e9ec4b0e514242">dispatchMsg()</a> will use "polymorphic" (including "direct") dispatch for provided tuple of messages and handler. </p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">TAllMessages</td><td><b>std::tuple</b> of supported message classes, sorted in ascending order by their numeric IDs. </td></tr>
@@ -845,7 +871,7 @@ template&lt;typename TAllMessages, typename TMsg, typename THandler&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Compile time check whether the <a class="el" href="#a2452362a2fe3788e868e4f40e54cf102">dispatchMsg()</a> will use "static binary search" dispatch for provided tuple of messages and handler. </p>
+<p>Compile time check whether the <a class="el" href="#a9a7db2c7b01df33141e9ec4b0e514242">dispatchMsg()</a> will use "static binary search" dispatch for provided tuple of messages and handler. </p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">TAllMessages</td><td><b>std::tuple</b> of supported message classes, sorted in ascending order by their numeric IDs. </td></tr>
@@ -903,8 +929,8 @@ Defined in <a class="el" href="dispatch_8h.html" title="Contains extra logic to 
 
 </div>
 </div>
-<a id="a3f596641d4143e5fae65c5eea8f9a828" name="a3f596641d4143e5fae65c5eea8f9a828"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3f596641d4143e5fae65c5eea8f9a828">&#9670;&#160;</a></span>dispatchMsgLinearSwitch() <span class="overload">[1/3]</span></h2>
+<a id="a2fa7c62a85098237d9832e1d19c3ebd8" name="a2fa7c62a85098237d9832e1d19c3ebd8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2fa7c62a85098237d9832e1d19c3ebd8">&#9670;&#160;</a></span>dispatchMsgLinearSwitch() <span class="overload">[1/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -912,7 +938,7 @@ Defined in <a class="el" href="dispatch_8h.html" title="Contains extra logic to 
 template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">auto comms::dispatchMsgLinearSwitch </td>
+          <td class="memname">decltype(auto) comms::dispatchMsgLinearSwitch </td>
           <td>(</td>
           <td class="paramtype">TId &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
         </tr>
@@ -929,7 +955,7 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)-&gt;details::MessageInterfaceDispatchRetType&lt; typenamestd::decay&lt; decltype(handler)&gt;::type &gt;</td>
+          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -955,8 +981,8 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
 
 </div>
 </div>
-<a id="ad73708f2fe7ad6c62b9294106dd44fe5" name="ad73708f2fe7ad6c62b9294106dd44fe5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad73708f2fe7ad6c62b9294106dd44fe5">&#9670;&#160;</a></span>dispatchMsgLinearSwitch() <span class="overload">[2/3]</span></h2>
+<a id="a27c68111973b9b2ae324ca38afbd5ec1" name="a27c68111973b9b2ae324ca38afbd5ec1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a27c68111973b9b2ae324ca38afbd5ec1">&#9670;&#160;</a></span>dispatchMsgLinearSwitch() <span class="overload">[2/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -964,7 +990,7 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
 template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">auto comms::dispatchMsgLinearSwitch </td>
+          <td class="memname">decltype(auto) comms::dispatchMsgLinearSwitch </td>
           <td>(</td>
           <td class="paramtype">TId &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
         </tr>
@@ -976,7 +1002,7 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)-&gt;details::MessageInterfaceDispatchRetType&lt; typenamestd::decay&lt; decltype(handler)&gt;::type &gt;</td>
+          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1001,8 +1027,8 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
 
 </div>
 </div>
-<a id="af13cfefc96018a937a529e4e951033cb" name="af13cfefc96018a937a529e4e951033cb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af13cfefc96018a937a529e4e951033cb">&#9670;&#160;</a></span>dispatchMsgLinearSwitch() <span class="overload">[3/3]</span></h2>
+<a id="ae0542d57baf39fbd5a28042b64ad063f" name="ae0542d57baf39fbd5a28042b64ad063f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae0542d57baf39fbd5a28042b64ad063f">&#9670;&#160;</a></span>dispatchMsgLinearSwitch() <span class="overload">[3/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1010,14 +1036,14 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
 template&lt;typename TAllMessages, typename TMsg, typename THandler&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">auto comms::dispatchMsgLinearSwitch </td>
+          <td class="memname">decltype(auto) comms::dispatchMsgLinearSwitch </td>
           <td>(</td>
           <td class="paramtype">TMsg &amp;</td>          <td class="paramname"><span class="paramname"><em>msg</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)-&gt;details::MessageInterfaceDispatchRetType&lt; typenamestd::decay&lt; decltype(handler)&gt;::type &gt;</td>
+          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1041,8 +1067,8 @@ template&lt;typename TAllMessages, typename TMsg, typename THandler&gt; </div>
 
 </div>
 </div>
-<a id="ad16d04b7d414caf729daa52a710b74ed" name="ad16d04b7d414caf729daa52a710b74ed"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad16d04b7d414caf729daa52a710b74ed">&#9670;&#160;</a></span>dispatchMsgPolymorphic() <span class="overload">[1/3]</span></h2>
+<a id="a407940961493c70dc4b580c8091065fc" name="a407940961493c70dc4b580c8091065fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a407940961493c70dc4b580c8091065fc">&#9670;&#160;</a></span>dispatchMsgPolymorphic() <span class="overload">[1/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1050,7 +1076,7 @@ template&lt;typename TAllMessages, typename TMsg, typename THandler&gt; </div>
 template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">auto comms::dispatchMsgPolymorphic </td>
+          <td class="memname">decltype(auto) comms::dispatchMsgPolymorphic </td>
           <td>(</td>
           <td class="paramtype">TId &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
         </tr>
@@ -1067,7 +1093,7 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)-&gt;details::MessageInterfaceDispatchRetType&lt; typenamestd::decay&lt; decltype(handler)&gt;::type &gt;</td>
+          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1093,8 +1119,8 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
 
 </div>
 </div>
-<a id="ad0286f72522d7804868bb551505a08e1" name="ad0286f72522d7804868bb551505a08e1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad0286f72522d7804868bb551505a08e1">&#9670;&#160;</a></span>dispatchMsgPolymorphic() <span class="overload">[2/3]</span></h2>
+<a id="a61d0b5c308ae45b49225a00d78cc2495" name="a61d0b5c308ae45b49225a00d78cc2495"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a61d0b5c308ae45b49225a00d78cc2495">&#9670;&#160;</a></span>dispatchMsgPolymorphic() <span class="overload">[2/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1102,7 +1128,7 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
 template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">auto comms::dispatchMsgPolymorphic </td>
+          <td class="memname">decltype(auto) comms::dispatchMsgPolymorphic </td>
           <td>(</td>
           <td class="paramtype">TId &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
         </tr>
@@ -1114,7 +1140,7 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)-&gt;details::MessageInterfaceDispatchRetType&lt; typenamestd::decay&lt; decltype(handler)&gt;::type &gt;</td>
+          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1139,8 +1165,8 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
 
 </div>
 </div>
-<a id="ab7e57563068fbb504b49e5ad9835a692" name="ab7e57563068fbb504b49e5ad9835a692"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab7e57563068fbb504b49e5ad9835a692">&#9670;&#160;</a></span>dispatchMsgPolymorphic() <span class="overload">[3/3]</span></h2>
+<a id="ab1f71d016a36a376cbb70ffc73987c53" name="ab1f71d016a36a376cbb70ffc73987c53"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab1f71d016a36a376cbb70ffc73987c53">&#9670;&#160;</a></span>dispatchMsgPolymorphic() <span class="overload">[3/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1148,14 +1174,14 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
 template&lt;typename TAllMessages, typename TMsg, typename THandler&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">auto comms::dispatchMsgPolymorphic </td>
+          <td class="memname">decltype(auto) comms::dispatchMsgPolymorphic </td>
           <td>(</td>
           <td class="paramtype">TMsg &amp;</td>          <td class="paramname"><span class="paramname"><em>msg</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)-&gt;details::MessageInterfaceDispatchRetType&lt; typenamestd::decay&lt; decltype(handler)&gt;::type &gt;</td>
+          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1179,8 +1205,8 @@ template&lt;typename TAllMessages, typename TMsg, typename THandler&gt; </div>
 
 </div>
 </div>
-<a id="a31149d8672043acec9acc15cb8072af9" name="a31149d8672043acec9acc15cb8072af9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a31149d8672043acec9acc15cb8072af9">&#9670;&#160;</a></span>dispatchMsgStaticBinSearch() <span class="overload">[1/3]</span></h2>
+<a id="ab604379d40cfc2b667b7b2a75dd72a50" name="ab604379d40cfc2b667b7b2a75dd72a50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab604379d40cfc2b667b7b2a75dd72a50">&#9670;&#160;</a></span>dispatchMsgStaticBinSearch() <span class="overload">[1/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1188,7 +1214,7 @@ template&lt;typename TAllMessages, typename TMsg, typename THandler&gt; </div>
 template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">auto comms::dispatchMsgStaticBinSearch </td>
+          <td class="memname">decltype(auto) comms::dispatchMsgStaticBinSearch </td>
           <td>(</td>
           <td class="paramtype">TId &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
         </tr>
@@ -1205,7 +1231,7 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)-&gt;details::MessageInterfaceDispatchRetType&lt; typenamestd::decay&lt; decltype(handler)&gt;::type &gt;</td>
+          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1231,8 +1257,8 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
 
 </div>
 </div>
-<a id="aa770bd45a42589ce57a2263c48e89b48" name="aa770bd45a42589ce57a2263c48e89b48"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa770bd45a42589ce57a2263c48e89b48">&#9670;&#160;</a></span>dispatchMsgStaticBinSearch() <span class="overload">[2/3]</span></h2>
+<a id="a1a2313f80a19ce747fa024efe93ac042" name="a1a2313f80a19ce747fa024efe93ac042"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a2313f80a19ce747fa024efe93ac042">&#9670;&#160;</a></span>dispatchMsgStaticBinSearch() <span class="overload">[2/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1240,7 +1266,7 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
 template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandler&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">auto comms::dispatchMsgStaticBinSearch </td>
+          <td class="memname">decltype(auto) comms::dispatchMsgStaticBinSearch </td>
           <td>(</td>
           <td class="paramtype">TId &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
         </tr>
@@ -1252,7 +1278,7 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)-&gt;details::MessageInterfaceDispatchRetType&lt; typenamestd::decay&lt; decltype(handler)&gt;::type &gt;</td>
+          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1277,8 +1303,8 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
 
 </div>
 </div>
-<a id="ac3c95eaab170e35647ca537cd13f4d83" name="ac3c95eaab170e35647ca537cd13f4d83"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac3c95eaab170e35647ca537cd13f4d83">&#9670;&#160;</a></span>dispatchMsgStaticBinSearch() <span class="overload">[3/3]</span></h2>
+<a id="a1ed61bdfc41654990eccee81f3889676" name="a1ed61bdfc41654990eccee81f3889676"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ed61bdfc41654990eccee81f3889676">&#9670;&#160;</a></span>dispatchMsgStaticBinSearch() <span class="overload">[3/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1286,14 +1312,14 @@ template&lt;typename TAllMessages, typename TId, typename TMsg, typename THandle
 template&lt;typename TAllMessages, typename TMsg, typename THandler&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">auto comms::dispatchMsgStaticBinSearch </td>
+          <td class="memname">decltype(auto) comms::dispatchMsgStaticBinSearch </td>
           <td>(</td>
           <td class="paramtype">TMsg &amp;</td>          <td class="paramname"><span class="paramname"><em>msg</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)-&gt;details::MessageInterfaceDispatchRetType&lt; typenamestd::decay&lt; decltype(handler)&gt;::type &gt;</td>
+          <td class="paramtype">THandler &amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1792,7 +1818,7 @@ template&lt;typename TFieldTo, typename TFieldFrom&gt; </div>
 
 <p>Cast between fields. </p>
 <p>Sometimes the protocol may treat some specific field differently based on indication bit in some other field. This function can be used to cast one field to another type. </p><div class="fragment"><div class="line">SomeFieldType someField = <a class="code hl_function" href="#a503a7696e8a2d355614c52f5f01db177">comms::field_cast&lt;SomeFieldType&gt;</a>(someOtherField);</div>
-<div class="ttc" id="anamespacecomms_html_a503a7696e8a2d355614c52f5f01db177"><div class="ttname"><a href="#a503a7696e8a2d355614c52f5f01db177">comms::field_cast</a></div><div class="ttdeci">TFieldTo field_cast(const TFieldFrom &amp;field)</div><div class="ttdoc">Cast between fields.</div><div class="ttdef"><b>Definition</b> cast.h:54</div></div>
+<div class="ttc" id="anamespacecomms_html_a503a7696e8a2d355614c52f5f01db177"><div class="ttname"><a href="#a503a7696e8a2d355614c52f5f01db177">comms::field_cast</a></div><div class="ttdeci">TFieldTo field_cast(const TFieldFrom &amp;field)</div><div class="ttdoc">Cast between fields.</div><div class="ttdef"><b>Definition</b> cast.h:62</div></div>
 </div><!-- fragment --><p> The function will perform some compile time analysis and will do a simple static_cast between the contained values if they are convertible. Otherwise the write + read operations will be performed, i.e. the source field will be written into a temporary buffer, and the target field will perform a read operation from that buffer. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">TFieldTo</td><td>Type to cast to. </td></tr>
@@ -1807,6 +1833,28 @@ template&lt;typename TFieldTo, typename TFieldFrom&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><a class="el" href="classcomms_1_1Field.html" title="Base class to all the field classes.">Field</a> of the new type with internal value equivalent to one of the original field. </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>Defined in "comms/cast.h" headerfile </dd></dl>
+
+</div>
+</div>
+<a id="adcd03f8400ac0c1925350ad7224f2bf6" name="adcd03f8400ac0c1925350ad7224f2bf6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adcd03f8400ac0c1925350ad7224f2bf6">&#9670;&#160;</a></span>fieldCast()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename TFieldTo, typename TFieldFrom&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">TFieldTo comms::fieldCast </td>
+          <td>(</td>
+          <td class="paramtype">const TFieldFrom &amp;</td>          <td class="paramname"><span class="paramname"><em>field</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Same as <a class="el" href="#a503a7696e8a2d355614c52f5f01db177">comms::field_cast()</a>. </p>
 <dl class="section note"><dt>Note</dt><dd>Defined in "comms/cast.h" headerfile </dd></dl>
 
 </div>
@@ -1836,8 +1884,8 @@ template&lt;typename T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Compile time check of of whether the type is a message. </p>
-<p>Checks existence of <b>InterfaceOptions</b> inner type. </p>
+<p>Compile time check of of whether the type is a message extending <a class="el" href="classcomms_1_1Message.html">comms::Message</a>. </p>
+<p>Checks existence of <a class="el" href="classcomms_1_1Message.html#a666cf5c4acf17424d67be09c13212c25">InterfaceOptions</a> inner type. </p>
 
 </div>
 </div>
@@ -1867,7 +1915,7 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p>Compile time check of of whether the type is a message extending <a class="el" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>. </p>
-<p>Checks existence of <b>ImplOptions</b> inner type. </p>
+<p>Checks existence of <a class="el" href="classcomms_1_1MessageBase.html#a4212803732b5ff9a4e60a782e09adfc7">ImplOptions</a> inner type. </p>
 
 </div>
 </div>
@@ -1908,14 +1956,14 @@ template&lt;typename TBufIter, typename TFrame, typename THandler, typename... T
     <tr><td class="paramdir">[in,out]</td><td class="paramname">bufIter</td><td>Iterator to input buffer. Passed by value and is <b>NOT</b> updated when buffer is iterated over (unlike <a class="el" href="#a4df361b68b43438d84c63c70f5fce161">comms::processSingle()</a>, <a class="el" href="#a6192c4f27a8a642677487c3fd9c56768">comms::processSingleWithDispatch()</a>, <a class="el" href="#a7088de229a0103c1de50a2a1deebad45">comms::processSingleWithDispatchViaDispatcher()</a>). </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">len</td><td>Number of remaining bytes in input buffer. </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">frame</td><td>Protocol framek (see <a class="el" href="page_use_prot.html#page_use_prot_transport">Transport Framing</a>) that is used to process the raw input. </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">handler</td><td>Handler to handle message object when dispatched. The dispatch is performed using <a class="el" href="#a2452362a2fe3788e868e4f40e54cf102">comms::dispatchMsg()</a> function. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">handler</td><td>Handler to handle message object when dispatched. The dispatch is performed using <a class="el" href="#a9a7db2c7b01df33141e9ec4b0e514242">comms::dispatchMsg()</a> function. </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Number of consumed bytes from the buffer. The caller is responsible to remove them from the buffer. </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>Defined in <a class="el" href="process_8h.html" title="Provides auxiliary functions for processing input and dispatching messages.">comms/process.h</a> </dd>
 <dd>
-If default dispatch behaviour of the <a class="el" href="#a2452362a2fe3788e868e4f40e54cf102">comms::dispatchMsg()</a> function doesn't suit the application needs, consider using <a class="el" href="#ab5a09c4ded3af5eae3c39fa4926478bb">comms::processAllWithDispatchViaDispatcher()</a> instead. </dd></dl>
+If default dispatch behaviour of the <a class="el" href="#a9a7db2c7b01df33141e9ec4b0e514242">comms::dispatchMsg()</a> function doesn't suit the application needs, consider using <a class="el" href="#ab5a09c4ded3af5eae3c39fa4926478bb">comms::processAllWithDispatchViaDispatcher()</a> instead. </dd></dl>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="page_dispatch.html">Advanced Guide to Message Dispatching</a> </dd>
 <dd>
 <a class="el" href="#ab5a09c4ded3af5eae3c39fa4926478bb">comms::processAllWithDispatchViaDispatcher()</a>. </dd>
@@ -1960,7 +2008,7 @@ template&lt;typename TDispatcher, typename TBufIter, typename TFrame, typename T
 <p>Process all available input and dispatch all created message objects to appropriate handling function. </p>
 <p>Similar to <a class="el" href="#a1ad268bb091d752a4c557374f65e4f44">comms::processAllWithDispatch()</a>, but allows forcing a particular dispatch policy. All the created message objects are immediatelly destructed after dispatching. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">TDispatcher</td><td>A variant of <a class="el" href="classcomms_1_1MsgDispatcher.html">comms::MsgDispatcher</a> class. It's going to be used to dispatch message object into appropriate handling function instead of using <a class="el" href="#a2452362a2fe3788e868e4f40e54cf102">comms::dispatchMsg()</a> like <a class="el" href="#a6192c4f27a8a642677487c3fd9c56768">comms::processSingleWithDispatch()</a> does. </td></tr>
+    <tr><td class="paramname">TDispatcher</td><td>A variant of <a class="el" href="classcomms_1_1MsgDispatcher.html">comms::MsgDispatcher</a> class. It's going to be used to dispatch message object into appropriate handling function instead of using <a class="el" href="#a9a7db2c7b01df33141e9ec4b0e514242">comms::dispatchMsg()</a> like <a class="el" href="#a6192c4f27a8a642677487c3fd9c56768">comms::processSingleWithDispatch()</a> does. </td></tr>
   </table>
   </dd>
 </dl>
@@ -2084,7 +2132,7 @@ template&lt;typename TBufIter, typename TFrame, typename TMsg, typename THandler
     <tr><td class="paramdir">[in]</td><td class="paramname">len</td><td>Number of remaining bytes in input buffer. </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">frame</td><td>Protocol frame (see <a class="el" href="page_use_prot.html#page_use_prot_transport">Transport Framing</a>) that is used to process the raw input. </td></tr>
     <tr><td class="paramdir">[in,out]</td><td class="paramname">msg</td><td>Smart pointer (see <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a68ac463b9d9c21a2fac144bbc1c5ca8c">MsgPtr</a> defintion of the <a class="el" href="page_use_prot.html#page_use_prot_transport">Transport Framing</a>) to message object to be allocated, or reference to actual message object (extending <a class="el" href="classcomms_1_1Message.html">comms::Message</a>) when such is known. </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">handler</td><td>Handler to handle message object when dispatched. The dispatch is performed using <a class="el" href="#a2452362a2fe3788e868e4f40e54cf102">comms::dispatchMsg()</a> function. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">handler</td><td>Handler to handle message object when dispatched. The dispatch is performed using <a class="el" href="#a9a7db2c7b01df33141e9ec4b0e514242">comms::dispatchMsg()</a> function. </td></tr>
     <tr><td class="paramdir">[in,out]</td><td class="paramname">extraValues</td><td>Extra values that are passed as variadic parameters to <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#acba89d4affe6bec7637ee8c0b82b358d">read()</a> member function of the protocol frame. </td></tr>
   </table>
   </dd>
@@ -2092,7 +2140,7 @@ template&lt;typename TBufIter, typename TFrame, typename TMsg, typename THandler
 <dl class="section return"><dt>Returns</dt><dd><a class="el" href="#a0a259a03d68bce98b4a129fb34aaa2e1" title="Error statuses reported by the Communication module.">ErrorStatus</a> of the protocol frame <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#acba89d4affe6bec7637ee8c0b82b358d">read()</a> operation. </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>Defined in <a class="el" href="process_8h.html" title="Provides auxiliary functions for processing input and dispatching messages.">comms/process.h</a> </dd>
 <dd>
-If default dispatch behaviour of the <a class="el" href="#a2452362a2fe3788e868e4f40e54cf102">comms::dispatchMsg()</a> function doesn't suit the application needs, consider using <a class="el" href="#a7088de229a0103c1de50a2a1deebad45">comms::processSingleWithDispatchViaDispatcher()</a> instead. </dd></dl>
+If default dispatch behaviour of the <a class="el" href="#a9a7db2c7b01df33141e9ec4b0e514242">comms::dispatchMsg()</a> function doesn't suit the application needs, consider using <a class="el" href="#a7088de229a0103c1de50a2a1deebad45">comms::processSingleWithDispatchViaDispatcher()</a> instead. </dd></dl>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="page_dispatch.html">Advanced Guide to Message Dispatching</a> </dd></dl>
 
 </div>
@@ -2141,7 +2189,7 @@ template&lt;typename TDispatcher, typename TBufIter, typename TFrame, typename T
 <p>Process input until first message is recognized, its object is created and dispatched to appropriate handling function, or missing data is reported. </p>
 <p>Similar to <a class="el" href="#a6192c4f27a8a642677487c3fd9c56768">comms::processSingleWithDispatch()</a>, but allows forcing a particular dispatch policy. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">TDispatcher</td><td>A variant of <a class="el" href="classcomms_1_1MsgDispatcher.html">comms::MsgDispatcher</a> class. It's going to be used to dispatch message object into appropriate handling function instead of using <a class="el" href="#a2452362a2fe3788e868e4f40e54cf102">comms::dispatchMsg()</a> like <a class="el" href="#a6192c4f27a8a642677487c3fd9c56768">comms::processSingleWithDispatch()</a> does. </td></tr>
+    <tr><td class="paramname">TDispatcher</td><td>A variant of <a class="el" href="classcomms_1_1MsgDispatcher.html">comms::MsgDispatcher</a> class. It's going to be used to dispatch message object into appropriate handling function instead of using <a class="el" href="#a9a7db2c7b01df33141e9ec4b0e514242">comms::dispatchMsg()</a> like <a class="el" href="#a6192c4f27a8a642677487c3fd9c56768">comms::processSingleWithDispatch()</a> does. </td></tr>
   </table>
   </dd>
 </dl>
@@ -2166,8 +2214,8 @@ template&lt;typename TDispatcher, typename TBufIter, typename TFrame, typename T
 
 </div>
 </div>
-<a id="a3fe9279fa541d5bd8d91368a65dc8e52" name="a3fe9279fa541d5bd8d91368a65dc8e52"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3fe9279fa541d5bd8d91368a65dc8e52">&#9670;&#160;</a></span>readIteratorFor() <span class="overload">[1/2]</span></h2>
+<a id="a741db232b6be7332a372a16acd5a3ff5" name="a741db232b6be7332a372a16acd5a3ff5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a741db232b6be7332a372a16acd5a3ff5">&#9670;&#160;</a></span>readIteratorFor() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2175,10 +2223,10 @@ template&lt;typename TDispatcher, typename TBufIter, typename TFrame, typename T
 template&lt;typename TMessage, typename TIter&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">auto comms::readIteratorFor </td>
+          <td class="memname">decltype(auto) comms::readIteratorFor </td>
           <td>(</td>
           <td class="paramtype">TIter &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>iter</em></span></td><td>)</td>
-          <td>-&gt;decltype(details::ReadIteratorHelper&lt;&gt;::templateget&lt; TMessage &gt;(std::forward&lt; TIter &gt;(iter)))</td>
+          <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -2200,8 +2248,8 @@ template&lt;typename TMessage, typename TIter&gt; </div>
 
 </div>
 </div>
-<a id="a68d878e6b08584d5fb215f20ecae0681" name="a68d878e6b08584d5fb215f20ecae0681"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a68d878e6b08584d5fb215f20ecae0681">&#9670;&#160;</a></span>readIteratorFor() <span class="overload">[2/2]</span></h2>
+<a id="a02b94726f48fb9bbfce0dcbdd437c54f" name="a02b94726f48fb9bbfce0dcbdd437c54f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02b94726f48fb9bbfce0dcbdd437c54f">&#9670;&#160;</a></span>readIteratorFor() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2209,14 +2257,14 @@ template&lt;typename TMessage, typename TIter&gt; </div>
 template&lt;typename TMessage, typename TIter&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">auto comms::readIteratorFor </td>
+          <td class="memname">decltype(auto) comms::readIteratorFor </td>
           <td>(</td>
           <td class="paramtype">TMessage &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>msg</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">TIter &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>iter</em></span>&#160;)-&gt;decltype(details::ReadIteratorHelper&lt;&gt;::templateget&lt; typenamestd::decay&lt; decltype(msg)&gt;::type &gt;(std::forward&lt; TIter &gt;(iter)))</td>
+          <td class="paramtype">TIter &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>iter</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -2239,8 +2287,8 @@ template&lt;typename TMessage, typename TIter&gt; </div>
 
 </div>
 </div>
-<a id="abc9bde48100a84b880ef17d4ad02076b" name="abc9bde48100a84b880ef17d4ad02076b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abc9bde48100a84b880ef17d4ad02076b">&#9670;&#160;</a></span>writeIteratorFor() <span class="overload">[1/2]</span></h2>
+<a id="a4279e930be6859c51af9d8fcdb6a85fb" name="a4279e930be6859c51af9d8fcdb6a85fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4279e930be6859c51af9d8fcdb6a85fb">&#9670;&#160;</a></span>writeIteratorFor() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2248,10 +2296,10 @@ template&lt;typename TMessage, typename TIter&gt; </div>
 template&lt;typename TMessage, typename TIter&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">auto comms::writeIteratorFor </td>
+          <td class="memname">decltype(auto) comms::writeIteratorFor </td>
           <td>(</td>
           <td class="paramtype">TIter &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>iter</em></span></td><td>)</td>
-          <td>-&gt;decltype(details::WriteIteratorHelper&lt;&gt;::templateget&lt; TMessage &gt;(std::forward&lt; TIter &gt;(iter)))</td>
+          <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -2273,8 +2321,8 @@ template&lt;typename TMessage, typename TIter&gt; </div>
 
 </div>
 </div>
-<a id="a3983c2d4181f7c74d2cab5a3d1405db3" name="a3983c2d4181f7c74d2cab5a3d1405db3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3983c2d4181f7c74d2cab5a3d1405db3">&#9670;&#160;</a></span>writeIteratorFor() <span class="overload">[2/2]</span></h2>
+<a id="a415f467b86c63ae913d25f81d7b13170" name="a415f467b86c63ae913d25f81d7b13170"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a415f467b86c63ae913d25f81d7b13170">&#9670;&#160;</a></span>writeIteratorFor() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2282,14 +2330,14 @@ template&lt;typename TMessage, typename TIter&gt; </div>
 template&lt;typename TMessage, typename TIter&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">auto comms::writeIteratorFor </td>
+          <td class="memname">decltype(auto) comms::writeIteratorFor </td>
           <td>(</td>
           <td class="paramtype">TMessage &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>msg</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">TIter &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>iter</em></span>&#160;)-&gt;decltype(details::WriteIteratorHelper&lt;&gt;::templateget&lt; typenamestd::decay&lt; decltype(msg)&gt;::type &gt;(std::forward&lt; TIter &gt;(iter)))</td>
+          <td class="paramtype">TIter &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>iter</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">

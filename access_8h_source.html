@@ -123,7 +123,7 @@ $(function() {
 <div class="foldopen" id="foldopen00065" data-start="{" data-end="}">
 <div class="line"><a id="l00065" name="l00065"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#ad032c4689fbfeb9f6b774cfe39c8f135">   65</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="namespacecomms_1_1util.html#a852a92d08b43bc709266f5bc2773a8c2">writeBig</a>(T value, TIter&amp; iter)</div>
 <div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>{</div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    <span class="keyword">using </span>ValueType = <span class="keyword">typename</span> std::decay&lt;T&gt;::type;</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    <span class="keyword">using </span>ValueType = std::decay_t&lt;T&gt;;</div>
 <div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    <a class="code hl_function" href="namespacecomms_1_1util.html#a852a92d08b43bc709266f5bc2773a8c2">writeBig&lt;sizeof(ValueType)&gt;</a>(<span class="keyword">static_cast&lt;</span>ValueType<span class="keyword">&gt;</span>(value), iter);</div>
 <div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>}</div>
 </div>
@@ -140,7 +140,7 @@ $(function() {
 <div class="foldopen" id="foldopen00096" data-start="{" data-end="}">
 <div class="line"><a id="l00096" name="l00096"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#a6b8b57d21a21e949e642008d25feb726">   96</a></span>T <a class="code hl_function" href="namespacecomms_1_1util.html#a707c3bdbc93dcfad20d948da0ef936bf">readBig</a>(TIter&amp; iter)</div>
 <div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>{</div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    <span class="keyword">using </span>ValueType = <span class="keyword">typename</span> std::decay&lt;T&gt;::type;</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    <span class="keyword">using </span>ValueType = std::decay_t&lt;T&gt;;</div>
 <div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span>T<span class="keyword">&gt;</span>(<a class="code hl_function" href="namespacecomms_1_1util.html#a707c3bdbc93dcfad20d948da0ef936bf">readBig&lt;ValueType, sizeof(ValueType)&gt;</a>(iter));</div>
 <div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>}</div>
 </div>
@@ -173,7 +173,7 @@ $(function() {
 <div class="foldopen" id="foldopen00155" data-start="{" data-end="}">
 <div class="line"><a id="l00155" name="l00155"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#ab4c74b1f20336be9a140a7ee667b4f59">  155</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="namespacecomms_1_1util.html#a208e984a12a58fcd3d0ec9bcd62af502">writeLittle</a>(T value, TIter&amp; iter)</div>
 <div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>{</div>
-<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>    <span class="keyword">using </span>ValueType = <span class="keyword">typename</span> std::decay&lt;T&gt;::type;</div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>    <span class="keyword">using </span>ValueType = std::decay_t&lt;T&gt;;</div>
 <div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>    <a class="code hl_function" href="namespacecomms_1_1util.html#a208e984a12a58fcd3d0ec9bcd62af502">writeLittle&lt;sizeof(ValueType)&gt;</a>(<span class="keyword">static_cast&lt;</span>ValueType<span class="keyword">&gt;</span>(value), iter);</div>
 <div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>}</div>
 </div>
@@ -190,7 +190,7 @@ $(function() {
 <div class="foldopen" id="foldopen00186" data-start="{" data-end="}">
 <div class="line"><a id="l00186" name="l00186"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#a53b07f35abb9317aea34f401fad1d58e">  186</a></span>T <a class="code hl_function" href="namespacecomms_1_1util.html#aec32de02b0289587813bd67654447c4b">readLittle</a>(TIter&amp; iter)</div>
 <div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>{</div>
-<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>    <span class="keyword">using </span>ValueType = <span class="keyword">typename</span> std::decay&lt;T&gt;::type;</div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>    <span class="keyword">using </span>ValueType = std::decay_t&lt;T&gt;;</div>
 <div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>    <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span>T<span class="keyword">&gt;</span>(<a class="code hl_function" href="namespacecomms_1_1util.html#aec32de02b0289587813bd67654447c4b">readLittle&lt;ValueType, sizeof(ValueType)&gt;</a>(iter));</div>
 <div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>}</div>
 </div>
@@ -205,118 +205,106 @@ $(function() {
 <div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span></div>
 <div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, <span class="keyword">typename</span> TIter&gt;</div>
 <div class="foldopen" id="foldopen00209" data-start="{" data-end="}">
-<div class="line"><a id="l00209" name="l00209"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#acb752acdf35cd183049a3483efd96c19">  209</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="namespacecomms_1_1util.html#acb752acdf35cd183049a3483efd96c19">writeData</a>(T value, TIter&amp; iter, <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Big.html">comms::traits::endian::Big</a>&amp; endian)</div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#acb752acdf35cd183049a3483efd96c19">  209</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="namespacecomms_1_1util.html#acb752acdf35cd183049a3483efd96c19">writeData</a>(T value, TIter&amp; iter, [[maybe_unused]] <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Big.html">comms::traits::endian::Big</a>&amp; endian)</div>
 <div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>{</div>
-<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>    <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(endian);</div>
-<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>    <a class="code hl_function" href="namespacecomms_1_1util.html#a852a92d08b43bc709266f5bc2773a8c2">writeBig</a>(value, iter);</div>
-<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span>}</div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>    <a class="code hl_function" href="namespacecomms_1_1util.html#a852a92d08b43bc709266f5bc2773a8c2">writeBig</a>(value, iter);</div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>}</div>
 </div>
-<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span></div>
-<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span><span class="keyword">template</span> &lt;std::<span class="keywordtype">size_t</span> TSize, <span class="keyword">typename</span> T, <span class="keyword">typename</span> TIter&gt;</div>
-<div class="foldopen" id="foldopen00217" data-start="{" data-end="}">
-<div class="line"><a id="l00217" name="l00217"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#a64812f4f27612e8bb267ad16b60ab54f">  217</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="namespacecomms_1_1util.html#acb752acdf35cd183049a3483efd96c19">writeData</a>(T value, TIter&amp; iter, <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Big.html">comms::traits::endian::Big</a>&amp; endian)</div>
-<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span>{</div>
-<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>    <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(endian);</div>
-<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>    <a class="code hl_function" href="namespacecomms_1_1util.html#a852a92d08b43bc709266f5bc2773a8c2">writeBig&lt;TSize&gt;</a>(value, iter);</div>
-<div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span>}</div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span></div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span><span class="keyword">template</span> &lt;std::<span class="keywordtype">size_t</span> TSize, <span class="keyword">typename</span> T, <span class="keyword">typename</span> TIter&gt;</div>
+<div class="foldopen" id="foldopen00216" data-start="{" data-end="}">
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#a64812f4f27612e8bb267ad16b60ab54f">  216</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="namespacecomms_1_1util.html#acb752acdf35cd183049a3483efd96c19">writeData</a>(T value, TIter&amp; iter, [[maybe_unused]] <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Big.html">comms::traits::endian::Big</a>&amp; endian)</div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>{</div>
+<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span>    <a class="code hl_function" href="namespacecomms_1_1util.html#a852a92d08b43bc709266f5bc2773a8c2">writeBig&lt;TSize&gt;</a>(value, iter);</div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>}</div>
 </div>
-<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span></div>
-<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, <span class="keyword">typename</span> TIter&gt;</div>
-<div class="foldopen" id="foldopen00225" data-start="{" data-end="}">
-<div class="line"><a id="l00225" name="l00225"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#a8f5fd7453e3810b0a13673756209cc49">  225</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="namespacecomms_1_1util.html#acb752acdf35cd183049a3483efd96c19">writeData</a>(T value, std::size_t size, TIter&amp; iter, <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Big.html">comms::traits::endian::Big</a>&amp; endian)</div>
-<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>{</div>
-<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span>    <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(endian);</div>
-<div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span>    <a class="code hl_function" href="namespacecomms_1_1util.html#a852a92d08b43bc709266f5bc2773a8c2">writeBig</a>(value, size, iter);</div>
-<div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span>}</div>
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span></div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, <span class="keyword">typename</span> TIter&gt;</div>
+<div class="foldopen" id="foldopen00223" data-start="{" data-end="}">
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#a8f5fd7453e3810b0a13673756209cc49">  223</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="namespacecomms_1_1util.html#acb752acdf35cd183049a3483efd96c19">writeData</a>(T value, std::size_t size, TIter&amp; iter, [[maybe_unused]] <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Big.html">comms::traits::endian::Big</a>&amp; endian)</div>
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>{</div>
+<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>    <a class="code hl_function" href="namespacecomms_1_1util.html#a852a92d08b43bc709266f5bc2773a8c2">writeBig</a>(value, size, iter);</div>
+<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>}</div>
 </div>
-<div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span></div>
-<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, <span class="keyword">typename</span> TIter&gt;</div>
-<div class="foldopen" id="foldopen00233" data-start="{" data-end="}">
-<div class="line"><a id="l00233" name="l00233"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#adfae964d1b19080ba292c0ff800b1d14">  233</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="namespacecomms_1_1util.html#acb752acdf35cd183049a3483efd96c19">writeData</a>(T value, TIter&amp; iter, <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Little.html">comms::traits::endian::Little</a>&amp; endian)</div>
-<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span>{</div>
-<div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span>    <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(endian);</div>
-<div class="line"><a id="l00236" name="l00236"></a><span class="lineno">  236</span>    <a class="code hl_function" href="namespacecomms_1_1util.html#a208e984a12a58fcd3d0ec9bcd62af502">writeLittle</a>(value, iter);</div>
-<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span>}</div>
+<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span></div>
+<div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, <span class="keyword">typename</span> TIter&gt;</div>
+<div class="foldopen" id="foldopen00230" data-start="{" data-end="}">
+<div class="line"><a id="l00230" name="l00230"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#adfae964d1b19080ba292c0ff800b1d14">  230</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="namespacecomms_1_1util.html#acb752acdf35cd183049a3483efd96c19">writeData</a>(T value, TIter&amp; iter, [[maybe_unused]] <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Little.html">comms::traits::endian::Little</a>&amp; endian)</div>
+<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>{</div>
+<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span>    <a class="code hl_function" href="namespacecomms_1_1util.html#a208e984a12a58fcd3d0ec9bcd62af502">writeLittle</a>(value, iter);</div>
+<div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span>}</div>
 </div>
-<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span></div>
-<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span><span class="keyword">template</span> &lt;std::<span class="keywordtype">size_t</span> TSize, <span class="keyword">typename</span> T, <span class="keyword">typename</span> TIter&gt;</div>
-<div class="foldopen" id="foldopen00241" data-start="{" data-end="}">
-<div class="line"><a id="l00241" name="l00241"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#a976548e433235c08b8d016a13ec5050e">  241</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="namespacecomms_1_1util.html#acb752acdf35cd183049a3483efd96c19">writeData</a>(T value, TIter&amp; iter, <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Little.html">comms::traits::endian::Little</a>&amp; endian)</div>
-<div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span>{</div>
-<div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span>    <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(endian);</div>
-<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="namespacecomms_1_1util.html#a208e984a12a58fcd3d0ec9bcd62af502">writeLittle&lt;TSize&gt;</a>(value, iter);</div>
-<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>}</div>
+<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span></div>
+<div class="line"><a id="l00236" name="l00236"></a><span class="lineno">  236</span><span class="keyword">template</span> &lt;std::<span class="keywordtype">size_t</span> TSize, <span class="keyword">typename</span> T, <span class="keyword">typename</span> TIter&gt;</div>
+<div class="foldopen" id="foldopen00237" data-start="{" data-end="}">
+<div class="line"><a id="l00237" name="l00237"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#a976548e433235c08b8d016a13ec5050e">  237</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="namespacecomms_1_1util.html#acb752acdf35cd183049a3483efd96c19">writeData</a>(T value, TIter&amp; iter, [[maybe_unused]] <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Little.html">comms::traits::endian::Little</a>&amp; endian)</div>
+<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span>{</div>
+<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="namespacecomms_1_1util.html#a208e984a12a58fcd3d0ec9bcd62af502">writeLittle&lt;TSize&gt;</a>(value, iter);</div>
+<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span>}</div>
 </div>
-<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span></div>
-<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, <span class="keyword">typename</span> TIter&gt;</div>
-<div class="foldopen" id="foldopen00249" data-start="{" data-end="}">
-<div class="line"><a id="l00249" name="l00249"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#a8a944b0fdae413b94ee244c17b4e0d00">  249</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="namespacecomms_1_1util.html#acb752acdf35cd183049a3483efd96c19">writeData</a>(T value, std::size_t size, TIter&amp; iter, <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Little.html">comms::traits::endian::Little</a>&amp; endian)</div>
-<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span>{</div>
-<div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span>    <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(endian);</div>
-<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span>    <a class="code hl_function" href="namespacecomms_1_1util.html#a208e984a12a58fcd3d0ec9bcd62af502">writeLittle</a>(value, size, iter);</div>
-<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>}</div>
+<div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span></div>
+<div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, <span class="keyword">typename</span> TIter&gt;</div>
+<div class="foldopen" id="foldopen00244" data-start="{" data-end="}">
+<div class="line"><a id="l00244" name="l00244"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#a8a944b0fdae413b94ee244c17b4e0d00">  244</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="namespacecomms_1_1util.html#acb752acdf35cd183049a3483efd96c19">writeData</a>(T value, std::size_t size, TIter&amp; iter, [[maybe_unused]] <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Little.html">comms::traits::endian::Little</a>&amp; endian)</div>
+<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>{</div>
+<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span>    <a class="code hl_function" href="namespacecomms_1_1util.html#a208e984a12a58fcd3d0ec9bcd62af502">writeLittle</a>(value, size, iter);</div>
+<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>}</div>
 </div>
-<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span></div>
-<div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, <span class="keyword">typename</span> TIter&gt;</div>
-<div class="foldopen" id="foldopen00257" data-start="{" data-end="}">
-<div class="line"><a id="l00257" name="l00257"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#a438cd29abda990983bd1f4ff814e31f5">  257</a></span>T <a class="code hl_function" href="namespacecomms_1_1util.html#a438cd29abda990983bd1f4ff814e31f5">readData</a>(TIter&amp; iter, <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Big.html">comms::traits::endian::Big</a>&amp; endian)</div>
-<div class="line"><a id="l00258" name="l00258"></a><span class="lineno">  258</span>{</div>
-<div class="line"><a id="l00259" name="l00259"></a><span class="lineno">  259</span>    <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(endian);</div>
-<div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="namespacecomms_1_1util.html#a707c3bdbc93dcfad20d948da0ef936bf">readBig&lt;T&gt;</a>(iter);</div>
+<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span></div>
+<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, <span class="keyword">typename</span> TIter&gt;</div>
+<div class="foldopen" id="foldopen00251" data-start="{" data-end="}">
+<div class="line"><a id="l00251" name="l00251"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#a438cd29abda990983bd1f4ff814e31f5">  251</a></span>T <a class="code hl_function" href="namespacecomms_1_1util.html#a438cd29abda990983bd1f4ff814e31f5">readData</a>(TIter&amp; iter, [[maybe_unused]] <span class="keyword">const</span>  <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Big.html">comms::traits::endian::Big</a>&amp; endian)</div>
+<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span>{</div>
+<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="namespacecomms_1_1util.html#a707c3bdbc93dcfad20d948da0ef936bf">readBig&lt;T&gt;</a>(iter);</div>
+<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span>}</div>
+</div>
+<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span></div>
+<div class="line"><a id="l00257" name="l00257"></a><span class="lineno">  257</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, <span class="keyword">typename</span> TIter&gt;</div>
+<div class="foldopen" id="foldopen00258" data-start="{" data-end="}">
+<div class="line"><a id="l00258" name="l00258"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#ab31a50a654105d9e9daebf6c80e2836a">  258</a></span>T <a class="code hl_function" href="namespacecomms_1_1util.html#a438cd29abda990983bd1f4ff814e31f5">readData</a>(TIter&amp; iter, std::size_t size, [[maybe_unused]] <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Big.html">comms::traits::endian::Big</a>&amp; endian)</div>
+<div class="line"><a id="l00259" name="l00259"></a><span class="lineno">  259</span>{</div>
+<div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="namespacecomms_1_1util.html#a707c3bdbc93dcfad20d948da0ef936bf">readBig&lt;T&gt;</a>(iter, size);</div>
 <div class="line"><a id="l00261" name="l00261"></a><span class="lineno">  261</span>}</div>
 </div>
 <div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span></div>
-<div class="line"><a id="l00264" name="l00264"></a><span class="lineno">  264</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, <span class="keyword">typename</span> TIter&gt;</div>
+<div class="line"><a id="l00264" name="l00264"></a><span class="lineno">  264</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, std::<span class="keywordtype">size_t</span> TSize, <span class="keyword">typename</span> TIter&gt;</div>
 <div class="foldopen" id="foldopen00265" data-start="{" data-end="}">
-<div class="line"><a id="l00265" name="l00265"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#ab31a50a654105d9e9daebf6c80e2836a">  265</a></span>T <a class="code hl_function" href="namespacecomms_1_1util.html#a438cd29abda990983bd1f4ff814e31f5">readData</a>(TIter&amp; iter, std::size_t size, <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Big.html">comms::traits::endian::Big</a>&amp; endian)</div>
+<div class="line"><a id="l00265" name="l00265"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#a9d6750a6e4ed1bd0df8db3b603bd9cf9">  265</a></span>T <a class="code hl_function" href="namespacecomms_1_1util.html#a438cd29abda990983bd1f4ff814e31f5">readData</a>(TIter&amp; iter, [[maybe_unused]] <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Big.html">comms::traits::endian::Big</a>&amp; endian)</div>
 <div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span>{</div>
-<div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span>    <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(endian);</div>
-<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="namespacecomms_1_1util.html#a707c3bdbc93dcfad20d948da0ef936bf">readBig&lt;T&gt;</a>(iter, size);</div>
-<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span>}</div>
+<div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="namespacecomms_1_1util.html#a707c3bdbc93dcfad20d948da0ef936bf">readBig&lt;T, TSize&gt;</a>(iter);</div>
+<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span>}</div>
 </div>
-<div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span></div>
-<div class="line"><a id="l00272" name="l00272"></a><span class="lineno">  272</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, std::<span class="keywordtype">size_t</span> TSize, <span class="keyword">typename</span> TIter&gt;</div>
-<div class="foldopen" id="foldopen00273" data-start="{" data-end="}">
-<div class="line"><a id="l00273" name="l00273"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#a9d6750a6e4ed1bd0df8db3b603bd9cf9">  273</a></span>T <a class="code hl_function" href="namespacecomms_1_1util.html#a438cd29abda990983bd1f4ff814e31f5">readData</a>(TIter&amp; iter, <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Big.html">comms::traits::endian::Big</a>&amp; endian)</div>
-<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span>{</div>
-<div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span>    <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(endian);</div>
-<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="namespacecomms_1_1util.html#a707c3bdbc93dcfad20d948da0ef936bf">readBig&lt;T, TSize&gt;</a>(iter);</div>
-<div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span>}</div>
+<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span></div>
+<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, <span class="keyword">typename</span> TIter&gt;</div>
+<div class="foldopen" id="foldopen00272" data-start="{" data-end="}">
+<div class="line"><a id="l00272" name="l00272"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#a40183555f093b971537d15ce09c13cbf">  272</a></span>T <a class="code hl_function" href="namespacecomms_1_1util.html#a438cd29abda990983bd1f4ff814e31f5">readData</a>(TIter&amp; iter, [[maybe_unused]] <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Little.html">comms::traits::endian::Little</a>&amp; endian)</div>
+<div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span>{</div>
+<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="namespacecomms_1_1util.html#aec32de02b0289587813bd67654447c4b">readLittle&lt;T&gt;</a>(iter);</div>
+<div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span>}</div>
 </div>
-<div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span></div>
-<div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, <span class="keyword">typename</span> TIter&gt;</div>
-<div class="foldopen" id="foldopen00281" data-start="{" data-end="}">
-<div class="line"><a id="l00281" name="l00281"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#a40183555f093b971537d15ce09c13cbf">  281</a></span>T <a class="code hl_function" href="namespacecomms_1_1util.html#a438cd29abda990983bd1f4ff814e31f5">readData</a>(TIter&amp; iter, <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Little.html">comms::traits::endian::Little</a>&amp; endian)</div>
-<div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>{</div>
-<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span>    <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(endian);</div>
-<div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="namespacecomms_1_1util.html#aec32de02b0289587813bd67654447c4b">readLittle&lt;T&gt;</a>(iter);</div>
-<div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span>}</div>
+<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span></div>
+<div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, std::<span class="keywordtype">size_t</span> TSize, <span class="keyword">typename</span> TIter&gt;</div>
+<div class="foldopen" id="foldopen00279" data-start="{" data-end="}">
+<div class="line"><a id="l00279" name="l00279"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#ad19dba2b173066de663d69401d7b7ade">  279</a></span>T <a class="code hl_function" href="namespacecomms_1_1util.html#a438cd29abda990983bd1f4ff814e31f5">readData</a>(TIter&amp; iter, [[maybe_unused]] <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Little.html">comms::traits::endian::Little</a>&amp; endian)</div>
+<div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span>{</div>
+<div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="namespacecomms_1_1util.html#aec32de02b0289587813bd67654447c4b">readLittle&lt;T, TSize&gt;</a>(iter);</div>
+<div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>}</div>
 </div>
-<div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span></div>
-<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, std::<span class="keywordtype">size_t</span> TSize, <span class="keyword">typename</span> TIter&gt;</div>
-<div class="foldopen" id="foldopen00289" data-start="{" data-end="}">
-<div class="line"><a id="l00289" name="l00289"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#ad19dba2b173066de663d69401d7b7ade">  289</a></span>T <a class="code hl_function" href="namespacecomms_1_1util.html#a438cd29abda990983bd1f4ff814e31f5">readData</a>(TIter&amp; iter, <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Little.html">comms::traits::endian::Little</a>&amp; endian)</div>
-<div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span>{</div>
-<div class="line"><a id="l00291" name="l00291"></a><span class="lineno">  291</span>    <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(endian);</div>
-<div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="namespacecomms_1_1util.html#aec32de02b0289587813bd67654447c4b">readLittle&lt;T, TSize&gt;</a>(iter);</div>
-<div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span>}</div>
+<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span></div>
+<div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, <span class="keyword">typename</span> TIter&gt;</div>
+<div class="foldopen" id="foldopen00286" data-start="{" data-end="}">
+<div class="line"><a id="l00286" name="l00286"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#a912a2577ccda17a55f3d5a9a97094351">  286</a></span>T <a class="code hl_function" href="namespacecomms_1_1util.html#a438cd29abda990983bd1f4ff814e31f5">readData</a>(TIter&amp; iter, std::size_t size, [[maybe_unused]] <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Little.html">comms::traits::endian::Little</a>&amp; endian)</div>
+<div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span>{</div>
+<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="namespacecomms_1_1util.html#aec32de02b0289587813bd67654447c4b">readLittle&lt;T&gt;</a>(iter, size);</div>
+<div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span>}</div>
 </div>
-<div class="line"><a id="l00294" name="l00294"></a><span class="lineno">  294</span></div>
-<div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, <span class="keyword">typename</span> TIter&gt;</div>
-<div class="foldopen" id="foldopen00297" data-start="{" data-end="}">
-<div class="line"><a id="l00297" name="l00297"></a><span class="lineno"><a class="line" href="namespacecomms_1_1util.html#a912a2577ccda17a55f3d5a9a97094351">  297</a></span>T <a class="code hl_function" href="namespacecomms_1_1util.html#a438cd29abda990983bd1f4ff814e31f5">readData</a>(TIter&amp; iter, std::size_t size, <span class="keyword">const</span> <a class="code hl_struct" href="structcomms_1_1traits_1_1endian_1_1Little.html">comms::traits::endian::Little</a>&amp; endian)</div>
-<div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span>{</div>
-<div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>    <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(endian);</div>
-<div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="namespacecomms_1_1util.html#aec32de02b0289587813bd67654447c4b">readLittle&lt;T&gt;</a>(iter, size);</div>
-<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>}</div>
-</div>
-<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span> </div>
-<div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span>}  <span class="comment">// namespace util</span></div>
-<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span> </div>
-<div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span>}  <span class="comment">// namespace comms</span></div>
+<div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span> </div>
+<div class="line"><a id="l00291" name="l00291"></a><span class="lineno">  291</span>}  <span class="comment">// namespace util</span></div>
+<div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span> </div>
+<div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span>}  <span class="comment">// namespace comms</span></div>
 <div class="ttc" id="anamespacecomms_1_1util_html"><div class="ttname"><a href="namespacecomms_1_1util.html">comms::util</a></div><div class="ttdoc">Namespace for various utility classes and/or functions used by COMMS library.</div></div>
 <div class="ttc" id="anamespacecomms_1_1util_html_a208e984a12a58fcd3d0ec9bcd62af502"><div class="ttname"><a href="namespacecomms_1_1util.html#a208e984a12a58fcd3d0ec9bcd62af502">comms::util::writeLittle</a></div><div class="ttdeci">void writeLittle(T value, TIter &amp;iter)</div><div class="ttdoc">Write part of integral value into the output area using little endian notation.</div><div class="ttdef"><b>Definition</b> access.h:127</div></div>
-<div class="ttc" id="anamespacecomms_1_1util_html_a438cd29abda990983bd1f4ff814e31f5"><div class="ttname"><a href="namespacecomms_1_1util.html#a438cd29abda990983bd1f4ff814e31f5">comms::util::readData</a></div><div class="ttdeci">T readData(TIter &amp;iter, const comms::traits::endian::Big &amp;endian)</div><div class="ttdoc">Same as readBig&lt;T, TIter&gt;().</div><div class="ttdef"><b>Definition</b> access.h:257</div></div>
+<div class="ttc" id="anamespacecomms_1_1util_html_a438cd29abda990983bd1f4ff814e31f5"><div class="ttname"><a href="namespacecomms_1_1util.html#a438cd29abda990983bd1f4ff814e31f5">comms::util::readData</a></div><div class="ttdeci">T readData(TIter &amp;iter, const comms::traits::endian::Big &amp;endian)</div><div class="ttdoc">Same as readBig&lt;T, TIter&gt;().</div><div class="ttdef"><b>Definition</b> access.h:251</div></div>
 <div class="ttc" id="anamespacecomms_1_1util_html_a707c3bdbc93dcfad20d948da0ef936bf"><div class="ttname"><a href="namespacecomms_1_1util.html#a707c3bdbc93dcfad20d948da0ef936bf">comms::util::readBig</a></div><div class="ttdeci">T readBig(TIter &amp;iter)</div><div class="ttdoc">Read part of integral value from the input area using big endian notation.</div><div class="ttdef"><b>Definition</b> access.h:82</div></div>
 <div class="ttc" id="anamespacecomms_1_1util_html_a852a92d08b43bc709266f5bc2773a8c2"><div class="ttname"><a href="namespacecomms_1_1util.html#a852a92d08b43bc709266f5bc2773a8c2">comms::util::writeBig</a></div><div class="ttdeci">void writeBig(T value, TIter &amp;iter)</div><div class="ttdoc">Write part of integral value into the output area using big endian notation.</div><div class="ttdef"><b>Definition</b> access.h:37</div></div>
 <div class="ttc" id="anamespacecomms_1_1util_html_acb752acdf35cd183049a3483efd96c19"><div class="ttname"><a href="namespacecomms_1_1util.html#acb752acdf35cd183049a3483efd96c19">comms::util::writeData</a></div><div class="ttdeci">void writeData(T value, TIter &amp;iter, const comms::traits::endian::Big &amp;endian)</div><div class="ttdoc">Same as writeBig&lt;T, TIter&gt;().</div><div class="ttdef"><b>Definition</b> access.h:209</div></div>

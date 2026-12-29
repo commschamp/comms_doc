@@ -149,14 +149,6 @@ Functions</h2></td></tr>
 <tr class="memitem:a3a240f101b35f8499d7b28cc9ee9f297" id="r_a3a240f101b35f8499d7b28cc9ee9f297"><td class="memTemplParams" colspan="2">template&lt;typename TIter&gt; </td></tr>
 <tr class="memitem:a3a240f101b35f8499d7b28cc9ee9f297 template"><td class="memItemLeft" align="right" valign="top">details::MsgPayloadRetriever&lt; TIter &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacecomms_1_1frame.html#a3a240f101b35f8499d7b28cc9ee9f297">comms::frame::msgPayload</a> (TIter &amp;iter, std::size_t &amp;len)</td></tr>
 <tr class="memdesc:a3a240f101b35f8499d7b28cc9ee9f297"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add "payload start" and "payload size" output parameters to frame's "read" operation.  <br /></td></tr>
-<tr class="memitem:aaf14d848a5353a579d62e7fef902a085" id="r_aaf14d848a5353a579d62e7fef902a085"><td class="memTemplParams" colspan="2"><a id="aaf14d848a5353a579d62e7fef902a085" name="aaf14d848a5353a579d62e7fef902a085"></a>
-template&lt;typename TField, typename TNextLayer, typename TDerived, typename... TOptions&gt; </td></tr>
-<tr class="memitem:aaf14d848a5353a579d62e7fef902a085 template"><td class="memItemLeft" align="right" valign="top">constexpr const <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html">FrameLayerBase</a>&lt; TField, TNextLayer, TDerived, TOptions... &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>comms::frame::toFrameLayerBase</b> (const <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html">FrameLayerBase</a>&lt; TField, TNextLayer, TDerived, TOptions... &gt; &amp;layer)</td></tr>
-<tr class="memdesc:aaf14d848a5353a579d62e7fef902a085"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast protocol layer in order to have access to its internal types. <br /></td></tr>
-<tr class="memitem:aafe08121b276abbfa4530c7b1c896053" id="r_aafe08121b276abbfa4530c7b1c896053"><td class="memTemplParams" colspan="2"><a id="aafe08121b276abbfa4530c7b1c896053" name="aafe08121b276abbfa4530c7b1c896053"></a>
-template&lt;typename TField, typename TNextLayer, typename TDerived, typename... TOptions&gt; </td></tr>
-<tr class="memitem:aafe08121b276abbfa4530c7b1c896053 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html">FrameLayerBase</a>&lt; TField, TNextLayer, TDerived, TOptions... &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>comms::frame::toFrameLayerBase</b> (<a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html">FrameLayerBase</a>&lt; TField, TNextLayer, TDerived, TOptions... &gt; &amp;layer)</td></tr>
-<tr class="memdesc:aafe08121b276abbfa4530c7b1c896053"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast protocol layer in order to have access to its internal types. <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Contains definition of <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html">comms::frame::FrameLayerBase</a>. </p>
@@ -197,7 +189,7 @@ template&lt;typename TField, typename TNextLayer, typename TDerived, typename...
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    <a class="code hl_define" href="#a45909af8482a03654e5dcc4ec0ffdf4c">COMMS_FRAME_LAYERS_ACCESS</a>(COMMS_EXPAND(COMMS_REVERSE_MACRO_ARGS(__VA_ARGS__)))</div>
-<div class="ttc" id="aFrameLayerBase_8h_html_a45909af8482a03654e5dcc4ec0ffdf4c"><div class="ttname"><a href="#a45909af8482a03654e5dcc4ec0ffdf4c">COMMS_FRAME_LAYERS_ACCESS</a></div><div class="ttdeci">#define COMMS_FRAME_LAYERS_ACCESS(...)</div><div class="ttdoc">Provide convenience access functions to protocol layers.</div><div class="ttdef"><b>Definition</b> FrameLayerBase.h:1673</div></div>
+<div class="ttc" id="aFrameLayerBase_8h_html_a45909af8482a03654e5dcc4ec0ffdf4c"><div class="ttname"><a href="#a45909af8482a03654e5dcc4ec0ffdf4c">COMMS_FRAME_LAYERS_ACCESS</a></div><div class="ttdeci">#define COMMS_FRAME_LAYERS_ACCESS(...)</div><div class="ttdoc">Provide convenience access functions to protocol layers.</div><div class="ttdef"><b>Definition</b> FrameLayerBase.h:1652</div></div>
 </div><!-- fragment -->
 <p>Provide convenience access functions to protocol layers. </p>
 <p>Similar to <a class="el" href="#a45909af8482a03654e5dcc4ec0ffdf4c" title="Provide convenience access functions to protocol layers.">COMMS_FRAME_LAYERS_ACCESS()</a>, but the arguments are expected to be in reverse order, i.e. the first argument is the name of the outermost layer, while the last one is the name for the innermost one (<a class="el" href="classcomms_1_1frame_1_1MsgDataLayer.html">comms::frame::MsgDataLayer</a>) </p>
@@ -241,7 +233,7 @@ template&lt;typename TField, typename TNextLayer, typename TDerived, typename...
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    <a class="code hl_define" href="#a0c913a2a9a079b15e3fbfeada67d30d7">COMMS_FRAME_LAYERS_NAMES</a>(COMMS_EXPAND(COMMS_REVERSE_MACRO_ARGS(__VA_ARGS__)))</div>
-<div class="ttc" id="aFrameLayerBase_8h_html_a0c913a2a9a079b15e3fbfeada67d30d7"><div class="ttname"><a href="#a0c913a2a9a079b15e3fbfeada67d30d7">COMMS_FRAME_LAYERS_NAMES</a></div><div class="ttdeci">#define COMMS_FRAME_LAYERS_NAMES(...)</div><div class="ttdoc">Provide names and convenience access functions to protocol layers.</div><div class="ttdef"><b>Definition</b> FrameLayerBase.h:1681</div></div>
+<div class="ttc" id="aFrameLayerBase_8h_html_a0c913a2a9a079b15e3fbfeada67d30d7"><div class="ttname"><a href="#a0c913a2a9a079b15e3fbfeada67d30d7">COMMS_FRAME_LAYERS_NAMES</a></div><div class="ttdeci">#define COMMS_FRAME_LAYERS_NAMES(...)</div><div class="ttdoc">Provide names and convenience access functions to protocol layers.</div><div class="ttdef"><b>Definition</b> FrameLayerBase.h:1660</div></div>
 </div><!-- fragment -->
 <p>Provide names and convenience access functions to protocol layers. </p>
 <p>Similar to <a class="el" href="#a80111e86836c752b860f6ed1aa112d25" title="Provide convenience access functions to protocol layers.">COMMS_FRAME_LAYERS_ACCESS_OUTER()</a> but defines "Layer_&lt;name&gt;" type names. </p><dl class="section pre"><dt>Precondition</dt><dd>Requires definition of inner "Base" type aliasing the base class. </dd></dl>

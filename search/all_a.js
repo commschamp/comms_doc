@@ -11,16 +11,15 @@ var searchData=
   ['lengthfrom_8',['lengthFrom',['../classcomms_1_1field_1_1Bundle.html#a3d79f3356d35185999d12f7c17833703',1,'comms::field::Bundle']]],
   ['lengthfromuntil_9',['lengthFromUntil',['../classcomms_1_1field_1_1Bundle.html#ade9b17a0fcb6d9dbc3815cf697f1c21e',1,'comms::field::Bundle']]],
   ['lengthimpl_10',['lengthImpl',['../classcomms_1_1Message.html#ad7ec1d8f1eb313d3fc4b21febe118f6e',1,'comms::Message::lengthImpl()'],['../classcomms_1_1MessageBase.html#a9bc67df1b7b19a2a4263173d3badf8b8',1,'comms::MessageBase::lengthImpl()']]],
-  ['lengthinfointerface_11',['LengthInfoInterface',['../structcomms_1_1option_1_1app_1_1LengthInfoInterface.html',1,'comms::option::app::LengthInfoInterface'],['../namespacecomms_1_1option.html#a64c4bb91a3a9511f8cffbd0af686f76e',1,'comms::option::LengthInfoInterface']]],
+  ['lengthinfointerface_11',['LengthInfoInterface',['../structcomms_1_1option_1_1app_1_1LengthInfoInterface.html',1,'comms::option::app']]],
   ['lengthuntil_12',['lengthUntil',['../classcomms_1_1field_1_1Bundle.html#aa2627a0221cf2ac3cc1a52d7aa3dce8a',1,'comms::field::Bundle']]],
   ['libraries_13',['Libraries',['../page_define_prot.html#page_define_prot_headers',1,'Headers and Libraries'],['../page_use_prot.html#page_use_prot_headers',1,'Headers and Libraries']]],
   ['library_14',['COMMS Library',['../index.html',1,'']]],
   ['linear_20switch_15',['Linear Switch',['../page_dispatch.html#page_dispatch_message_object_linear_switch',1,'Linear Switch'],['../page_dispatch.html#page_dispatch_message_type_linear_switch',1,'Linear Switch']]],
   ['linearswitch_16',['LinearSwitch',['../structcomms_1_1traits_1_1dispatch_1_1LinearSwitch.html',1,'comms::traits::dispatch']]],
-  ['list_17',['Deprecated List',['../deprecated.html',1,'']]],
-  ['list_20fields_18',['List Fields',['../page_field_tutorial.html#sec_field_tutorial_array_list',1,'Array List Fields'],['../page_use_prot.html#page_use_prot_fields_array_list',1,'Array List Fields']]],
-  ['lists_20and_20strings_19',['Customisation for Lists and Strings',['../page_use_prot.html#page_use_prot_fields_customisation_seq',1,'']]],
-  ['little_20',['Little',['../structcomms_1_1traits_1_1endian_1_1Little.html',1,'comms::traits::endian']]],
-  ['littleendian_21',['LittleEndian',['../namespacecomms_1_1option_1_1def.html#a66330f8128889c389fab37afe57d0eb4',1,'comms::option::def::LittleEndian'],['../namespacecomms_1_1option.html#aaca84c3e665e5df135bc41b4991c56dd',1,'comms::option::LittleEndian']]],
-  ['logic_22',['Custom Value Validation Logic',['../page_field_tutorial.html#sec_field_tutorial_common_options_validation',1,'']]]
+  ['list_20fields_17',['List Fields',['../page_field_tutorial.html#sec_field_tutorial_array_list',1,'Array List Fields'],['../page_use_prot.html#page_use_prot_fields_array_list',1,'Array List Fields']]],
+  ['lists_20and_20strings_18',['Customisation for Lists and Strings',['../page_use_prot.html#page_use_prot_fields_customisation_seq',1,'']]],
+  ['little_19',['Little',['../structcomms_1_1traits_1_1endian_1_1Little.html',1,'comms::traits::endian']]],
+  ['littleendian_20',['LittleEndian',['../namespacecomms_1_1option_1_1def.html#a66330f8128889c389fab37afe57d0eb4',1,'comms::option::def']]],
+  ['logic_21',['Custom Value Validation Logic',['../page_field_tutorial.html#sec_field_tutorial_common_options_validation',1,'']]]
 ];

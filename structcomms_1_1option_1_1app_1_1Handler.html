@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>COMMS: comms::option::app::Handler&lt; T &gt; Struct Template Reference</title>
+<title>COMMS: comms::option::app::Handler&lt; T, TRet &gt; Struct Template Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -76,17 +76,18 @@ $(function() {
 </div><!-- top -->
 <div id="doc-content">
 <div class="header">
-  <div class="headertitle"><div class="title">comms::option::app::Handler&lt; T &gt; Struct Template Reference</div></div>
+  <div class="headertitle"><div class="title">comms::option::app::Handler&lt; T, TRet &gt; Struct Template Reference</div></div>
 </div><!--header-->
 <div class="contents">
 
 <p><code>#include &quot;<a class="el" href="options_8h_source.html">comms/options.h</a>&quot;</code></p>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><div class="compoundTemplParams">template&lt;typename T&gt;<br />
-struct comms::option::app::Handler&lt; T &gt;</div><p>Option used to specify type of the message handler. </p>
+<div class="textblock"><div class="compoundTemplParams">template&lt;typename T, typename TRet = void&gt;<br />
+struct comms::option::app::Handler&lt; T, TRet &gt;</div><p>Option used to specify type of the message handler. </p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">T</td><td>Type of the handler. </td></tr>
+    <tr><td class="paramname">TRet</td><td>Return type of the <span class="tt">handle()</span> member functions inside the handler. </td></tr>
   </table>
   </dd>
 </dl>

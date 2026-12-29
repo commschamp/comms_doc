@@ -89,7 +89,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p><code>#include &quot;<a class="el" href="frame_2TransportValueLayer_8h_source.html">comms/frame/TransportValueLayer.h</a>&quot;</code></p>
+<p><code>#include &quot;<a class="el" href="TransportValueLayer_8h_source.html">comms/frame/TransportValueLayer.h</a>&quot;</code></p>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename TField, std::size_t TIdx, typename TNextLayer, typename... TOptions&gt;<br />
 class comms::frame::TransportValueLayer&lt; TField, TIdx, TNextLayer, TOptions &gt;</div><p>Frame layer that reads a value from transport wrapping and reassigns it to appropriate "extra transport" data member of the created message object. </p>
@@ -101,12 +101,13 @@ class comms::frame::TransportValueLayer&lt; TField, TIdx, TNextLayer, TOptions &
     <tr><td class="paramname">TOptions</td><td>Extending functionality options. Supported options are: <ul>
 <li><a class="el" href="structcomms_1_1option_1_1def_1_1ExtendingClass.html">comms::option::def::ExtendingClass</a> - Use this option to provide a class name of the extending class, which can be used to extend existing functionality. See also <a class="el" href="page_custom_transport_value_layer.html">Defining Custom Transport Value Frame Layer</a> tutorial page. </li>
 <li><a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerSuppressReadUntilDataSplitForcing.html">comms::option::def::FrameLayerSuppressReadUntilDataSplitForcing</a> - Use this option when there is a need to disable passing <a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerForceReadUntilDataSplit.html">comms::option::def::FrameLayerForceReadUntilDataSplit</a> option to the <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html">comms::frame::FrameLayerBase</a> base class. The passing of <a class="el" href="structcomms_1_1option_1_1def_1_1FrameLayerForceReadUntilDataSplit.html">comms::option::def::FrameLayerForceReadUntilDataSplit</a> option happens when the <a class="el" href="classcomms_1_1frame_1_1TransportValueLayer.html">comms::frame::TransportValueLayer</a> preceeds (wraps) <a class="el" href="classcomms_1_1frame_1_1MsgIdLayer.html">comms::frame::MsgIdLayer</a> and is unable to re-assign the read field value to the message object, because the latter hasn't been created yet. </li>
-<li><a class="el" href="structcomms_1_1option_1_1def_1_1PseudoValue.html">comms::option::def::PseudoValue</a> - Mark the handled value to be "pseudo" one, i.e. the field is not getting serialised. </li>
+<li><a class="el" href="structcomms_1_1option_1_1def_1_1PseudoValue.html">comms::option::def::PseudoValue</a> - Mark the handled value to be "pseudo" one, i.e. the field is not getting serialised.</li>
 </ul>
 </td></tr>
   </table>
   </dd>
 </dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespacecomms_1_1frame.html#a77f4c6afb5c8a0345b44566707b4c254">comms::frame::isTransportValueLayer()</a> </dd></dl>
 </div><div class="dynheader">
 Inheritance diagram for comms::frame::TransportValueLayer&lt; TField, TIdx, TNextLayer, TOptions &gt;:</div>
 <div class="dyncontent">
@@ -119,8 +120,8 @@ Inheritance diagram for comms::frame::TransportValueLayer&lt; TField, TIdx, TNex
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
-<tr class="memitem:a1c78f77af2f635146b4dc4edef30f19c" id="r_a1c78f77af2f635146b4dc4edef30f19c"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a1c78f77af2f635146b4dc4edef30f19c">AllFields</a></td></tr>
-<tr class="memdesc:a1c78f77af2f635146b4dc4edef30f19c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Type of all the fields of all the transport layers wrapped in std::tuple.  <br /></td></tr>
+<tr class="memitem:ac54ed36041218f2e999f1935b6f9df8f" id="r_ac54ed36041218f2e999f1935b6f9df8f"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac54ed36041218f2e999f1935b6f9df8f">AllFields</a></td></tr>
+<tr class="memdesc:ac54ed36041218f2e999f1935b6f9df8f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Type of all the fields of all the transport layers wrapped in std::tuple.  <br /></td></tr>
 <tr class="memitem:acc80991ee4ec52da289df5b9f14ebedd" id="r_acc80991ee4ec52da289df5b9f14ebedd"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#acc80991ee4ec52da289df5b9f14ebedd">AllMessages</a> = typename NextLayer::AllMessages</td></tr>
 <tr class="memdesc:acc80991ee4ec52da289df5b9f14ebedd"><td class="mdescLeft">&#160;</td><td class="mdescRight">All supported messages.  <br /></td></tr>
 <tr class="memitem:a27cf65ac2357c98908abf8614b392488" id="r_a27cf65ac2357c98908abf8614b392488"><td class="memItemLeft" align="right" valign="top"><a id="a27cf65ac2357c98908abf8614b392488" name="a27cf65ac2357c98908abf8614b392488"></a>
@@ -229,9 +230,9 @@ const <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#aac36d4f6d8
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
-<tr class="memitem:a88bfb24459f8ff76e4e6639eb89abc27" id="r_a88bfb24459f8ff76e4e6639eb89abc27"><td class="memTemplParams" colspan="2">template&lt;typename TAllFields&gt; </td></tr>
-<tr class="memitem:a88bfb24459f8ff76e4e6639eb89abc27 template"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a88bfb24459f8ff76e4e6639eb89abc27">accessCachedField</a> (TAllFields &amp;allFields) -&gt; decltype(std::get&lt; std::tuple_size&lt; typename std::decay&lt; TAllFields &gt;::type &gt;::value - std::tuple_size&lt; <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a1c78f77af2f635146b4dc4edef30f19c">AllFields</a> &gt;::value &gt;(allFields))</td></tr>
-<tr class="memdesc:a88bfb24459f8ff76e4e6639eb89abc27"><td class="mdescLeft">&#160;</td><td class="mdescRight">Access appropriate field from "cached" bundle of all the frame fields.  <br /></td></tr>
+<tr class="memitem:a12d36852459c5d96b4d0bdee443c0b6e" id="r_a12d36852459c5d96b4d0bdee443c0b6e"><td class="memTemplParams" colspan="2">template&lt;typename TAllFields&gt; </td></tr>
+<tr class="memitem:a12d36852459c5d96b4d0bdee443c0b6e template"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a12d36852459c5d96b4d0bdee443c0b6e">accessCachedField</a> (TAllFields &amp;allFields) -&gt; decltype(std::get&lt; std::tuple_size&lt; std::decay_t&lt; TAllFields &gt; &gt;::value - std::tuple_size&lt; <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac54ed36041218f2e999f1935b6f9df8f">AllFields</a> &gt;::value &gt;(allFields))</td></tr>
+<tr class="memdesc:a12d36852459c5d96b4d0bdee443c0b6e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Access appropriate field from "cached" bundle of all the frame fields.  <br /></td></tr>
 <tr class="memitem:a3dfe2826c179e40898af86e199502c66" id="r_a3dfe2826c179e40898af86e199502c66"><td class="memItemLeft" align="right" valign="top"><a id="a3dfe2826c179e40898af86e199502c66" name="a3dfe2826c179e40898af86e199502c66"></a>
 static constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>canSplitRead</b> ()</td></tr>
 <tr class="memdesc:a3dfe2826c179e40898af86e199502c66"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time check whether split read "until" and "from" data layer is allowed. <br /></td></tr>
@@ -242,7 +243,7 @@ static constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>canS
 <tr class="memdesc:aa2ea4b43b6382198446d1054027565da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Customising field length calculation.  <br /></td></tr>
 <tr class="memitem:a137b049de53963486a629b7798462de6" id="r_a137b049de53963486a629b7798462de6"><td class="memItemLeft" align="right" valign="top"><a id="a137b049de53963486a629b7798462de6" name="a137b049de53963486a629b7798462de6"></a>
 static constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>hasExtendingClass</b> ()</td></tr>
-<tr class="memdesc:a137b049de53963486a629b7798462de6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time inquiry of whether this class was extended via <a class="el" href="namespacecomms_1_1option.html#a567f42d3a3da81e57f2e26afcef2dd63">comms::option::ExtendingClass</a> option. <br /></td></tr>
+<tr class="memdesc:a137b049de53963486a629b7798462de6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time inquiry of whether this class was extended via <a class="el" href="structcomms_1_1option_1_1def_1_1ExtendingClass.html">comms::option::def::ExtendingClass</a> option. <br /></td></tr>
 <tr class="memitem:a1a6c0e5e92a263488ae7f0deae4cf675" id="r_a1a6c0e5e92a263488ae7f0deae4cf675"><td class="memItemLeft" align="right" valign="top"><a id="a1a6c0e5e92a263488ae7f0deae4cf675" name="a1a6c0e5e92a263488ae7f0deae4cf675"></a>
 static constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>hasPseudoValue</b> ()</td></tr>
 <tr class="memdesc:a1a6c0e5e92a263488ae7f0deae4cf675"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time inquiry of whether the <a class="el" href="structcomms_1_1option_1_1def_1_1PseudoValue.html">comms::option::def::PseudoValue</a> option has been used. <br /></td></tr>
@@ -291,28 +292,37 @@ Static Protected Member Functions</h2></td></tr>
 <tr class="memitem:a9630f2772ed40df4e17a5b2f8dc83ad1" id="r_a9630f2772ed40df4e17a5b2f8dc83ad1"><td class="memTemplParams" colspan="2">template&lt;typename TMsg&gt; </td></tr>
 <tr class="memitem:a9630f2772ed40df4e17a5b2f8dc83ad1 template"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9630f2772ed40df4e17a5b2f8dc83ad1">prepareFieldForWrite</a> (const TMsg &amp;msg, <a class="el" href="#a27cf65ac2357c98908abf8614b392488">Field</a> &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
 <tr class="memdesc:a9630f2772ed40df4e17a5b2f8dc83ad1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prepare field for writing.  <br /></td></tr>
-<tr class="memitem:a4e8e35332a9756e6db716f0829ad16e6" id="r_a4e8e35332a9756e6db716f0829ad16e6"><td class="memTemplParams" colspan="2">template&lt;typename TMsg&gt; </td></tr>
-<tr class="memitem:a4e8e35332a9756e6db716f0829ad16e6 template"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4e8e35332a9756e6db716f0829ad16e6">reassignFieldValue</a> (TMsg &amp;msg, const <a class="el" href="#a27cf65ac2357c98908abf8614b392488">Field</a> &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
-<tr class="memdesc:a4e8e35332a9756e6db716f0829ad16e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Re-assign the value from the input field to appropriate transport field in the message object.  <br /></td></tr>
 <tr class="memitem:adca278d06b818f3723eaf96b09e2e2b5" id="r_adca278d06b818f3723eaf96b09e2e2b5"><td class="memTemplParams" colspan="2">template&lt;typename TMsg&gt; </td></tr>
 <tr class="memitem:adca278d06b818f3723eaf96b09e2e2b5 template"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#adca278d06b818f3723eaf96b09e2e2b5">resetMsg</a> (TMsg &amp;msg)</td></tr>
 <tr class="memdesc:adca278d06b818f3723eaf96b09e2e2b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reset msg in case it is a smart pointer (<a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a68ac463b9d9c21a2fac144bbc1c5ca8c">MsgPtr</a>).  <br /></td></tr>
-<tr class="memitem:ad2251c4f9daad4588053c02993939875" id="r_ad2251c4f9daad4588053c02993939875"><td class="memTemplParams" colspan="2">template&lt;typename TMsg&gt; </td></tr>
-<tr class="memitem:ad2251c4f9daad4588053c02993939875 template"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ad2251c4f9daad4588053c02993939875">toMsgPtr</a> (TMsg &amp;msg) -&gt; decltype(toMsgPtrInternal(msg, MsgTypeTag&lt; typename std::decay&lt; decltype(msg)&gt;::type &gt;()))</td></tr>
-<tr class="memdesc:ad2251c4f9daad4588053c02993939875"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a pointer to the message object.  <br /></td></tr>
+<tr class="memitem:ac1eb7e9a4d4377b4380fa934365bd857" id="r_ac1eb7e9a4d4377b4380fa934365bd857"><td class="memTemplParams" colspan="2">template&lt;typename TMsg&gt; </td></tr>
+<tr class="memitem:ac1eb7e9a4d4377b4380fa934365bd857 template"><td class="memItemLeft" align="right" valign="top">static decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac1eb7e9a4d4377b4380fa934365bd857">toMsgPtr</a> (TMsg &amp;msg)</td></tr>
+<tr class="memdesc:ac1eb7e9a4d4377b4380fa934365bd857"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a pointer to the message object.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-related" class="groupheader"><a id="related" name="related"></a>
 Related Symbols</h2></td></tr>
 <tr><td class="ititle" colspan="2"><p>(Note that these are not member symbols.) </p>
 </td></tr>
-<tr class="memitem:aae9728a667e5272003d027abac684564" id="r_aae9728a667e5272003d027abac684564"><td class="memTemplParams" colspan="2"><a id="aae9728a667e5272003d027abac684564" name="aae9728a667e5272003d027abac684564"></a>
-template&lt;typename T&gt; </td></tr>
-<tr class="memitem:aae9728a667e5272003d027abac684564 template"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>isTransportValueLayer</b> ()</td></tr>
-<tr class="memdesc:aae9728a667e5272003d027abac684564"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time check of whether the provided type is a variant of <a class="el" href="classcomms_1_1frame_1_1TransportValueLayer.html">TransportValueLayer</a>. <br /></td></tr>
+<tr class="memitem:ad4a2f41b5dac5ddcd0c2d1df74b3e4f3" id="r_ad4a2f41b5dac5ddcd0c2d1df74b3e4f3"><td class="memTemplParams" colspan="2"><a id="ad4a2f41b5dac5ddcd0c2d1df74b3e4f3" name="ad4a2f41b5dac5ddcd0c2d1df74b3e4f3"></a>
+template&lt;typename TField, typename TNextLayer, typename TDerived, typename... TOptions&gt; </td></tr>
+<tr class="memitem:ad4a2f41b5dac5ddcd0c2d1df74b3e4f3 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><b>toFrameLayerBase</b> (const <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a0e53be1ef5c11213f30a591d0036a02a">FrameLayerBase</a>&lt; TField, TNextLayer, TDerived, TOptions... &gt; &amp;layer) -&gt; decltype(layer)</td></tr>
+<tr class="memdesc:ad4a2f41b5dac5ddcd0c2d1df74b3e4f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast protocol layer in order to have access to its internal types. <br /></td></tr>
+<tr class="memitem:af6fe8b1a9b389c50047de2255aaf5c76" id="r_af6fe8b1a9b389c50047de2255aaf5c76"><td class="memTemplParams" colspan="2"><a id="af6fe8b1a9b389c50047de2255aaf5c76" name="af6fe8b1a9b389c50047de2255aaf5c76"></a>
+template&lt;typename TField, typename TNextLayer, typename TDerived, typename... TOptions&gt; </td></tr>
+<tr class="memitem:af6fe8b1a9b389c50047de2255aaf5c76 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><b>toFrameLayerBase</b> (<a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a0e53be1ef5c11213f30a591d0036a02a">FrameLayerBase</a>&lt; TField, TNextLayer, TDerived, TOptions... &gt; &amp;layer) -&gt; decltype(layer)</td></tr>
+<tr class="memdesc:af6fe8b1a9b389c50047de2255aaf5c76"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast protocol layer in order to have access to its internal types. <br /></td></tr>
+<tr class="memitem:a5e7d7510a54ddc511a4e59301fc24b5e" id="r_a5e7d7510a54ddc511a4e59301fc24b5e"><td class="memTemplParams" colspan="2"><a id="a5e7d7510a54ddc511a4e59301fc24b5e" name="a5e7d7510a54ddc511a4e59301fc24b5e"></a>
+template&lt;typename TField, std::size_t TIdx, typename TNextLayer, typename... TOptions&gt; </td></tr>
+<tr class="memitem:a5e7d7510a54ddc511a4e59301fc24b5e template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><b>toFrameLayerBase</b> (const <a class="el" href="#a98233fe68f731c2c2855aabe73f5299e">TransportValueLayer</a>&lt; TField, TIdx, TNextLayer, TOptions... &gt; &amp;layer) -&gt; decltype(layer)</td></tr>
+<tr class="memdesc:a5e7d7510a54ddc511a4e59301fc24b5e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the layer definition to its parent <a class="el" href="classcomms_1_1frame_1_1TransportValueLayer.html">comms::frame::TransportValueLayer</a> type in order to have access to its internal types and functions. <br /></td></tr>
+<tr class="memitem:a758c794114632dbe45649223a6e0ab6f" id="r_a758c794114632dbe45649223a6e0ab6f"><td class="memTemplParams" colspan="2"><a id="a758c794114632dbe45649223a6e0ab6f" name="a758c794114632dbe45649223a6e0ab6f"></a>
+template&lt;typename TField, std::size_t TIdx, typename TNextLayer, typename... TOptions&gt; </td></tr>
+<tr class="memitem:a758c794114632dbe45649223a6e0ab6f template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><b>toFrameLayerBase</b> (<a class="el" href="#a98233fe68f731c2c2855aabe73f5299e">TransportValueLayer</a>&lt; TField, TIdx, TNextLayer, TOptions... &gt; &amp;layer) -&gt; decltype(layer)</td></tr>
+<tr class="memdesc:a758c794114632dbe45649223a6e0ab6f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the layer definition to its parent <a class="el" href="classcomms_1_1frame_1_1TransportValueLayer.html">comms::frame::TransportValueLayer</a> type in order to have access to its internal types and functions. <br /></td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
-<a id="a1c78f77af2f635146b4dc4edef30f19c" name="a1c78f77af2f635146b4dc4edef30f19c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1c78f77af2f635146b4dc4edef30f19c">&#9670;&#160;</a></span>AllFields</h2>
+<a id="ac54ed36041218f2e999f1935b6f9df8f" name="ac54ed36041218f2e999f1935b6f9df8f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac54ed36041218f2e999f1935b6f9df8f">&#9670;&#160;</a></span>AllFields</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -332,16 +342,17 @@ template&lt;typename TField, typename TNextLayer, typename TDerived, typename...
   </tr>
 </table>
 </div><div class="memdoc">
-<b>Initial value:</b><div class="fragment"><div class="line"> <span class="keyword">typename</span> std::decay&lt;</div>
-<div class="line">        <span class="keyword">decltype</span>(</div>
-<div class="line">            std::tuple_cat(</div>
-<div class="line">                std::declval&lt;std::tuple&lt;Field&gt; &gt;(),</div>
-<div class="line">                std::declval&lt;typename TNextLayer::AllFields&gt;())</div>
-<div class="line">            )</div>
-<div class="line">        &gt;::type</div>
+<b>Initial value:</b><div class="fragment"><div class="line"> </div>
+<div class="line">        std::decay_t&lt;</div>
+<div class="line">            <span class="keyword">decltype</span>(</div>
+<div class="line">                std::tuple_cat(</div>
+<div class="line">                    std::declval&lt;std::tuple&lt;Field&gt; &gt;(),</div>
+<div class="line">                    std::declval&lt;typename TNextLayer::AllFields&gt;())</div>
+<div class="line">                )</div>
+<div class="line">        &gt;</div>
 </div><!-- fragment -->
 <p>Type of all the fields of all the transport layers wrapped in std::tuple. </p>
-<p>The <a class="el" href="classcomms_1_1Field.html">Field</a> type is prepended to the <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a1c78f77af2f635146b4dc4edef30f19c">AllFields</a> type of the <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ae5e7cf7de9dc3d68ab6680376b5984fd">NextLayer</a> and reported as <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a1c78f77af2f635146b4dc4edef30f19c">AllFields</a> of this one. </p>
+<p>The <a class="el" href="classcomms_1_1Field.html">Field</a> type is prepended to the <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac54ed36041218f2e999f1935b6f9df8f">AllFields</a> type of the <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ae5e7cf7de9dc3d68ab6680376b5984fd">NextLayer</a> and reported as <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac54ed36041218f2e999f1935b6f9df8f">AllFields</a> of this one. </p>
 
 </div>
 </div>
@@ -427,8 +438,8 @@ template&lt;typename TField, typename TNextLayer, typename TDerived, typename...
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a88bfb24459f8ff76e4e6639eb89abc27" name="a88bfb24459f8ff76e4e6639eb89abc27"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a88bfb24459f8ff76e4e6639eb89abc27">&#9670;&#160;</a></span>accessCachedField()</h2>
+<a id="a12d36852459c5d96b4d0bdee443c0b6e" name="a12d36852459c5d96b4d0bdee443c0b6e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a12d36852459c5d96b4d0bdee443c0b6e">&#9670;&#160;</a></span>accessCachedField()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -444,7 +455,7 @@ template&lt;typename TAllFields&gt; </div>
           <td class="memname">auto <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html">comms::frame::FrameLayerBase</a>&lt; TField, TNextLayer, TDerived, TOptions &gt;::accessCachedField </td>
           <td>(</td>
           <td class="paramtype">TAllFields &amp;</td>          <td class="paramname"><span class="paramname"><em>allFields</em></span></td><td>)</td>
-          <td>-&gt;decltype(std::get&lt; std::tuple_size&lt; typenamestd::decay&lt; TAllFields &gt;::type &gt;::value-std::tuple_size&lt; <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a1c78f77af2f635146b4dc4edef30f19c">AllFields</a> &gt;::value &gt;(allFields))</td>
+          <td>-&gt;decltype(std::get&lt; std::tuple_size&lt; std::decay_t&lt; TAllFields &gt; &gt;::value-std::tuple_size&lt; <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac54ed36041218f2e999f1935b6f9df8f">AllFields</a> &gt;::value &gt;(allFields))</td>
         </tr>
       </table>
   </td>
@@ -1245,8 +1256,8 @@ template&lt;typename TMsg, typename TIter, typename... TExtraValues&gt; </div>
 <div class="line">    ... <span class="comment">// internal logic after next layer read if applicable</span></div>
 <div class="line">    <span class="keywordflow">return</span> es;</div>
 <div class="line">};</div>
-<div class="ttc" id="aclasscomms_1_1frame_1_1TransportValueLayer_html_a05f23bd244b45bf4f3ee7121ee424cb2"><div class="ttname"><a href="#a05f23bd244b45bf4f3ee7121ee424cb2">comms::frame::TransportValueLayer::doRead</a></div><div class="ttdeci">comms::ErrorStatus doRead(Field &amp;field, TMsg &amp;msg, TIter &amp;iter, std::size_t size, TNextLayerReader &amp;&amp;nextLayerReader, TExtraValues... extraValues)</div><div class="ttdoc">Customized read functionality, invoked by read().</div><div class="ttdef"><b>Definition</b> TransportValueLayer.h:139</div></div>
-<div class="ttc" id="aclasscomms_1_1frame_1_1TransportValueLayer_html_a27cf65ac2357c98908abf8614b392488"><div class="ttname"><a href="#a27cf65ac2357c98908abf8614b392488">comms::frame::TransportValueLayer::Field</a></div><div class="ttdeci">typename BaseImpl::Field Field</div><div class="ttdoc">Type of the field object used to read/write &quot;sync&quot; value.</div><div class="ttdef"><b>Definition</b> TransportValueLayer.h:77</div></div>
+<div class="ttc" id="aclasscomms_1_1frame_1_1TransportValueLayer_html_a05f23bd244b45bf4f3ee7121ee424cb2"><div class="ttname"><a href="#a05f23bd244b45bf4f3ee7121ee424cb2">comms::frame::TransportValueLayer::doRead</a></div><div class="ttdeci">comms::ErrorStatus doRead(Field &amp;field, TMsg &amp;msg, TIter &amp;iter, std::size_t size, TNextLayerReader &amp;&amp;nextLayerReader, TExtraValues... extraValues)</div><div class="ttdoc">Customized read functionality, invoked by read().</div><div class="ttdef"><b>Definition</b> TransportValueLayer.h:141</div></div>
+<div class="ttc" id="aclasscomms_1_1frame_1_1TransportValueLayer_html_a27cf65ac2357c98908abf8614b392488"><div class="ttname"><a href="#a27cf65ac2357c98908abf8614b392488">comms::frame::TransportValueLayer::Field</a></div><div class="ttdeci">typename BaseImpl::Field Field</div><div class="ttdoc">Type of the field object used to read/write &quot;sync&quot; value.</div><div class="ttdef"><b>Definition</b> TransportValueLayer.h:79</div></div>
 <div class="ttc" id="anamespacecomms_1_1field_html"><div class="ttname"><a href="namespacecomms_1_1field.html">comms::field</a></div><div class="ttdoc">Namespace that contains definitions of all message fields.</div></div>
 <div class="ttc" id="anamespacecomms_html_a0a259a03d68bce98b4a129fb34aaa2e1"><div class="ttname"><a href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1">comms::ErrorStatus</a></div><div class="ttdeci">ErrorStatus</div><div class="ttdoc">Error statuses reported by the Communication module.</div><div class="ttdef"><b>Definition</b> ErrorStatus.h:19</div></div>
 </div><!-- fragment --><p> The signature of the <b>nextLayerReader.read()</b> function is the same as the signature of this <b><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#acba89d4affe6bec7637ee8c0b82b358d" title="Deserialise message from the input data sequence.">read()</a></b> member function. The implemented <b><a class="el" href="#a05f23bd244b45bf4f3ee7121ee424cb2" title="Customized read functionality, invoked by read().">doRead()</a></b> member function also may use the following inherited protected member to set values of variadic parameters in case they are provided. </p><ul>
@@ -1328,7 +1339,7 @@ template&lt;typename TAllFields, typename TMsg, typename TIter, typename... TExt
 <p>Deserialise message from the input data sequence while caching the read transport information fields. </p>
 <p>Very similar to <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#acba89d4affe6bec7637ee8c0b82b358d">read()</a> member function, but adds "allFields" parameter to store read transport information fields. The function will also invoke the same <b><a class="el" href="#a05f23bd244b45bf4f3ee7121ee424cb2" title="Customized read functionality, invoked by read().">doRead()</a></b> member function provided by the derived class, as described with <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#acba89d4affe6bec7637ee8c0b82b358d">read()</a>. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">TAllFields</td><td>std::tuple of all the transport fields, must be <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a1c78f77af2f635146b4dc4edef30f19c">AllFields</a> type defined in the last layer class that defines frame. </td></tr>
+    <tr><td class="paramname">TAllFields</td><td>std::tuple of all the transport fields, must be <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac54ed36041218f2e999f1935b6f9df8f">AllFields</a> type defined in the last layer class that defines frame. </td></tr>
     <tr><td class="paramname">TMsg</td><td>Type of <b>msg</b> parameter. </td></tr>
     <tr><td class="paramname">TIter</td><td>Type of iterator used for reading. </td></tr>
   </table>
@@ -1336,7 +1347,7 @@ template&lt;typename TAllFields, typename TMsg, typename TIter, typename... TExt
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[out]</td><td class="paramname">allFields</td><td>Reference to the std::tuple object that wraps all transport fields (<a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a1c78f77af2f635146b4dc4edef30f19c">AllFields</a> type of the last protocol layer class). </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">allFields</td><td>Reference to the std::tuple object that wraps all transport fields (<a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac54ed36041218f2e999f1935b6f9df8f">AllFields</a> type of the last protocol layer class). </td></tr>
     <tr><td class="paramdir">[in,out]</td><td class="paramname">msg</td><td>Reference to smart pointer, that already holds or will hold allocated message object, or reference to actual message object (which extends <a class="el" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>). </td></tr>
     <tr><td class="paramdir">[in,out]</td><td class="paramname">iter</td><td>Iterator used for reading. </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">size</td><td>Number of bytes available for reading. </td></tr>
@@ -1473,7 +1484,7 @@ template&lt;typename TAllFields, typename TMsg, typename TIter, typename... TExt
 <p>Finalise the read operation by reading the message payload while caching the read transport information fields. </p>
 <p>Should be called to finalise the read operation started by <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a77f6e959f54ce0b2129a62bd3559fc3d">readUntilDataFieldsCached()</a>. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">TAllFields</td><td>std::tuple of all the transport fields, must be <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a1c78f77af2f635146b4dc4edef30f19c">AllFields</a> type defined in the last layer class that defines frame. </td></tr>
+    <tr><td class="paramname">TAllFields</td><td>std::tuple of all the transport fields, must be <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac54ed36041218f2e999f1935b6f9df8f">AllFields</a> type defined in the last layer class that defines frame. </td></tr>
     <tr><td class="paramname">TMsg</td><td>Type of <b>msg</b> parameter </td></tr>
     <tr><td class="paramname">TIter</td><td>Type of iterator used for reading. </td></tr>
   </table>
@@ -1481,7 +1492,7 @@ template&lt;typename TAllFields, typename TMsg, typename TIter, typename... TExt
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[out]</td><td class="paramname">allFields</td><td>Reference to the std::tuple object that wraps all transport fields (<a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a1c78f77af2f635146b4dc4edef30f19c">AllFields</a> type of the last protocol layer class). </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">allFields</td><td>Reference to the std::tuple object that wraps all transport fields (<a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac54ed36041218f2e999f1935b6f9df8f">AllFields</a> type of the last protocol layer class). </td></tr>
     <tr><td class="paramdir">[in,out]</td><td class="paramname">msg</td><td>Reference to smart pointer, that already holds or will hold allocated message object, or reference to actual message object (which extends <a class="el" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>). </td></tr>
     <tr><td class="paramdir">[in,out]</td><td class="paramname">iter</td><td>Iterator used for reading. </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">size</td><td>Number of bytes available for reading. </td></tr>
@@ -1620,7 +1631,7 @@ template&lt;typename TAllFields, typename TMsg, typename TIter, typename... TExt
 <p>Perform read of data fields until data layer (message payload) while caching the read transport information fields. </p>
 <p>Very similar to <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a66e572e2e9ade86b1152dc8523d4d5a2">readUntilData()</a> member function, but adds "allFields" parameter to store read transport information fields. The function will also invoke the same <b><a class="el" href="#a05f23bd244b45bf4f3ee7121ee424cb2" title="Customized read functionality, invoked by read().">doRead()</a></b> member function provided by the derived class, as described with <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#acba89d4affe6bec7637ee8c0b82b358d">read()</a>. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">TAllFields</td><td>std::tuple of all the transport fields, must be <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a1c78f77af2f635146b4dc4edef30f19c">AllFields</a> type defined in the last layer class that defines frame. </td></tr>
+    <tr><td class="paramname">TAllFields</td><td>std::tuple of all the transport fields, must be <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac54ed36041218f2e999f1935b6f9df8f">AllFields</a> type defined in the last layer class that defines frame. </td></tr>
     <tr><td class="paramname">TMsg</td><td>Type of <b>msg</b> parameter </td></tr>
     <tr><td class="paramname">TIter</td><td>Type of iterator used for reading. </td></tr>
   </table>
@@ -1628,7 +1639,7 @@ template&lt;typename TAllFields, typename TMsg, typename TIter, typename... TExt
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[out]</td><td class="paramname">allFields</td><td>Reference to the std::tuple object that wraps all transport fields (<a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a1c78f77af2f635146b4dc4edef30f19c">AllFields</a> type of the last protocol layer class). </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">allFields</td><td>Reference to the std::tuple object that wraps all transport fields (<a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac54ed36041218f2e999f1935b6f9df8f">AllFields</a> type of the last protocol layer class). </td></tr>
     <tr><td class="paramdir">[in,out]</td><td class="paramname">msg</td><td>Reference to smart pointer, that already holds or will hold allocated message object, or reference to actual message object (which extends <a class="el" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>). </td></tr>
     <tr><td class="paramdir">[in,out]</td><td class="paramname">iter</td><td>Iterator used for reading. </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">size</td><td>Number of bytes available for reading. </td></tr>
@@ -1643,50 +1654,6 @@ template&lt;typename TAllFields, typename TMsg, typename TIter, typename... TExt
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Status of the operation. </dd></dl>
-
-</div>
-</div>
-<a id="a4e8e35332a9756e6db716f0829ad16e6" name="a4e8e35332a9756e6db716f0829ad16e6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4e8e35332a9756e6db716f0829ad16e6">&#9670;&#160;</a></span>reassignFieldValue()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;typename TField, std::size_t TIdx, typename TNextLayer, typename... TOptions&gt; </div>
-<div class="memtemplate">
-template&lt;typename TMsg&gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">void <a class="el" href="classcomms_1_1frame_1_1TransportValueLayer.html">comms::frame::TransportValueLayer</a>&lt; TField, TIdx, TNextLayer, TOptions &gt;::reassignFieldValue </td>
-          <td>(</td>
-          <td class="paramtype">TMsg &amp;</td>          <td class="paramname"><span class="paramname"><em>msg</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const <a class="el" href="#a27cf65ac2357c98908abf8614b392488">Field</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>field</em></span>&#160;)</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel protected">protected</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Re-assign the value from the input field to appropriate transport field in the message object. </p>
-<p>Default implementation just assigns to the field accessed using <b>TIdx</b> index passed as the template argument to the class definition.<br  />
- May be overridden by the extending class if some complex functionality is required. </p><dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramdir">[out]</td><td class="paramname">msg</td><td>Reference to the created message object </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">field</td><td><a class="el" href="classcomms_1_1Field.html" title="Base class to all the field classes.">Field</a>, value of which needs to be re-assigned </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000007">Deprecated</a></b></dt><dd>Use <a class="el" href="#ab4cafa9ea4cddd024b6b6f777cbf614c">reassignFieldValueToMsg()</a> instead. </dd></dl>
 
 </div>
 </div>
@@ -1894,8 +1861,8 @@ template&lt;typename... TExtraValues&gt; </div>
 
 </div>
 </div>
-<a id="ad2251c4f9daad4588053c02993939875" name="ad2251c4f9daad4588053c02993939875"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad2251c4f9daad4588053c02993939875">&#9670;&#160;</a></span>toMsgPtr()</h2>
+<a id="ac1eb7e9a4d4377b4380fa934365bd857" name="ac1eb7e9a4d4377b4380fa934365bd857"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac1eb7e9a4d4377b4380fa934365bd857">&#9670;&#160;</a></span>toMsgPtr()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1908,10 +1875,10 @@ template&lt;typename TMsg&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">auto <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html">comms::frame::FrameLayerBase</a>&lt; TField, TNextLayer, TDerived, TOptions &gt;::toMsgPtr </td>
+          <td class="memname">decltype(auto) <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html">comms::frame::FrameLayerBase</a>&lt; TField, TNextLayer, TDerived, TOptions &gt;::toMsgPtr </td>
           <td>(</td>
           <td class="paramtype">TMsg &amp;</td>          <td class="paramname"><span class="paramname"><em>msg</em></span></td><td>)</td>
-          <td>-&gt;decltype(toMsgPtrInternal(msg, MsgTypeTag&lt; typenamestd::decay&lt; decltype(msg)&gt;::type &gt;()))</td>
+          <td></td>
         </tr>
       </table>
   </td>
@@ -2026,7 +1993,7 @@ template&lt;typename TIter&gt; </div>
 <div class="line">    ... <span class="comment">// internal logic after next layer write if applicable</span></div>
 <div class="line">    <span class="keywordflow">return</span> es;</div>
 <div class="line">};</div>
-<div class="ttc" id="aclasscomms_1_1frame_1_1FrameLayerBase_html_aa0948d39fa0c0ec936597a0115b5ec04"><div class="ttname"><a href="classcomms_1_1frame_1_1FrameLayerBase.html#aa0948d39fa0c0ec936597a0115b5ec04">comms::frame::FrameLayerBase::doUpdate</a></div><div class="ttdeci">comms::ErrorStatus doUpdate(Field &amp;field, TIter &amp;iter, std::size_t size, TNextLayerUpdater &amp;&amp;nextLayerUpdater) const</div><div class="ttdoc">Default implementation of the &quot;update&quot; functaionality.</div><div class="ttdef"><b>Definition</b> FrameLayerBase.h:715</div></div>
+<div class="ttc" id="aclasscomms_1_1frame_1_1FrameLayerBase_html_aa0948d39fa0c0ec936597a0115b5ec04"><div class="ttname"><a href="classcomms_1_1frame_1_1FrameLayerBase.html#aa0948d39fa0c0ec936597a0115b5ec04">comms::frame::FrameLayerBase::doUpdate</a></div><div class="ttdeci">comms::ErrorStatus doUpdate(Field &amp;field, TIter &amp;iter, std::size_t size, TNextLayerUpdater &amp;&amp;nextLayerUpdater) const</div><div class="ttdoc">Default implementation of the &quot;update&quot; functaionality.</div><div class="ttdef"><b>Definition</b> FrameLayerBase.h:716</div></div>
 </div><!-- fragment --><p> The signature of the <b>nextLayerUpdater.update()</b> function is the same as the signature of this <b><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a18fb6a05acc5d1091b7c8e419d06cb59" title="Update recently written (using write()) message contents data.">update()</a></b> member function. </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in,out]</td><td class="paramname">iter</td><td>Any random access iterator. </td></tr>
@@ -2083,7 +2050,7 @@ template&lt;typename TAllFields, typename TMsg, typename TIter&gt; </div>
 <p>Very similar to other <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a3ef60b383ca7c874cb16f69c70814c42">updateFieldsCached()</a> member function, but adds "msg" parameter to access message object if needed.<br  />
  The function will also invoke the same <b><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#aa0948d39fa0c0ec936597a0115b5ec04" title="Default implementation of the &quot;update&quot; functaionality.">doUpdate()</a></b> member function provided by the derived class, as described with <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a13f74156f9545929fb01967ff9e10da2">write()</a>. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">TAllFields</td><td>std::tuple of all the transport fields, must be <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a1c78f77af2f635146b4dc4edef30f19c">AllFields</a> type defined in the last layer class that defines frame. </td></tr>
+    <tr><td class="paramname">TAllFields</td><td>std::tuple of all the transport fields, must be <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac54ed36041218f2e999f1935b6f9df8f">AllFields</a> type defined in the last layer class that defines frame. </td></tr>
     <tr><td class="paramname">TMsg</td><td>Type of <b>msg</b> parameter. </td></tr>
     <tr><td class="paramname">TIter</td><td>Type of the random access iterator. </td></tr>
   </table>
@@ -2091,7 +2058,7 @@ template&lt;typename TAllFields, typename TMsg, typename TIter&gt; </div>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[out]</td><td class="paramname">allFields</td><td>Reference to the std::tuple object that wraps all transport fields (<a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a1c78f77af2f635146b4dc4edef30f19c">AllFields</a> type of the last protocol layer class). </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">allFields</td><td>Reference to the std::tuple object that wraps all transport fields (<a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac54ed36041218f2e999f1935b6f9df8f">AllFields</a> type of the last protocol layer class). </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">msg</td><td>Reference to recently written message object. </td></tr>
     <tr><td class="paramdir">[in,out]</td><td class="paramname">iter</td><td>Random access iterator to the written data. </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">size</td><td>Number of bytes that have been written using <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a2b4866367d16932a2a0a6632c7e2c3fd" title="Serialise message into output data sequence while caching the written transport information fields.">writeFieldsCached()</a>. </td></tr>
@@ -2142,14 +2109,14 @@ template&lt;typename TAllFields, typename TIter&gt; </div>
 <p>Very similar to <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a18fb6a05acc5d1091b7c8e419d06cb59">update()</a> member function, but adds "allFields" parameter to store raw data of the message.<br  />
  The function will also invoke the same <b><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#aa0948d39fa0c0ec936597a0115b5ec04" title="Default implementation of the &quot;update&quot; functaionality.">doUpdate()</a></b> member function provided by the derived class, as described with <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a13f74156f9545929fb01967ff9e10da2">write()</a>. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">TAllFields</td><td>std::tuple of all the transport fields, must be <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a1c78f77af2f635146b4dc4edef30f19c">AllFields</a> type defined in the last layer class that defines frame. </td></tr>
+    <tr><td class="paramname">TAllFields</td><td>std::tuple of all the transport fields, must be <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac54ed36041218f2e999f1935b6f9df8f">AllFields</a> type defined in the last layer class that defines frame. </td></tr>
     <tr><td class="paramname">TIter</td><td>Type of the random access iterator. </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[out]</td><td class="paramname">allFields</td><td>Reference to the std::tuple object that wraps all transport fields (<a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a1c78f77af2f635146b4dc4edef30f19c">AllFields</a> type of the last protocol layer class). </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">allFields</td><td>Reference to the std::tuple object that wraps all transport fields (<a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac54ed36041218f2e999f1935b6f9df8f">AllFields</a> type of the last protocol layer class). </td></tr>
     <tr><td class="paramdir">[in,out]</td><td class="paramname">iter</td><td>Random access iterator to the written data. </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">size</td><td>Number of bytes that have been written using <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a2b4866367d16932a2a0a6632c7e2c3fd" title="Serialise message into output data sequence while caching the written transport information fields.">writeFieldsCached()</a>. </td></tr>
   </table>
@@ -2305,7 +2272,7 @@ template&lt;typename TMsg, typename TIter&gt; </div>
 <div class="line">    ... <span class="comment">// internal logic after next layer write if applicable</span></div>
 <div class="line">    <span class="keywordflow">return</span> es;</div>
 <div class="line">};</div>
-<div class="ttc" id="aclasscomms_1_1frame_1_1TransportValueLayer_html_adfba3f74b8fc6cef2cd321c851e093d6"><div class="ttname"><a href="#adfba3f74b8fc6cef2cd321c851e093d6">comms::frame::TransportValueLayer::doWrite</a></div><div class="ttdeci">comms::ErrorStatus doWrite(Field &amp;field, const TMsg &amp;msg, TIter &amp;iter, std::size_t size, TNextLayerWriter &amp;&amp;nextLayerWriter) const</div><div class="ttdoc">Customized write functionality, invoked by write().</div><div class="ttdef"><b>Definition</b> TransportValueLayer.h:195</div></div>
+<div class="ttc" id="aclasscomms_1_1frame_1_1TransportValueLayer_html_adfba3f74b8fc6cef2cd321c851e093d6"><div class="ttname"><a href="#adfba3f74b8fc6cef2cd321c851e093d6">comms::frame::TransportValueLayer::doWrite</a></div><div class="ttdeci">comms::ErrorStatus doWrite(Field &amp;field, const TMsg &amp;msg, TIter &amp;iter, std::size_t size, TNextLayerWriter &amp;&amp;nextLayerWriter) const</div><div class="ttdoc">Customized write functionality, invoked by write().</div><div class="ttdef"><b>Definition</b> TransportValueLayer.h:197</div></div>
 </div><!-- fragment --><p> The signature of the <b>nextLayerWriter.write()</b> function is the same as the signature of this <b><a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a13f74156f9545929fb01967ff9e10da2" title="Serialise message into output data sequence.">write()</a></b> member function. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">TMsg</td><td>Type of the message being written. </td></tr>
@@ -2372,7 +2339,7 @@ template&lt;typename TAllFields, typename TMsg, typename TIter&gt; </div>
 <p>Serialise message into output data sequence while caching the written transport information fields. </p>
 <p>Very similar to <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a13f74156f9545929fb01967ff9e10da2">write()</a> member function, but adds "allFields" parameter to store raw data of the message. The function will also invoke the same <b><a class="el" href="#adfba3f74b8fc6cef2cd321c851e093d6" title="Customized write functionality, invoked by write().">doWrite()</a></b> member function provided by the derived class, as described with <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a13f74156f9545929fb01967ff9e10da2">write()</a>. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">TAllFields</td><td>std::tuple of all the transport fields, must be <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a1c78f77af2f635146b4dc4edef30f19c">AllFields</a> type defined in the last layer class that defines frame. </td></tr>
+    <tr><td class="paramname">TAllFields</td><td>std::tuple of all the transport fields, must be <a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac54ed36041218f2e999f1935b6f9df8f">AllFields</a> type defined in the last layer class that defines frame. </td></tr>
     <tr><td class="paramname">TMsg</td><td>Type of the message being written. </td></tr>
     <tr><td class="paramname">TIter</td><td>Type of iterator used for writing. </td></tr>
   </table>
@@ -2380,7 +2347,7 @@ template&lt;typename TAllFields, typename TMsg, typename TIter&gt; </div>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[out]</td><td class="paramname">allFields</td><td>Reference to the std::tuple object that wraps all transport fields (<a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#a1c78f77af2f635146b4dc4edef30f19c">AllFields</a> type of the last protocol layer class). </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">allFields</td><td>Reference to the std::tuple object that wraps all transport fields (<a class="el" href="classcomms_1_1frame_1_1FrameLayerBase.html#ac54ed36041218f2e999f1935b6f9df8f">AllFields</a> type of the last protocol layer class). </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">msg</td><td>Reference to the message object that is being written, </td></tr>
     <tr><td class="paramdir">[in,out]</td><td class="paramname">iter</td><td>Iterator used for writing. </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">size</td><td>Max number of bytes that can be written. </td></tr>
@@ -2393,7 +2360,7 @@ template&lt;typename TAllFields, typename TMsg, typename TIter&gt; </div>
 </div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li>include/comms/frame/details/<a class="el" href="TransportValueLayerBase_8h_source.html">TransportValueLayerBase.h</a></li>
-<li>include/comms/frame/<a class="el" href="frame_2TransportValueLayer_8h_source.html">TransportValueLayer.h</a></li>
+<li>include/comms/frame/<a class="el" href="TransportValueLayer_8h_source.html">TransportValueLayer.h</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

@@ -107,39 +107,37 @@ $(function() {
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>{</div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <span class="keyword">using </span>BaseImpl = TBase;</div>
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <span class="keyword">using </span>ValueType = <span class="keyword">typename</span> BaseImpl::ValueType;</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <span class="keywordtype">bool</span> valid()<span class="keyword"> const</span></div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="keyword">    </span>{</div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>        <span class="keywordflow">if</span> (m_entered) {</div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>            <span class="keywordflow">return</span> BaseImpl::valid();</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        }</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>        m_entered = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>        <span class="keyword">auto</span> onExit =</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>            <a class="code hl_function" href="classcomms_1_1util_1_1ScopeGuard.html#ab28065061c97acdea5eb567b64ed6a89">comms::util::makeScopeGuard</a>(</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>                [<span class="keyword">this</span>]()</div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>                {</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>                    m_entered = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>                });</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>        <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span><span class="keyword">const </span>TActField*<span class="keyword">&gt;</span>(<span class="keyword">this</span>)-&gt;valid();</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    }</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keyword">mutable</span> <span class="keywordtype">bool</span> m_entered = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>};</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <span class="keywordtype">bool</span> valid()<span class="keyword"> const</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="keyword">    </span>{</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>        <span class="keywordflow">if</span> (m_entered) {</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>            <span class="keywordflow">return</span> BaseImpl::valid();</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>        }</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        m_entered = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>        <span class="keyword">auto</span> onExit =</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>            <a class="code hl_function" href="namespacecomms_1_1util.html#ab6d775f04a491926b020b2b939332b92">comms::util::makeScopeGuard</a>(</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>                [<span class="keyword">this</span>]()</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>                {</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>                    m_entered = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>                });</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span><span class="keyword">const </span>TActField*<span class="keyword">&gt;</span>(<span class="keyword">this</span>)-&gt;valid();</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    }</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <span class="keyword">mutable</span> <span class="keywordtype">bool</span> m_entered = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>};</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>}  <span class="comment">// namespace adapter</span></div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>}  <span class="comment">// namespace adapter</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>}  <span class="comment">// namespace field</span></div>
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>}  <span class="comment">// namespace field</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>}  <span class="comment">// namespace comms</span></div>
 <div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span> </div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>}  <span class="comment">// namespace comms</span></div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span> </div>
 <div class="ttc" id="aScopeGuard_8h_html"><div class="ttname"><a href="ScopeGuard_8h.html">ScopeGuard.h</a></div><div class="ttdoc">Contains definition of the &quot;Scope Guard&quot; idiom, see comms::util::ScopeGuard.</div></div>
 <div class="ttc" id="acast_8h_html"><div class="ttname"><a href="cast_8h.html">cast.h</a></div><div class="ttdoc">Contains definition of various casts.</div></div>
-<div class="ttc" id="aclasscomms_1_1util_1_1ScopeGuard_html_ab28065061c97acdea5eb567b64ed6a89"><div class="ttname"><a href="classcomms_1_1util_1_1ScopeGuard.html#ab28065061c97acdea5eb567b64ed6a89">comms::util::ScopeGuard::makeScopeGuard</a></div><div class="ttdeci">ScopeGuard&lt; TFunctor &gt; makeScopeGuard(TFunctor &amp;&amp;func)</div><div class="ttdoc">Create scope guard with provided functor.</div><div class="ttdef"><b>Definition</b> ScopeGuard.h:130</div></div>
 <div class="ttc" id="anamespacecomms_1_1field_html"><div class="ttname"><a href="namespacecomms_1_1field.html">comms::field</a></div><div class="ttdoc">Namespace that contains definitions of all message fields.</div></div>
+<div class="ttc" id="anamespacecomms_1_1util_html_ab6d775f04a491926b020b2b939332b92"><div class="ttname"><a href="namespacecomms_1_1util.html#ab6d775f04a491926b020b2b939332b92">comms::util::makeScopeGuard</a></div><div class="ttdeci">ScopeGuard&lt; TFunctor &gt; makeScopeGuard(TFunctor &amp;&amp;func)</div><div class="ttdoc">Create scope guard with provided functor.</div><div class="ttdef"><b>Definition</b> ScopeGuard.h:131</div></div>
 <div class="ttc" id="anamespacecomms_html"><div class="ttname"><a href="namespacecomms.html">comms</a></div><div class="ttdoc">Main namespace for all classes / functions of COMMS library.</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->

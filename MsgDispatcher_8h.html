@@ -78,14 +78,16 @@ $(function() {
 <div class="header">
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
-<a href="#namespaces">Namespaces</a>  </div>
+<a href="#namespaces">Namespaces</a> &#124;
+<a href="#func-members">Functions</a>  </div>
   <div class="headertitle"><div class="title">MsgDispatcher.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
 
 <p>Contains definition of MsgDispatcher class which facilitates dispatching of message object to appropriate handler.  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &quot;comms/details/MsgDispatcherOptionsParser.h&quot;</code><br />
+<div class="textblock"><code>#include &quot;comms/details/MsgDispatcherDetect.h&quot;</code><br />
+<code>#include &quot;comms/details/MsgDispatcherOptionsParser.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="dispatch_8h_source.html">comms/dispatch.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="Message_8h_source.html">comms/Message.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="traits_8h_source.html">comms/traits.h</a>&quot;</code><br />
@@ -105,6 +107,13 @@ Classes</h2></td></tr>
 Namespaces</h2></td></tr>
 <tr class="memitem:comms" id="r_comms"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacecomms.html">comms</a></td></tr>
 <tr class="memdesc:namespacecomms"><td class="mdescLeft">&#160;</td><td class="mdescRight">Main namespace for all classes / functions of COMMS library. <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Functions</h2></td></tr>
+<tr class="memitem:af25a730e67ac3fc73a59c9859db143d1" id="r_af25a730e67ac3fc73a59c9859db143d1"><td class="memTemplParams" colspan="2"><a id="af25a730e67ac3fc73a59c9859db143d1" name="af25a730e67ac3fc73a59c9859db143d1"></a>
+template&lt;typename T&gt; </td></tr>
+<tr class="memitem:af25a730e67ac3fc73a59c9859db143d1 template"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>comms::isMsgDispatcher</b> ()</td></tr>
+<tr class="memdesc:af25a730e67ac3fc73a59c9859db143d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time check whether the provided class is a variant of <a class="el" href="classcomms_1_1MsgDispatcher.html">comms::MsgDispatcher</a>. <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Contains definition of MsgDispatcher class which facilitates dispatching of message object to appropriate handler. </p>

@@ -116,67 +116,49 @@ $(function() {
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="keyword">using </span>ValueType = <span class="keyword">typename</span> BaseImpl::ValueType;</div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keyword">static_assert</span>(</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>        std::is_integral&lt;ValueType&gt;::value || std::is_enum&lt;ValueType&gt;::value || std::is_floating_point&lt;ValueType&gt;::value,</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>        std::is_integral_v&lt;ValueType&gt; || std::is_enum_v&lt;ValueType&gt; || std::is_floating_point_v&lt;ValueType&gt;,</div>
 <div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>        <span class="stringliteral">&quot;Only numeric fields are supported for multi range validation.&quot;</span>);</div>
 <div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    NumValueMultiRangeValidatorAdapter() = <span class="keywordflow">default</span>;</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <span class="keyword">explicit</span> NumValueMultiRangeValidatorAdapter(<span class="keyword">const</span> ValueType&amp; val)</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>      : BaseImpl(val)</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    {</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    }</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <span class="keyword">explicit</span> NumValueMultiRangeValidatorAdapter(ValueType&amp;&amp; val)</div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>      : BaseImpl(std::move(val))</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    {</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    }</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="keywordtype">bool</span> valid()<span class="keyword"> const</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="keyword">    </span>{</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        <span class="keywordflow">return</span> BaseImpl::valid() &amp;&amp;</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>               <a class="code hl_function" href="namespacecomms_1_1util.html#a00e3842066fb2e5efabadc77144e360a">comms::util::tupleTypeAccumulate&lt;TRanges&gt;</a>(<span class="keyword">false</span>, Validator(BaseImpl::getValue()));</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    }</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <span class="keyword">class </span>Validator</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    {</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        Validator(ValueType val) : m_val(val) {}</div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    NumValueMultiRangeValidatorAdapter(<span class="keyword">const</span> NumValueMultiRangeValidatorAdapter&amp;) = <span class="keywordflow">default</span>;</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    NumValueMultiRangeValidatorAdapter(NumValueMultiRangeValidatorAdapter&amp;&amp;) = <span class="keywordflow">default</span>;</div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    NumValueMultiRangeValidatorAdapter&amp; operator=(<span class="keyword">const</span> NumValueMultiRangeValidatorAdapter&amp;) = <span class="keywordflow">default</span>;</div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    NumValueMultiRangeValidatorAdapter&amp; operator=(NumValueMultiRangeValidatorAdapter&amp;&amp;) = <span class="keywordflow">default</span>;</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span> </div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="keywordtype">bool</span> valid()<span class="keyword"> const</span></div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span><span class="keyword">    </span>{</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>        <span class="keywordflow">return</span> BaseImpl::valid() &amp;&amp;</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>               <a class="code hl_function" href="namespacecomms_1_1util.html#a00e3842066fb2e5efabadc77144e360a">comms::util::tupleTypeAccumulate&lt;TRanges&gt;</a>(<span class="keyword">false</span>, Validator(BaseImpl::getValue()));</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    }</div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span> </div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <span class="keyword">class </span>Validator</div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    {</div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    <span class="keyword">public</span>:</div>
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>        Validator(ValueType val) : m_val(val) {}</div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>        <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TRange&gt;</div>
-<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>        <span class="keywordtype">bool</span> operator()(<span class="keywordtype">bool</span> val)<span class="keyword"> const</span></div>
-<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span><span class="keyword">        </span>{</div>
-<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>            <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(val);</div>
-<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>            <span class="keyword">static_assert</span>(<a class="code hl_function" href="namespacecomms_1_1util.html#acf59ca5a23253d6a0acb92d9eed7520a">comms::util::isTuple&lt;TRange&gt;</a>(), <span class="stringliteral">&quot;TRange must be a tuple&quot;</span>);</div>
-<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>            <span class="keyword">static_assert</span>(std::tuple_size&lt;TRange&gt;::value == 2, <span class="stringliteral">&quot;Tuple with 2 elements is expected&quot;</span>);</div>
-<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>            <span class="keyword">using </span>MinVal = <span class="keyword">typename</span> std::tuple_element&lt;0, TRange&gt;::type;</div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>            <span class="keyword">using </span>MaxVal = <span class="keyword">typename</span> std::tuple_element&lt;1, TRange&gt;::type;</div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>            <span class="keyword">static_assert</span>(MinVal::value &lt;= MaxVal::value, <span class="stringliteral">&quot;Invalid range&quot;</span>);</div>
-<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>            <span class="keywordflow">return</span></div>
-<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>                val  ||</div>
-<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>                ((<span class="keyword">static_cast&lt;</span>ValueType<span class="keyword">&gt;</span>(MinVal::value) &lt;= m_val) &amp;&amp;</div>
-<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>                (m_val &lt;= static_cast&lt;ValueType&gt;(MaxVal::value)));</div>
-<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>        }</div>
-<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span> </div>
-<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>    <span class="keyword">private</span>:</div>
-<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>        ValueType m_val;</div>
-<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>    };</div>
-<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>};</div>
-<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span> </div>
-<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>}  <span class="comment">// namespace adapter</span></div>
-<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span> </div>
-<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>}  <span class="comment">// namespace field</span></div>
-<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span> </div>
-<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>}  <span class="comment">// namespace comms</span></div>
-<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span> </div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>        <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TRange&gt;</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>        <span class="keywordtype">bool</span> operator()(<span class="keywordtype">bool</span> val)<span class="keyword"> const</span></div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><span class="keyword">        </span>{</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>            <span class="keyword">static_assert</span>(<a class="code hl_function" href="namespacecomms_1_1util.html#acf59ca5a23253d6a0acb92d9eed7520a">comms::util::isTuple&lt;TRange&gt;</a>(), <span class="stringliteral">&quot;TRange must be a tuple&quot;</span>);</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>            <span class="keyword">static_assert</span>(std::tuple_size&lt;TRange&gt;::value == 2, <span class="stringliteral">&quot;Tuple with 2 elements is expected&quot;</span>);</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>            <span class="keyword">using </span>MinVal = <span class="keyword">typename</span> std::tuple_element&lt;0, TRange&gt;::type;</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>            <span class="keyword">using </span>MaxVal = <span class="keyword">typename</span> std::tuple_element&lt;1, TRange&gt;::type;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>            <span class="keyword">static_assert</span>(MinVal::value &lt;= MaxVal::value, <span class="stringliteral">&quot;Invalid range&quot;</span>);</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>            <span class="keywordflow">return</span></div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>                val  ||</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>                ((<span class="keyword">static_cast&lt;</span>ValueType<span class="keyword">&gt;</span>(MinVal::value) &lt;= m_val) &amp;&amp;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>                (m_val &lt;= static_cast&lt;ValueType&gt;(MaxVal::value)));</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>        }</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span> </div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    <span class="keyword">private</span>:</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>        ValueType m_val;</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    };</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>};</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>}  <span class="comment">// namespace adapter</span></div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span> </div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>}  <span class="comment">// namespace field</span></div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span> </div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>}  <span class="comment">// namespace comms</span></div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span> </div>
 <div class="ttc" id="aTuple_8h_html"><div class="ttname"><a href="Tuple_8h.html">Tuple.h</a></div><div class="ttdoc">Contains various tuple type manipulation classes and functions.</div></div>
 <div class="ttc" id="anamespacecomms_1_1field_html"><div class="ttname"><a href="namespacecomms_1_1field.html">comms::field</a></div><div class="ttdoc">Namespace that contains definitions of all message fields.</div></div>
-<div class="ttc" id="anamespacecomms_1_1util_html_a00e3842066fb2e5efabadc77144e360a"><div class="ttname"><a href="namespacecomms_1_1util.html#a00e3842066fb2e5efabadc77144e360a">comms::util::tupleTypeAccumulate</a></div><div class="ttdeci">constexpr TValue tupleTypeAccumulate(const TValue &amp;value, TFunc &amp;&amp;func)</div><div class="ttdoc">Performs &quot;accumulate&quot; algorithm on every type of the tuple.</div><div class="ttdef"><b>Definition</b> Tuple.h:686</div></div>
+<div class="ttc" id="anamespacecomms_1_1util_html_a00e3842066fb2e5efabadc77144e360a"><div class="ttname"><a href="namespacecomms_1_1util.html#a00e3842066fb2e5efabadc77144e360a">comms::util::tupleTypeAccumulate</a></div><div class="ttdeci">constexpr TValue tupleTypeAccumulate(const TValue &amp;value, TFunc &amp;&amp;func)</div><div class="ttdoc">Performs &quot;accumulate&quot; algorithm on every type of the tuple.</div><div class="ttdef"><b>Definition</b> Tuple.h:679</div></div>
 <div class="ttc" id="anamespacecomms_1_1util_html_acf59ca5a23253d6a0acb92d9eed7520a"><div class="ttname"><a href="namespacecomms_1_1util.html#acf59ca5a23253d6a0acb92d9eed7520a">comms::util::isTuple</a></div><div class="ttdeci">constexpr bool isTuple()</div><div class="ttdoc">Check whether provided type is a variant of std::tuple.</div><div class="ttdef"><b>Definition</b> Tuple.h:57</div></div>
 <div class="ttc" id="anamespacecomms_html"><div class="ttname"><a href="namespacecomms.html">comms</a></div><div class="ttdoc">Main namespace for all classes / functions of COMMS library.</div></div>
 </div><!-- fragment --></div><!-- contents -->

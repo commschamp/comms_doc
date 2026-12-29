@@ -113,7 +113,7 @@ $(function() {
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> HasVerifyBeforeRead = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> HasExtendingClass = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="keyword">using </span><a class="code hl_typedef" href="namespacecomms_1_1option.html#a567f42d3a3da81e57f2e26afcef2dd63">ExtendingClass</a> = void;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="keyword">using </span>ExtendingClass = void;</div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TLayer&gt;</div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="keyword">using </span>DefineExtendingClass = TLayer;</div>
@@ -140,10 +140,10 @@ $(function() {
 <div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>{</div>
 <div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> HasExtendingClass = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <span class="keyword">using </span><a class="code hl_typedef" href="namespacecomms_1_1option.html#a567f42d3a3da81e57f2e26afcef2dd63">ExtendingClass</a> = T;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <span class="keyword">using </span>ExtendingClass = T;</div>
 <div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span> </div>
 <div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TLayer&gt;</div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <span class="keyword">using </span>DefineExtendingClass = <a class="code hl_typedef" href="namespacecomms_1_1option.html#a567f42d3a3da81e57f2e26afcef2dd63">ExtendingClass</a>;</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <span class="keyword">using </span>DefineExtendingClass = ExtendingClass;</div>
 <div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>};</div>
 <div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span> </div>
 <div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TOptions&gt;</div>
@@ -166,7 +166,6 @@ $(function() {
 <div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span> </div>
 <div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>} <span class="comment">// namespace comms</span></div>
 <div class="ttc" id="anamespacecomms_1_1frame_html"><div class="ttname"><a href="namespacecomms_1_1frame.html">comms::frame</a></div><div class="ttdoc">Namespace that contains definition of layers that can be used to wrap message data with transport dat...</div></div>
-<div class="ttc" id="anamespacecomms_1_1option_html_a567f42d3a3da81e57f2e26afcef2dd63"><div class="ttname"><a href="namespacecomms_1_1option.html#a567f42d3a3da81e57f2e26afcef2dd63">comms::option::ExtendingClass</a></div><div class="ttdeci">comms::option::def::ExtendingClass&lt; T &gt; ExtendingClass</div><div class="ttdoc">Same as comms::option::def::ExtendingClass.</div><div class="ttdef"><b>Definition</b> options.h:1983</div></div>
 <div class="ttc" id="anamespacecomms_html"><div class="ttname"><a href="namespacecomms.html">comms</a></div><div class="ttdoc">Main namespace for all classes / functions of COMMS library.</div></div>
 <div class="ttc" id="aoptions_8h_html"><div class="ttname"><a href="options_8h.html">options.h</a></div><div class="ttdoc">Contains definition of all the options used by the COMMS library.</div></div>
 </div><!-- fragment --></div><!-- contents -->

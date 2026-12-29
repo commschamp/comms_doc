@@ -1,19 +1,9 @@
 var searchData=
 [
-  ['nameinterface_0',['NameInterface',['../namespacecomms_1_1option.html#ab1a3b73ee147eaf1b55fe6aa9a342679',1,'comms::option']]],
-  ['nanoampsratio_1',['NanoampsRatio',['../namespacecomms_1_1traits_1_1units.html#a57806e238d7c8473b67987a73b642a9f',1,'comms::traits::units']]],
-  ['nanometerspersecondratio_2',['NanometersPerSecondRatio',['../namespacecomms_1_1traits_1_1units.html#a66c81f0f401823357059b16946112abc',1,'comms::traits::units']]],
-  ['nanometersratio_3',['NanometersRatio',['../namespacecomms_1_1traits_1_1units.html#ad82cfeda366632335d49bf5a2ca07455',1,'comms::traits::units']]],
-  ['nanosecondsratio_4',['NanosecondsRatio',['../namespacecomms_1_1traits_1_1units.html#ad841c35c69210ee6478859ba38bfd8c7',1,'comms::traits::units']]],
-  ['nanovoltsratio_5',['NanovoltsRatio',['../namespacecomms_1_1traits_1_1units.html#a95765db939fb7581de7c701c0e51f465',1,'comms::traits::units']]],
-  ['nextlayer_6',['NextLayer',['../classcomms_1_1frame_1_1FrameLayerBase.html#ae5e7cf7de9dc3d68ab6680376b5984fd',1,'comms::frame::FrameLayerBase']]],
-  ['nodispatchimpl_7',['NoDispatchImpl',['../namespacecomms_1_1option.html#a4b105de73ab4ca3027957aa80c615617',1,'comms::option']]],
-  ['noidimpl_8',['NoIdImpl',['../namespacecomms_1_1option.html#a807f5a11c9345887f00787bb313588d4',1,'comms::option']]],
-  ['nolengthimpl_9',['NoLengthImpl',['../namespacecomms_1_1option.html#a433ab782d87746a5e20d7c9ab64c2da7',1,'comms::option']]],
-  ['noreadimpl_10',['NoReadImpl',['../namespacecomms_1_1option.html#a1aa8f1dbf6a4105ea7bd52f591c0a5f2',1,'comms::option']]],
-  ['norefreshimpl_11',['NoRefreshImpl',['../namespacecomms_1_1option.html#aed10b9c0310947dad6fcf1660a04fc79',1,'comms::option']]],
-  ['novalidimpl_12',['NoValidImpl',['../namespacecomms_1_1option.html#aa2b3095cc432703598c4d7043d645a0c',1,'comms::option']]],
-  ['novirtualdestructor_13',['NoVirtualDestructor',['../namespacecomms_1_1option.html#a97f523fe2a945c78c1d961bb941e9345',1,'comms::option']]],
-  ['nowriteimpl_14',['NoWriteImpl',['../namespacecomms_1_1option.html#ad5d2cec5543b23c1797b565c36033f31',1,'comms::option']]],
-  ['numvalueseroffset_15',['NumValueSerOffset',['../namespacecomms_1_1option.html#ae31762b2e7bb2c74e9ba0e457c11a497',1,'comms::option']]]
+  ['nanoampsratio_0',['NanoampsRatio',['../namespacecomms_1_1traits_1_1units.html#a57806e238d7c8473b67987a73b642a9f',1,'comms::traits::units']]],
+  ['nanometerspersecondratio_1',['NanometersPerSecondRatio',['../namespacecomms_1_1traits_1_1units.html#a66c81f0f401823357059b16946112abc',1,'comms::traits::units']]],
+  ['nanometersratio_2',['NanometersRatio',['../namespacecomms_1_1traits_1_1units.html#ad82cfeda366632335d49bf5a2ca07455',1,'comms::traits::units']]],
+  ['nanosecondsratio_3',['NanosecondsRatio',['../namespacecomms_1_1traits_1_1units.html#ad841c35c69210ee6478859ba38bfd8c7',1,'comms::traits::units']]],
+  ['nanovoltsratio_4',['NanovoltsRatio',['../namespacecomms_1_1traits_1_1units.html#a95765db939fb7581de7c701c0e51f465',1,'comms::traits::units']]],
+  ['nextlayer_5',['NextLayer',['../classcomms_1_1frame_1_1FrameLayerBase.html#ae5e7cf7de9dc3d68ab6680376b5984fd',1,'comms::frame::FrameLayerBase']]]
 ];

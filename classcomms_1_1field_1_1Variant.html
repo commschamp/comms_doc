@@ -116,11 +116,9 @@ class comms::field::Variant&lt; TFieldBase, TMembers, TOptions &gt;</div><p>Defi
   </table>
   </dd>
 </dl>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="Variant_8h.html#a7b12d7388ea81343e0c77a92264c8931" title="Provide names for member fields of comms::field::Variant field.">COMMS_VARIANT_MEMBERS_NAMES()</a> </dd>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespacecomms_1_1field.html#a8b96cce58f34b0f12a13e0094c41761d">comms::field::isVariant()</a> </dd>
 <dd>
-<a class="el" href="Variant_8h.html#a973a95f2928609a140296b28957b130b" title="Add convenience access enum and functions to the members of comms::field::Variant field.">COMMS_VARIANT_MEMBERS_ACCESS()</a> </dd>
-<dd>
-<a class="el" href="Variant_8h.html#a7b15e387e5c2a162bb0fad3f8fb77606" title="Similar to COMMS_VARIANT_MEMBERS_ACCESS(), but dedicated for non-template classes.">COMMS_VARIANT_MEMBERS_ACCESS_NOTEMPLATE()</a> </dd></dl>
+<a class="el" href="Variant_8h.html#a7b12d7388ea81343e0c77a92264c8931" title="Provide names for member fields of comms::field::Variant field.">COMMS_VARIANT_MEMBERS_NAMES()</a> </dd></dl>
 </div><div class="dynheader">
 Inheritance diagram for comms::field::Variant&lt; TFieldBase, TMembers, TOptions &gt;:</div>
 <div class="dyncontent">
@@ -159,12 +157,6 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>VersionType</b> = ty
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a8736711d21743415c04a7de54f1cc887" id="r_a8736711d21743415c04a7de54f1cc887"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8736711d21743415c04a7de54f1cc887">Variant</a> ()=default</td></tr>
 <tr class="memdesc:a8736711d21743415c04a7de54f1cc887"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor.  <br /></td></tr>
-<tr class="memitem:a7bfb58b684a2261d3451f873443b7822" id="r_a7bfb58b684a2261d3451f873443b7822"><td class="memItemLeft" align="right" valign="top"><a id="a7bfb58b684a2261d3451f873443b7822" name="a7bfb58b684a2261d3451f873443b7822"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>Variant</b> (const <a class="el" href="#adc09c38e7f2d71ac5d5e98d9780a58c7">ValueType</a> &amp;val)</td></tr>
-<tr class="memdesc:a7bfb58b684a2261d3451f873443b7822"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor. <br /></td></tr>
-<tr class="memitem:abaee4b95875a49abb7ff7cb43a3a5061" id="r_abaee4b95875a49abb7ff7cb43a3a5061"><td class="memItemLeft" align="right" valign="top"><a id="abaee4b95875a49abb7ff7cb43a3a5061" name="abaee4b95875a49abb7ff7cb43a3a5061"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>Variant</b> (<a class="el" href="#adc09c38e7f2d71ac5d5e98d9780a58c7">ValueType</a> &amp;&amp;val)</td></tr>
-<tr class="memdesc:abaee4b95875a49abb7ff7cb43a3a5061"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor. <br /></td></tr>
 <tr class="memitem:a1eb83a0af181ca6e0a9e0d99eff31e13" id="r_a1eb83a0af181ca6e0a9e0d99eff31e13"><td class="memTemplParams" colspan="2">template&lt;std::size_t TIdx&gt; </td></tr>
 <tr class="memitem:a1eb83a0af181ca6e0a9e0d99eff31e13 template"><td class="memItemLeft" align="right" valign="top">std::tuple_element&lt; TIdx, <a class="el" href="#ab2eb6294779f735e19e2202bb751a40b">Members</a> &gt;::type &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1eb83a0af181ca6e0a9e0d99eff31e13">accessField</a> ()</td></tr>
 <tr class="memdesc:a1eb83a0af181ca6e0a9e0d99eff31e13"><td class="mdescLeft">&#160;</td><td class="mdescRight">Access already constructed field at specifed index (known at compile time).  <br /></td></tr>
@@ -295,9 +287,6 @@ Static Protected Member Functions</h2></td></tr>
 Related Symbols</h2></td></tr>
 <tr><td class="ititle" colspan="2"><p>(Note that these are not member symbols.) </p>
 </td></tr>
-<tr class="memitem:ab1a4647830b8a6b3460381c84890e472" id="r_ab1a4647830b8a6b3460381c84890e472"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
-<tr class="memitem:ab1a4647830b8a6b3460381c84890e472 template"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab1a4647830b8a6b3460381c84890e472">isVariant</a> ()</td></tr>
-<tr class="memdesc:ab1a4647830b8a6b3460381c84890e472"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time check function of whether a provided type is any variant of <a class="el" href="classcomms_1_1field_1_1Variant.html" title="Defines a &quot;variant&quot; field, that can contain any of the provided ones.">comms::field::Variant</a>.  <br /></td></tr>
 <tr class="memitem:ac814aefb0d1f921ec7c7d870e465e299" id="r_ac814aefb0d1f921ec7c7d870e465e299"><td class="memTemplParams" colspan="2">template&lt;typename TFieldBase, typename TMembers, typename... TOptions&gt; </td></tr>
 <tr class="memitem:ac814aefb0d1f921ec7c7d870e465e299 template"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac814aefb0d1f921ec7c7d870e465e299">operator!=</a> (const <a class="el" href="#a8736711d21743415c04a7de54f1cc887">Variant</a>&lt; TFieldBase, TMembers, TOptions... &gt; &amp;field1, const <a class="el" href="#a8736711d21743415c04a7de54f1cc887">Variant</a>&lt; TFieldBase, TMembers, TOptions... &gt; &amp;field2)</td></tr>
 <tr class="memdesc:ac814aefb0d1f921ec7c7d870e465e299"><td class="mdescLeft">&#160;</td><td class="mdescRight">Non-equality comparison operator.  <br /></td></tr>
@@ -307,14 +296,14 @@ Related Symbols</h2></td></tr>
 <tr class="memitem:acc1a8ab72962d39fd24995a5f5f91f41" id="r_acc1a8ab72962d39fd24995a5f5f91f41"><td class="memTemplParams" colspan="2">template&lt;typename TFieldBase, typename TMembers, typename... TOptions&gt; </td></tr>
 <tr class="memitem:acc1a8ab72962d39fd24995a5f5f91f41 template"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc1a8ab72962d39fd24995a5f5f91f41">operator==</a> (const <a class="el" href="#a8736711d21743415c04a7de54f1cc887">Variant</a>&lt; TFieldBase, TMembers, TOptions... &gt; &amp;field1, const <a class="el" href="#a8736711d21743415c04a7de54f1cc887">Variant</a>&lt; TFieldBase, TMembers, TOptions... &gt; &amp;field2)</td></tr>
 <tr class="memdesc:acc1a8ab72962d39fd24995a5f5f91f41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Equality comparison operator.  <br /></td></tr>
-<tr class="memitem:a1a59bd35d085045b6dfba19b27ac253f" id="r_a1a59bd35d085045b6dfba19b27ac253f"><td class="memTemplParams" colspan="2"><a id="a1a59bd35d085045b6dfba19b27ac253f" name="a1a59bd35d085045b6dfba19b27ac253f"></a>
+<tr class="memitem:a774ecf90b2d95ba779717cf51ed2b80d" id="r_a774ecf90b2d95ba779717cf51ed2b80d"><td class="memTemplParams" colspan="2"><a id="a774ecf90b2d95ba779717cf51ed2b80d" name="a774ecf90b2d95ba779717cf51ed2b80d"></a>
 template&lt;typename TFieldBase, typename TMembers, typename... TOptions&gt; </td></tr>
-<tr class="memitem:a1a59bd35d085045b6dfba19b27ac253f template"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="#a8736711d21743415c04a7de54f1cc887">Variant</a>&lt; TFieldBase, TMembers, TOptions... &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>toFieldBase</b> (const <a class="el" href="#a8736711d21743415c04a7de54f1cc887">Variant</a>&lt; TFieldBase, TMembers, TOptions... &gt; &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
-<tr class="memdesc:a1a59bd35d085045b6dfba19b27ac253f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the field definition to its parent <a class="el" href="classcomms_1_1field_1_1Variant.html" title="Defines a &quot;variant&quot; field, that can contain any of the provided ones.">comms::field::Variant</a> type in order to have access to its internal types. <br /></td></tr>
-<tr class="memitem:afc321dd0f9a9550777415e331250c399" id="r_afc321dd0f9a9550777415e331250c399"><td class="memTemplParams" colspan="2"><a id="afc321dd0f9a9550777415e331250c399" name="afc321dd0f9a9550777415e331250c399"></a>
+<tr class="memitem:a774ecf90b2d95ba779717cf51ed2b80d template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><b>toFieldBase</b> (const <a class="el" href="#a8736711d21743415c04a7de54f1cc887">Variant</a>&lt; TFieldBase, TMembers, TOptions... &gt; &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>) -&gt; decltype(<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
+<tr class="memdesc:a774ecf90b2d95ba779717cf51ed2b80d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the field definition to its parent <a class="el" href="classcomms_1_1field_1_1Variant.html">comms::field::Variant</a> type in order to have access to its internal types. <br /></td></tr>
+<tr class="memitem:a20723923ab6546e1fd8fd79181145579" id="r_a20723923ab6546e1fd8fd79181145579"><td class="memTemplParams" colspan="2"><a id="a20723923ab6546e1fd8fd79181145579" name="a20723923ab6546e1fd8fd79181145579"></a>
 template&lt;typename TFieldBase, typename TMembers, typename... TOptions&gt; </td></tr>
-<tr class="memitem:afc321dd0f9a9550777415e331250c399 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a8736711d21743415c04a7de54f1cc887">Variant</a>&lt; TFieldBase, TMembers, TOptions... &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>toFieldBase</b> (<a class="el" href="#a8736711d21743415c04a7de54f1cc887">Variant</a>&lt; TFieldBase, TMembers, TOptions... &gt; &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
-<tr class="memdesc:afc321dd0f9a9550777415e331250c399"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the field definition to its parent <a class="el" href="classcomms_1_1field_1_1Variant.html" title="Defines a &quot;variant&quot; field, that can contain any of the provided ones.">comms::field::Variant</a> type in order to have access to its internal types. <br /></td></tr>
+<tr class="memitem:a20723923ab6546e1fd8fd79181145579 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><b>toFieldBase</b> (<a class="el" href="#a8736711d21743415c04a7de54f1cc887">Variant</a>&lt; TFieldBase, TMembers, TOptions... &gt; &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>) -&gt; decltype(<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
+<tr class="memdesc:a20723923ab6546e1fd8fd79181145579"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the field definition to its parent <a class="el" href="classcomms_1_1field_1_1Variant.html">comms::field::Variant</a> type in order to have access to its internal types. <br /></td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
 <a id="a0b767e925671fe7d0a0da5c7a25729fb" name="a0b767e925671fe7d0a0da5c7a25729fb"></a>
@@ -434,7 +423,7 @@ template&lt;std::size_t TIdx&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Reference to the contained field. </dd></dl>
 <dl class="section pre"><dt>Precondition</dt><dd><div class="fragment"><div class="line"><a class="code hl_function" href="#a20b3323d7a94321da9acadc097bc5f36">currentField</a>() == TIdx </div>
-<div class="ttc" id="aclasscomms_1_1field_1_1Variant_html_a20b3323d7a94321da9acadc097bc5f36"><div class="ttname"><a href="#a20b3323d7a94321da9acadc097bc5f36">comms::field::Variant::currentField</a></div><div class="ttdeci">std::size_t currentField() const</div><div class="ttdoc">Get index of the current field (within the Members tuple).</div><div class="ttdef"><b>Definition</b> Variant.h:345</div></div>
+<div class="ttc" id="aclasscomms_1_1field_1_1Variant_html_a20b3323d7a94321da9acadc097bc5f36"><div class="ttname"><a href="#a20b3323d7a94321da9acadc097bc5f36">comms::field::Variant::currentField</a></div><div class="ttdeci">std::size_t currentField() const</div><div class="ttdoc">Get index of the current field (within the Members tuple).</div><div class="ttdef"><b>Definition</b> Variant.h:332</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -759,7 +748,7 @@ template&lt;std::size_t TIdx, typename... TArgs&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>The field must NOT contain any other member field <div class="fragment"><div class="line">assert(!<a class="code hl_function" href="#ae3bc41a648140a8434c542b66cca041e">currentFieldValid</a>());</div>
-<div class="ttc" id="aclasscomms_1_1field_1_1Variant_html_ae3bc41a648140a8434c542b66cca041e"><div class="ttname"><a href="#ae3bc41a648140a8434c542b66cca041e">comms::field::Variant::currentFieldValid</a></div><div class="ttdeci">bool currentFieldValid() const</div><div class="ttdoc">Check whether the field contains a valid instance of other field.</div><div class="ttdef"><b>Definition</b> Variant.h:483</div></div>
+<div class="ttc" id="aclasscomms_1_1field_1_1Variant_html_ae3bc41a648140a8434c542b66cca041e"><div class="ttname"><a href="#ae3bc41a648140a8434c542b66cca041e">comms::field::Variant::currentFieldValid</a></div><div class="ttdeci">bool currentFieldValid() const</div><div class="ttdoc">Check whether the field contains a valid instance of other field.</div><div class="ttdef"><b>Definition</b> Variant.h:470</div></div>
 </div><!-- fragment --> </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>Reference to the constructed field. </dd></dl>
 
@@ -1372,42 +1361,6 @@ template&lt;typename TIter&gt; </div>
 </div>
 </div>
 <a name="doc-related-members" id="doc-related-members"></a><h2 id="header-doc-related-members" class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="ab1a4647830b8a6b3460381c84890e472" name="ab1a4647830b8a6b3460381c84890e472"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab1a4647830b8a6b3460381c84890e472">&#9670;&#160;</a></span>isVariant()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;typename T&gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool isVariant </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel related">related</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Compile time check function of whether a provided type is any variant of <a class="el" href="classcomms_1_1field_1_1Variant.html" title="Defines a &quot;variant&quot; field, that can contain any of the provided ones.">comms::field::Variant</a>. </p>
-<dl class="tparams"><dt>Template Parameters</dt><dd>
-  <table class="tparams">
-    <tr><td class="paramname">T</td><td>Any type. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>true in case provided type is any variant of <a class="el" href="classcomms_1_1field_1_1Variant.html">Variant</a> </dd></dl>
-
-</div>
-</div>
 <a id="ac814aefb0d1f921ec7c7d870e465e299" name="ac814aefb0d1f921ec7c7d870e465e299"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac814aefb0d1f921ec7c7d870e465e299">&#9670;&#160;</a></span>operator!=()</h2>
 

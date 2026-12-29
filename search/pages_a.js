@@ -10,8 +10,7 @@ var searchData=
   ['libraries_7',['Libraries',['../page_define_prot.html#page_define_prot_headers',1,'Headers and Libraries'],['../page_use_prot.html#page_use_prot_headers',1,'Headers and Libraries']]],
   ['library_8',['COMMS Library',['../index.html',1,'']]],
   ['linear_20switch_9',['Linear Switch',['../page_dispatch.html#page_dispatch_message_object_linear_switch',1,'Linear Switch'],['../page_dispatch.html#page_dispatch_message_type_linear_switch',1,'Linear Switch']]],
-  ['list_10',['Deprecated List',['../deprecated.html',1,'']]],
-  ['list_20fields_11',['List Fields',['../page_field_tutorial.html#sec_field_tutorial_array_list',1,'Array List Fields'],['../page_use_prot.html#page_use_prot_fields_array_list',1,'Array List Fields']]],
-  ['lists_20and_20strings_12',['Customisation for Lists and Strings',['../page_use_prot.html#page_use_prot_fields_customisation_seq',1,'']]],
-  ['logic_13',['Custom Value Validation Logic',['../page_field_tutorial.html#sec_field_tutorial_common_options_validation',1,'']]]
+  ['list_20fields_10',['List Fields',['../page_field_tutorial.html#sec_field_tutorial_array_list',1,'Array List Fields'],['../page_use_prot.html#page_use_prot_fields_array_list',1,'Array List Fields']]],
+  ['lists_20and_20strings_11',['Customisation for Lists and Strings',['../page_use_prot.html#page_use_prot_fields_customisation_seq',1,'']]],
+  ['logic_12',['Custom Value Validation Logic',['../page_field_tutorial.html#sec_field_tutorial_common_options_validation',1,'']]]
 ];

@@ -118,12 +118,13 @@ class comms::field::String&lt; TFieldBase, TOptions &gt;</div><p><a class="el" h
 <li><a class="el" href="structcomms_1_1option_1_1app_1_1FixedSizeStorage.html">comms::option::app::FixedSizeStorage</a> </li>
 <li><a class="el" href="structcomms_1_1option_1_1app_1_1OrigDataView.html">comms::option::app::OrigDataView</a> </li>
 <li><a class="el" href="structcomms_1_1option_1_1def_1_1ReadAlign.html">comms::option::def::ReadAlign</a> </li>
-<li><a class="el" href="structcomms_1_1option_1_1def_1_1WritePadAlign.html">comms::option::def::WritePadAlign</a> </li>
+<li><a class="el" href="structcomms_1_1option_1_1def_1_1WritePadAlign.html">comms::option::def::WritePadAlign</a></li>
 </ul>
 </td></tr>
   </table>
   </dd>
 </dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespacecomms_1_1field.html#a443edd0a8c9d74f1d146c8097a2d6b48">comms::field::isString()</a> </dd></dl>
 </div><div class="dynheader">
 Inheritance diagram for comms::field::String&lt; TFieldBase, TOptions &gt;:</div>
 <div class="dyncontent">
@@ -327,9 +328,6 @@ Static Protected Member Functions</h2></td></tr>
 Related Symbols</h2></td></tr>
 <tr><td class="ititle" colspan="2"><p>(Note that these are not member symbols.) </p>
 </td></tr>
-<tr class="memitem:a202e4ca54a083995c89c32b2959ca8ad" id="r_a202e4ca54a083995c89c32b2959ca8ad"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
-<tr class="memitem:a202e4ca54a083995c89c32b2959ca8ad template"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a202e4ca54a083995c89c32b2959ca8ad">isString</a> ()</td></tr>
-<tr class="memdesc:a202e4ca54a083995c89c32b2959ca8ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time check function of whether a provided type is any variant of <a class="el" href="classcomms_1_1field_1_1String.html" title="Field that represents a string.">comms::field::String</a>.  <br /></td></tr>
 <tr class="memitem:a5a792b0e39c8877949409bcf768c3260" id="r_a5a792b0e39c8877949409bcf768c3260"><td class="memTemplParams" colspan="2">template&lt;typename TFieldBase, typename... TOptions&gt; </td></tr>
 <tr class="memitem:a5a792b0e39c8877949409bcf768c3260 template"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5a792b0e39c8877949409bcf768c3260">operator!=</a> (const <a class="el" href="#aa78c545a2f9dc19aeff367bbeca0983b">String</a>&lt; TFieldBase, TOptions... &gt; &amp;field1, const <a class="el" href="#aa78c545a2f9dc19aeff367bbeca0983b">String</a>&lt; TFieldBase, TOptions... &gt; &amp;field2) noexcept</td></tr>
 <tr class="memdesc:a5a792b0e39c8877949409bcf768c3260"><td class="mdescLeft">&#160;</td><td class="mdescRight">Non-equality comparison operator.  <br /></td></tr>
@@ -339,14 +337,14 @@ Related Symbols</h2></td></tr>
 <tr class="memitem:ae9f1d0f62bcb84bb68f27d1cd4815129" id="r_ae9f1d0f62bcb84bb68f27d1cd4815129"><td class="memTemplParams" colspan="2">template&lt;typename TFieldBase, typename... TOptions&gt; </td></tr>
 <tr class="memitem:ae9f1d0f62bcb84bb68f27d1cd4815129 template"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae9f1d0f62bcb84bb68f27d1cd4815129">operator==</a> (const <a class="el" href="#aa78c545a2f9dc19aeff367bbeca0983b">String</a>&lt; TFieldBase, TOptions... &gt; &amp;field1, const <a class="el" href="#aa78c545a2f9dc19aeff367bbeca0983b">String</a>&lt; TFieldBase, TOptions... &gt; &amp;field2) noexcept</td></tr>
 <tr class="memdesc:ae9f1d0f62bcb84bb68f27d1cd4815129"><td class="mdescLeft">&#160;</td><td class="mdescRight">Equality comparison operator.  <br /></td></tr>
-<tr class="memitem:acf08e993d949cb54eedfb613e658a129" id="r_acf08e993d949cb54eedfb613e658a129"><td class="memTemplParams" colspan="2"><a id="acf08e993d949cb54eedfb613e658a129" name="acf08e993d949cb54eedfb613e658a129"></a>
+<tr class="memitem:a1c9e2d96799fcdf3b2f164a1e09af85a" id="r_a1c9e2d96799fcdf3b2f164a1e09af85a"><td class="memTemplParams" colspan="2"><a id="a1c9e2d96799fcdf3b2f164a1e09af85a" name="a1c9e2d96799fcdf3b2f164a1e09af85a"></a>
 template&lt;typename TFieldBase, typename... TOptions&gt; </td></tr>
-<tr class="memitem:acf08e993d949cb54eedfb613e658a129 template"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="#aa78c545a2f9dc19aeff367bbeca0983b">String</a>&lt; TFieldBase, TOptions... &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>toFieldBase</b> (const <a class="el" href="#aa78c545a2f9dc19aeff367bbeca0983b">String</a>&lt; TFieldBase, TOptions... &gt; &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
-<tr class="memdesc:acf08e993d949cb54eedfb613e658a129"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the field definition to its parent <a class="el" href="classcomms_1_1field_1_1String.html" title="Field that represents a string.">comms::field::String</a> type in order to have access to its internal types. <br /></td></tr>
-<tr class="memitem:aa0f27bf16b4e3e0991ba0fca4546caa8" id="r_aa0f27bf16b4e3e0991ba0fca4546caa8"><td class="memTemplParams" colspan="2"><a id="aa0f27bf16b4e3e0991ba0fca4546caa8" name="aa0f27bf16b4e3e0991ba0fca4546caa8"></a>
+<tr class="memitem:a1c9e2d96799fcdf3b2f164a1e09af85a template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><b>toFieldBase</b> (const <a class="el" href="#aa78c545a2f9dc19aeff367bbeca0983b">String</a>&lt; TFieldBase, TOptions... &gt; &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>) -&gt; decltype(<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
+<tr class="memdesc:a1c9e2d96799fcdf3b2f164a1e09af85a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the field definition to its parent <a class="el" href="classcomms_1_1field_1_1String.html">comms::field::String</a> type in order to have access to its internal types. <br /></td></tr>
+<tr class="memitem:a2110f44298a290d033312d7d26ffecfa" id="r_a2110f44298a290d033312d7d26ffecfa"><td class="memTemplParams" colspan="2"><a id="a2110f44298a290d033312d7d26ffecfa" name="a2110f44298a290d033312d7d26ffecfa"></a>
 template&lt;typename TFieldBase, typename... TOptions&gt; </td></tr>
-<tr class="memitem:aa0f27bf16b4e3e0991ba0fca4546caa8 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#aa78c545a2f9dc19aeff367bbeca0983b">String</a>&lt; TFieldBase, TOptions... &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>toFieldBase</b> (<a class="el" href="#aa78c545a2f9dc19aeff367bbeca0983b">String</a>&lt; TFieldBase, TOptions... &gt; &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
-<tr class="memdesc:aa0f27bf16b4e3e0991ba0fca4546caa8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the field definition to its parent <a class="el" href="classcomms_1_1field_1_1String.html" title="Field that represents a string.">comms::field::String</a> type in order to have access to its internal types. <br /></td></tr>
+<tr class="memitem:a2110f44298a290d033312d7d26ffecfa template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><b>toFieldBase</b> (<a class="el" href="#aa78c545a2f9dc19aeff367bbeca0983b">String</a>&lt; TFieldBase, TOptions... &gt; &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>) -&gt; decltype(<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
+<tr class="memdesc:a2110f44298a290d033312d7d26ffecfa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the field definition to its parent <a class="el" href="classcomms_1_1field_1_1String.html">comms::field::String</a> type in order to have access to its internal types. <br /></td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
 <a id="a297ba739f395bbe9093578da96b155cd" name="a297ba739f395bbe9093578da96b155cd"></a>
@@ -1135,42 +1133,6 @@ template&lt;typename TIter&gt; </div>
 </div>
 </div>
 <a name="doc-related-members" id="doc-related-members"></a><h2 id="header-doc-related-members" class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="a202e4ca54a083995c89c32b2959ca8ad" name="a202e4ca54a083995c89c32b2959ca8ad"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a202e4ca54a083995c89c32b2959ca8ad">&#9670;&#160;</a></span>isString()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;typename T&gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool isString </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel related">related</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Compile time check function of whether a provided type is any variant of <a class="el" href="classcomms_1_1field_1_1String.html" title="Field that represents a string.">comms::field::String</a>. </p>
-<dl class="tparams"><dt>Template Parameters</dt><dd>
-  <table class="tparams">
-    <tr><td class="paramname">T</td><td>Any type. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>true in case provided type is any variant of <a class="el" href="classcomms_1_1field_1_1String.html">String</a> </dd></dl>
-
-</div>
-</div>
 <a id="a5a792b0e39c8877949409bcf768c3260" name="a5a792b0e39c8877949409bcf768c3260"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5a792b0e39c8877949409bcf768c3260">&#9670;&#160;</a></span>operator!=()</h2>
 

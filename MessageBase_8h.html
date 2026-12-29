@@ -123,14 +123,6 @@ Functions</h2></td></tr>
 <tr class="memitem:ade869d4b71e53aca05174f25be60257d" id="r_ade869d4b71e53aca05174f25be60257d"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
 <tr class="memitem:ade869d4b71e53aca05174f25be60257d template"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacecomms.html#ade869d4b71e53aca05174f25be60257d">comms::isMessageBase</a> ()</td></tr>
 <tr class="memdesc:ade869d4b71e53aca05174f25be60257d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time check of of whether the type is a message extending <a class="el" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>.  <br /></td></tr>
-<tr class="memitem:a8336a21f88cf2545a13bd805ceb22576" id="r_a8336a21f88cf2545a13bd805ceb22576"><td class="memTemplParams" colspan="2"><a id="a8336a21f88cf2545a13bd805ceb22576" name="a8336a21f88cf2545a13bd805ceb22576"></a>
-template&lt;typename TMessage, typename... TOptions&gt; </td></tr>
-<tr class="memitem:a8336a21f88cf2545a13bd805ceb22576 template"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classcomms_1_1MessageBase.html">MessageBase</a>&lt; TMessage, TOptions... &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>comms::toMessageBase</b> (const <a class="el" href="classcomms_1_1MessageBase.html">MessageBase</a>&lt; TMessage, TOptions... &gt; &amp;msg)</td></tr>
-<tr class="memdesc:a8336a21f88cf2545a13bd805ceb22576"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the message object to <a class="el" href="classcomms_1_1MessageBase.html" title="Base class for all the custom protocol messages.">comms::MessageBase</a> in order to have access to its internal types. <br /></td></tr>
-<tr class="memitem:a338ec4710b2857c6405b293abd4a6b73" id="r_a338ec4710b2857c6405b293abd4a6b73"><td class="memTemplParams" colspan="2"><a id="a338ec4710b2857c6405b293abd4a6b73" name="a338ec4710b2857c6405b293abd4a6b73"></a>
-template&lt;typename TMessage, typename... TOptions&gt; </td></tr>
-<tr class="memitem:a338ec4710b2857c6405b293abd4a6b73 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classcomms_1_1MessageBase.html">MessageBase</a>&lt; TMessage, TOptions... &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>comms::toMessageBase</b> (<a class="el" href="classcomms_1_1MessageBase.html">MessageBase</a>&lt; TMessage, TOptions... &gt; &amp;msg)</td></tr>
-<tr class="memdesc:a338ec4710b2857c6405b293abd4a6b73"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the message object to <a class="el" href="classcomms_1_1MessageBase.html" title="Base class for all the custom protocol messages.">comms::MessageBase</a> in order to have access to its internal types. <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Provides common base class for the custom messages with default implementation. </p>
@@ -155,7 +147,7 @@ template&lt;typename TMessage, typename... TOptions&gt; </td></tr>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    COMMS_EXPAND(<a class="code hl_define" href="#ab20effdb4cb453bd6b2eb86246b6ede1">COMMS_MSG_FIELD_ALIAS_ACCESS</a>(f_, __VA_ARGS__)) \</div>
 <div class="line">    COMMS_EXPAND(COMMS_DO_ALIAS_TYPEDEF(Field_, f_, __VA_ARGS__))</div>
-<div class="ttc" id="aMessageBase_8h_html_ab20effdb4cb453bd6b2eb86246b6ede1"><div class="ttname"><a href="#ab20effdb4cb453bd6b2eb86246b6ede1">COMMS_MSG_FIELD_ALIAS_ACCESS</a></div><div class="ttdeci">#define COMMS_MSG_FIELD_ALIAS_ACCESS(f_,...)</div><div class="ttdoc">Generate convinience alias access member functions for other member fields.</div><div class="ttdef"><b>Definition</b> MessageBase.h:1108</div></div>
+<div class="ttc" id="aMessageBase_8h_html_ab20effdb4cb453bd6b2eb86246b6ede1"><div class="ttname"><a href="#ab20effdb4cb453bd6b2eb86246b6ede1">COMMS_MSG_FIELD_ALIAS_ACCESS</a></div><div class="ttdeci">#define COMMS_MSG_FIELD_ALIAS_ACCESS(f_,...)</div><div class="ttdoc">Generate convinience alias access member functions for other member fields.</div><div class="ttdef"><b>Definition</b> MessageBase.h:1105</div></div>
 </div><!-- fragment -->
 <p>Generate convinience alias types and access member functions for other member fields. </p>
 <p>The <a class="el" href="#a2c70987da383935a4cf0ceb5228f497a" title="Provide names for message fields.">COMMS_MSG_FIELDS_NAMES()</a> macro generates inner types and convenience access member functions for member fields. Sometimes the fields may get renamed or moved to be a member of other fields, like <a class="el" href="classcomms_1_1field_1_1Bundle.html">comms::field::Bundle</a> or <a class="el" href="classcomms_1_1field_1_1Bitfield.html">comms::field::Bitfield</a>. In such case the compilation of the existing client code (that already uses published protocol definition) may fail. To avoid such scenarios and make the transition to newer versions of the protocol easier, the <a class="el" href="#a43c008e2ba360d9dd4917a1c9f80bd38" title="Generate convinience alias types and access member functions for other member fields.">COMMS_MSG_FIELD_ALIAS()</a> macro can be used to create alias to other fields. For example, let's assume that some message class was defined: like this. </p><div class="fragment"><div class="line"><span class="keyword">class </span>Message1 : <span class="keyword">public</span> <a class="code hl_class" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>&lt;...&gt;</div>
@@ -164,7 +156,7 @@ template&lt;typename TMessage, typename... TOptions&gt; </td></tr>
 <div class="line"><span class="keyword">public</span>:</div>
 <div class="line">    <a class="code hl_define" href="#a2c70987da383935a4cf0ceb5228f497a">COMMS_MSG_FIELDS_NAMES</a>(name1, name2, name3);</div>
 <div class="line">};</div>
-<div class="ttc" id="aMessageBase_8h_html_a2c70987da383935a4cf0ceb5228f497a"><div class="ttname"><a href="#a2c70987da383935a4cf0ceb5228f497a">COMMS_MSG_FIELDS_NAMES</a></div><div class="ttdeci">#define COMMS_MSG_FIELDS_NAMES(...)</div><div class="ttdoc">Provide names for message fields.</div><div class="ttdef"><b>Definition</b> MessageBase.h:1093</div></div>
+<div class="ttc" id="aMessageBase_8h_html_a2c70987da383935a4cf0ceb5228f497a"><div class="ttname"><a href="#a2c70987da383935a4cf0ceb5228f497a">COMMS_MSG_FIELDS_NAMES</a></div><div class="ttdeci">#define COMMS_MSG_FIELDS_NAMES(...)</div><div class="ttdoc">Provide names for message fields.</div><div class="ttdef"><b>Definition</b> MessageBase.h:1090</div></div>
 <div class="ttc" id="aclasscomms_1_1MessageBase_html"><div class="ttname"><a href="classcomms_1_1MessageBase.html">comms::MessageBase</a></div><div class="ttdoc">Base class for all the custom protocol messages.</div><div class="ttdef"><b>Definition</b> MessageBase.h:92</div></div>
 </div><!-- fragment --><p> In the future versions of the protocol "name3" was renamed to "newName3". To keep the existing code (that uses "name3" name) compiling it is possible to create an alias access function(s) with: </p><div class="fragment"><div class="line"><span class="keyword">class </span>Message1 : <span class="keyword">public</span> <a class="code hl_class" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>&lt;...&gt;</div>
 <div class="line">{</div>
@@ -173,7 +165,7 @@ template&lt;typename TMessage, typename... TOptions&gt; </td></tr>
 <div class="line">    <a class="code hl_define" href="#a2c70987da383935a4cf0ceb5228f497a">COMMS_MSG_FIELDS_NAMES</a>(name1, name2, newName3);</div>
 <div class="line">    <a class="code hl_define" href="#a43c008e2ba360d9dd4917a1c9f80bd38">COMMS_MSG_FIELD_ALIAS</a>(name3, newName3);</div>
 <div class="line">};</div>
-<div class="ttc" id="aMessageBase_8h_html_a43c008e2ba360d9dd4917a1c9f80bd38"><div class="ttname"><a href="#a43c008e2ba360d9dd4917a1c9f80bd38">COMMS_MSG_FIELD_ALIAS</a></div><div class="ttdeci">#define COMMS_MSG_FIELD_ALIAS(f_,...)</div><div class="ttdoc">Generate convinience alias types and access member functions for other member fields.</div><div class="ttdef"><b>Definition</b> MessageBase.h:1209</div></div>
+<div class="ttc" id="aMessageBase_8h_html_a43c008e2ba360d9dd4917a1c9f80bd38"><div class="ttname"><a href="#a43c008e2ba360d9dd4917a1c9f80bd38">COMMS_MSG_FIELD_ALIAS</a></div><div class="ttdeci">#define COMMS_MSG_FIELD_ALIAS(f_,...)</div><div class="ttdoc">Generate convinience alias types and access member functions for other member fields.</div><div class="ttdef"><b>Definition</b> MessageBase.h:1206</div></div>
 </div><!-- fragment --><p> The usage of <a class="el" href="#a43c008e2ba360d9dd4917a1c9f80bd38" title="Generate convinience alias types and access member functions for other member fields.">COMMS_MSG_FIELD_ALIAS()</a> in the code above is equivalent to having the following functions as well as type defined: </p><div class="fragment"><div class="line"><span class="keyword">class </span>Message1 : <span class="keyword">public</span> <a class="code hl_class" href="classcomms_1_1MessageBase.html">comms::MessageBase</a>&lt;...&gt;</div>
 <div class="line">{</div>
 <div class="line"><span class="keyword">public</span>:</div>
@@ -277,22 +269,22 @@ template&lt;typename TMessage, typename... TOptions&gt; </td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    COMMS_EXPAND(COMMS_DEFINE_FIELD_ENUM(__VA_ARGS__)) \</div>
-<div class="line">    COMMS_MSG_FIELDS_ACCESS_FUNC { \</div>
-<div class="line">        <span class="keyword">auto</span>&amp; val = <a class="code hl_function" href="namespacecomms.html#a338ec4710b2857c6405b293abd4a6b73">comms::toMessageBase</a>(*this).fields(); \</div>
-<div class="line">        <span class="keyword">using </span>AllFieldsTuple = <span class="keyword">typename</span> std::decay&lt;<span class="keyword">decltype</span>(val)&gt;::type; \</div>
+<div class="line">    decltype(<span class="keyword">auto</span>) fields() { \</div>
+<div class="line">        <span class="keyword">auto</span>&amp; val = <a class="code hl_function" href="classcomms_1_1MessageBase.html#aea1e8370f399f62e69bfd5642ff99374">comms::toMessageBase</a>(*this).fields(); \</div>
+<div class="line">        <span class="keyword">using </span>AllFieldsTuple = std::decay_t&lt;<span class="keyword">decltype</span>(val)&gt;; \</div>
 <div class="line">        static_assert(std::tuple_size&lt;AllFieldsTuple&gt;::value == FieldIdx_numOfValues, \</div>
 <div class="line">            <span class="stringliteral">&quot;Invalid number of names for fields tuple&quot;</span>); \</div>
 <div class="line">        <span class="keywordflow">return</span> val; \</div>
 <div class="line">    } \</div>
-<div class="line">    COMMS_MSG_FIELDS_ACCESS_CONST_FUNC { \</div>
-<div class="line">        <span class="keyword">auto</span>&amp; val = <a class="code hl_function" href="namespacecomms.html#a338ec4710b2857c6405b293abd4a6b73">comms::toMessageBase</a>(*this).fields(); \</div>
-<div class="line">        <span class="keyword">using </span>AllFieldsTuple =  <span class="keyword">typename</span> std::decay&lt;<span class="keyword">decltype</span>(val)&gt;::type; \</div>
+<div class="line">    decltype(<span class="keyword">auto</span>) fields()<span class="keyword"> const </span>{ \</div>
+<div class="line">        <span class="keyword">auto</span>&amp; val = <a class="code hl_function" href="classcomms_1_1MessageBase.html#aea1e8370f399f62e69bfd5642ff99374">comms::toMessageBase</a>(*this).fields(); \</div>
+<div class="line">        <span class="keyword">using </span>AllFieldsTuple =  std::decay_t&lt;<span class="keyword">decltype</span>(val)&gt;; \</div>
 <div class="line">        static_assert(std::tuple_size&lt;AllFieldsTuple&gt;::value == FieldIdx_numOfValues, \</div>
 <div class="line">            <span class="stringliteral">&quot;Invalid number of names for fields tuple&quot;</span>); \</div>
 <div class="line">        <span class="keywordflow">return</span> val; \</div>
 <div class="line">    } \</div>
 <div class="line">    COMMS_EXPAND(COMMS_DO_FIELD_ACC_FUNC(AllFields, fields(), __VA_ARGS__))</div>
-<div class="ttc" id="anamespacecomms_html_a338ec4710b2857c6405b293abd4a6b73"><div class="ttname"><a href="namespacecomms.html#a338ec4710b2857c6405b293abd4a6b73">comms::toMessageBase</a></div><div class="ttdeci">MessageBase&lt; TMessage, TOptions... &gt; &amp; toMessageBase(MessageBase&lt; TMessage, TOptions... &gt; &amp;msg)</div><div class="ttdoc">Upcast type of the message object to comms::MessageBase in order to have access to its internal types...</div><div class="ttdef"><b>Definition</b> MessageBase.h:908</div></div>
+<div class="ttc" id="aclasscomms_1_1MessageBase_html_aea1e8370f399f62e69bfd5642ff99374"><div class="ttname"><a href="classcomms_1_1MessageBase.html#aea1e8370f399f62e69bfd5642ff99374">comms::MessageBase::toMessageBase</a></div><div class="ttdeci">auto toMessageBase(MessageBase&lt; TMessage, TOptions... &gt; &amp;msg) -&gt; decltype(msg)</div><div class="ttdoc">Upcast type of the message object to comms::MessageBase in order to have access to its internal types...</div><div class="ttdef"><b>Definition</b> MessageBase.h:907</div></div>
 </div><!-- fragment -->
 <p>Add convenience access enum and functions to message fields. </p>
 <p>Very similar to <a class="el" href="#a2c70987da383935a4cf0ceb5228f497a" title="Provide names for message fields.">COMMS_MSG_FIELDS_NAMES()</a>, but does <b>NOT</b> require definition of <b>Base</b> inner member type (for some compilers) and does <b>NOT</b> define inner <b>Field_*</b> types for used fields. </p><dl class="params"><dt>Parameters</dt><dd>
@@ -322,7 +314,7 @@ template&lt;typename TMessage, typename... TOptions&gt; </td></tr>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    COMMS_EXPAND(<a class="code hl_define" href="#a25cd34ed5b338241067433c45d7345ac">COMMS_MSG_FIELDS_ACCESS</a>(__VA_ARGS__)) \</div>
 <div class="line">    COMMS_EXPAND(COMMS_DO_FIELD_TYPEDEF(<span class="keyword">typename</span> Base::AllFields, Field_, FieldIdx_, __VA_ARGS__))</div>
-<div class="ttc" id="aMessageBase_8h_html_a25cd34ed5b338241067433c45d7345ac"><div class="ttname"><a href="#a25cd34ed5b338241067433c45d7345ac">COMMS_MSG_FIELDS_ACCESS</a></div><div class="ttdeci">#define COMMS_MSG_FIELDS_ACCESS(...)</div><div class="ttdoc">Add convenience access enum and functions to message fields.</div><div class="ttdef"><b>Definition</b> MessageBase.h:942</div></div>
+<div class="ttc" id="aMessageBase_8h_html_a25cd34ed5b338241067433c45d7345ac"><div class="ttname"><a href="#a25cd34ed5b338241067433c45d7345ac">COMMS_MSG_FIELDS_ACCESS</a></div><div class="ttdeci">#define COMMS_MSG_FIELDS_ACCESS(...)</div><div class="ttdoc">Add convenience access enum and functions to message fields.</div><div class="ttdef"><b>Definition</b> MessageBase.h:939</div></div>
 </div><!-- fragment -->
 <p>Provide names for message fields. </p>
 <p>The <a class="el" href="classcomms_1_1MessageBase.html">comms::MessageBase</a> class provides access to its fields via <a class="el" href="classcomms_1_1MessageBase.html#a79f98d3a3c61bf11d34c022f50f639c2">comms::MessageBase::fields()</a> member function(s). The fields are bundled into <a href="http://en.cppreference.com/w/cpp/utility/tuple">std::tuple</a> and can be accessed using indices with <a href="http://en.cppreference.com/w/cpp/utility/tuple/get">std::get</a>. For convenience, the fields should be named. The <a class="el" href="#a2c70987da383935a4cf0ceb5228f497a" title="Provide names for message fields.">COMMS_MSG_FIELDS_NAMES()</a> macro does exactly that. <br  />

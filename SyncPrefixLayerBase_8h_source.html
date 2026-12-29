@@ -110,7 +110,7 @@ $(function() {
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="keyword">class </span>SyncPrefixLayerBaseHelper</div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>{</div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <span class="keyword">using </span>ParsedOptionsInternal = comms::frame::details::SyncPrefixLayerOptionsParser&lt;TOptions...&gt;;</div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="keyword">using </span>ActualLayer = <span class="keyword">typename</span> ParsedOptionsInternal::template DefineExtendingClass&lt;<a class="code hl_typedef" href="namespacecomms_1_1protocol.html#a148536ad3c786bbcc0c92550c638ba4b">SyncPrefixLayer</a>&lt;TField, TNextLayer, TOptions...&gt;&gt;;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="keyword">using </span>ActualLayer = <span class="keyword">typename</span> ParsedOptionsInternal::template DefineExtendingClass&lt;SyncPrefixLayer&lt;TField, TNextLayer, TOptions...&gt;&gt;;</div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <span class="keyword">using </span>TopBase =</div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>        comms::frame::FrameLayerBase&lt;</div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>            TField,</div>
@@ -122,18 +122,23 @@ $(function() {
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="keyword">using </span>Base = TopBase;</div>
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>};</div>
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TField, <span class="keyword">typename</span> TNextLayer, <span class="keyword">typename</span>... TOptions&gt;</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="keyword">using </span>SyncPrefixLayerBase = <span class="keyword">typename</span> SyncPrefixLayerBaseHelper&lt;TField, TNextLayer, TOptions...&gt;::Base;</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>} <span class="comment">// namespace details</span></div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>} <span class="comment">// namespace frame</span></div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>} <span class="comment">// namespace comms</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="keyword">struct </span>SyncPrefixLayerDetectBase {};</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TField, <span class="keyword">typename</span> TNextLayer, <span class="keyword">typename</span>... TOptions&gt;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="keyword">struct </span>SyncPrefixLayerBase :</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <span class="keyword">public</span> SyncPrefixLayerBaseHelper&lt;TField, TNextLayer, TOptions...&gt;::Base,</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keyword">public</span> SyncPrefixLayerDetectBase</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>{</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>};</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>} <span class="comment">// namespace details</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>} <span class="comment">// namespace frame</span></div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>} <span class="comment">// namespace comms</span></div>
 <div class="ttc" id="aFrameLayerBase_8h_html"><div class="ttname"><a href="FrameLayerBase_8h.html">FrameLayerBase.h</a></div><div class="ttdoc">Contains definition of comms::frame::FrameLayerBase.</div></div>
-<div class="ttc" id="aclasscomms_1_1frame_1_1SyncPrefixLayer_html"><div class="ttname"><a href="classcomms_1_1frame_1_1SyncPrefixLayer.html">comms::frame::SyncPrefixLayer</a></div><div class="ttdoc">Frame layer that uses &quot;sync&quot; field as a prefix to all the subsequent data written by other (next) lay...</div><div class="ttdef"><b>Definition</b> SyncPrefixLayer.h:58</div></div>
+<div class="ttc" id="aclasscomms_1_1frame_1_1SyncPrefixLayer_html"><div class="ttname"><a href="classcomms_1_1frame_1_1SyncPrefixLayer.html">comms::frame::SyncPrefixLayer</a></div><div class="ttdoc">Frame layer that uses &quot;sync&quot; field as a prefix to all the subsequent data written by other (next) lay...</div><div class="ttdef"><b>Definition</b> SyncPrefixLayer.h:60</div></div>
 <div class="ttc" id="anamespacecomms_1_1frame_html"><div class="ttname"><a href="namespacecomms_1_1frame.html">comms::frame</a></div><div class="ttdoc">Namespace that contains definition of layers that can be used to wrap message data with transport dat...</div></div>
-<div class="ttc" id="anamespacecomms_1_1protocol_html_a148536ad3c786bbcc0c92550c638ba4b"><div class="ttname"><a href="namespacecomms_1_1protocol.html#a148536ad3c786bbcc0c92550c638ba4b">comms::protocol::SyncPrefixLayer</a></div><div class="ttdeci">comms::frame::SyncPrefixLayer&lt; TField, TNextLayer, TOptions... &gt; SyncPrefixLayer</div><div class="ttdoc">Alias to the comms::frame::SyncPrefixLayer.</div><div class="ttdef"><b>Definition</b> SyncPrefixLayer.h:27</div></div>
 <div class="ttc" id="anamespacecomms_html"><div class="ttname"><a href="namespacecomms.html">comms</a></div><div class="ttdoc">Main namespace for all classes / functions of COMMS library.</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->

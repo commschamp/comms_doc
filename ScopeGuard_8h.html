@@ -78,7 +78,8 @@ $(function() {
 <div class="header">
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
-<a href="#namespaces">Namespaces</a>  </div>
+<a href="#namespaces">Namespaces</a> &#124;
+<a href="#func-members">Functions</a>  </div>
   <div class="headertitle"><div class="title">ScopeGuard.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
@@ -102,6 +103,15 @@ Namespaces</h2></td></tr>
 <tr class="memdesc:namespacecomms"><td class="mdescLeft">&#160;</td><td class="mdescRight">Main namespace for all classes / functions of COMMS library. <br /></td></tr>
 <tr class="memitem:comms_3A_3Autil" id="r_comms_3A_3Autil"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacecomms_1_1util.html">comms::util</a></td></tr>
 <tr class="memdesc:namespacecomms_1_1util"><td class="mdescLeft">&#160;</td><td class="mdescRight">Namespace for various utility classes and/or functions used by COMMS library. <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Functions</h2></td></tr>
+<tr class="memitem:a4c5c3c96e9fee442f62a1eb0c3d93036" id="r_a4c5c3c96e9fee442f62a1eb0c3d93036"><td class="memTemplParams" colspan="2">template&lt;typename TFunc, typename... TParams&gt; </td></tr>
+<tr class="memitem:a4c5c3c96e9fee442f62a1eb0c3d93036 template"><td class="memItemLeft" align="right" valign="top">decltype(auto)&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacecomms_1_1util.html#a4c5c3c96e9fee442f62a1eb0c3d93036">comms::util::makeScopeGuard</a> (TFunc &amp;&amp;func, TParams... args)</td></tr>
+<tr class="memdesc:a4c5c3c96e9fee442f62a1eb0c3d93036"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create scope guard by binding the provided function and all the arguments.  <br /></td></tr>
+<tr class="memitem:ab6d775f04a491926b020b2b939332b92" id="r_ab6d775f04a491926b020b2b939332b92"><td class="memTemplParams" colspan="2">template&lt;typename TFunctor&gt; </td></tr>
+<tr class="memitem:ab6d775f04a491926b020b2b939332b92 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classcomms_1_1util_1_1ScopeGuard.html">ScopeGuard</a>&lt; TFunctor &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacecomms_1_1util.html#ab6d775f04a491926b020b2b939332b92">comms::util::makeScopeGuard</a> (TFunctor &amp;&amp;func)</td></tr>
+<tr class="memdesc:ab6d775f04a491926b020b2b939332b92"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create scope guard with provided functor.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Contains definition of the "Scope Guard" idiom, see <a class="el" href="classcomms_1_1util_1_1ScopeGuard.html">comms::util::ScopeGuard</a>. </p>

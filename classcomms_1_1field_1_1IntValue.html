@@ -97,8 +97,8 @@ class comms::field::IntValue&lt; TFieldBase, T, TOptions &gt;</div><p><a class="
     <tr><td class="paramname">T</td><td>Basic underlying integral type. </td></tr>
     <tr><td class="paramname">TOptions</td><td>Zero or more options that modify/refine default behaviour of the field. If no option is provided The field's value is serialised as is. <div class="fragment"><div class="line"><span class="keyword">using </span>MyFieldBase = <a class="code hl_class" href="classcomms_1_1Field.html">comms::Field&lt;comms::option::def::BigEndian&gt;</a>;</div>
 <div class="line"><span class="keyword">using </span>MyField =<a class="code hl_class" href="classcomms_1_1field_1_1IntValue.html">comms::field::IntValue&lt;MyFieldBase, std::uint16_t&gt;</a>;</div>
-<div class="ttc" id="aclasscomms_1_1Field_html"><div class="ttname"><a href="classcomms_1_1Field.html">comms::Field</a></div><div class="ttdoc">Base class to all the field classes.</div><div class="ttdef"><b>Definition</b> Field.h:36</div></div>
-<div class="ttc" id="aclasscomms_1_1field_1_1IntValue_html"><div class="ttname"><a href="classcomms_1_1field_1_1IntValue.html">comms::field::IntValue</a></div><div class="ttdoc">Field that represent integral value.</div><div class="ttdef"><b>Definition</b> IntValue.h:82</div></div>
+<div class="ttc" id="aclasscomms_1_1Field_html"><div class="ttname"><a href="classcomms_1_1Field.html">comms::Field</a></div><div class="ttdoc">Base class to all the field classes.</div><div class="ttdef"><b>Definition</b> Field.h:38</div></div>
+<div class="ttc" id="aclasscomms_1_1field_1_1IntValue_html"><div class="ttname"><a href="classcomms_1_1field_1_1IntValue.html">comms::field::IntValue</a></div><div class="ttdoc">Field that represent integral value.</div><div class="ttdef"><b>Definition</b> IntValue.h:83</div></div>
 </div><!-- fragment --> In the example above it will consume 2 bytes (because sizeof(std::uint16_t) == 2) and will be serialised using big endian notation.<br  />
  Supported options are: <ul>
 <li><a class="el" href="structcomms_1_1option_1_1def_1_1AvailableLengthLimit.html">comms::option::def::AvailableLengthLimit</a> </li>
@@ -123,12 +123,13 @@ class comms::field::IntValue&lt; TFieldBase, T, TOptions &gt;</div><p><a class="
 <li><a class="el" href="structcomms_1_1option_1_1def_1_1ValidRangesClear.html">comms::option::def::ValidRangesClear</a> </li>
 <li><a class="el" href="structcomms_1_1option_1_1def_1_1VarLength.html">comms::option::def::VarLength</a> </li>
 <li><a class="el" href="structcomms_1_1option_1_1def_1_1VersionStorage.html">comms::option::def::VersionStorage</a> </li>
-<li><a class="el" href="structcomms_1_1option_1_1def_1_1WritePadAlign.html">comms::option::def::WritePadAlign</a> </li>
+<li><a class="el" href="structcomms_1_1option_1_1def_1_1WritePadAlign.html">comms::option::def::WritePadAlign</a></li>
 </ul>
 </td></tr>
   </table>
   </dd>
 </dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespacecomms_1_1field.html#a0e8fa42161214ee90f90c1218b488755">comms::field::isIntValue()</a> </dd></dl>
 </div><div class="dynheader">
 Inheritance diagram for comms::field::IntValue&lt; TFieldBase, T, TOptions &gt;:</div>
 <div class="dyncontent">
@@ -174,9 +175,6 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a3f78269d07fe19667939f9e2d3032fd4" id="r_a3f78269d07fe19667939f9e2d3032fd4"><td class="memItemLeft" align="right" valign="top"><a id="a3f78269d07fe19667939f9e2d3032fd4" name="a3f78269d07fe19667939f9e2d3032fd4"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>IntValue</b> (const IntValue &amp;)=default</td></tr>
 <tr class="memdesc:a3f78269d07fe19667939f9e2d3032fd4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy constructor. <br /></td></tr>
-<tr class="memitem:af14d323746eb7ac10d9a56eb117c540c" id="r_af14d323746eb7ac10d9a56eb117c540c"><td class="memItemLeft" align="right" valign="top"><a id="af14d323746eb7ac10d9a56eb117c540c" name="af14d323746eb7ac10d9a56eb117c540c"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>IntValue</b> (const <a class="el" href="#a0a72f169069219478bd2c6bce26e8809">ValueType</a> &amp;val)</td></tr>
-<tr class="memdesc:af14d323746eb7ac10d9a56eb117c540c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor. <br /></td></tr>
 <tr class="memitem:a2a5edcf75d6e1da722d7c656910878b6" id="r_a2a5edcf75d6e1da722d7c656910878b6"><td class="memItemLeft" align="right" valign="top"><a id="a2a5edcf75d6e1da722d7c656910878b6" name="a2a5edcf75d6e1da722d7c656910878b6"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>~IntValue</b> () noexcept=default</td></tr>
 <tr class="memdesc:a2a5edcf75d6e1da722d7c656910878b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor. <br /></td></tr>
@@ -324,9 +322,6 @@ Static Protected Member Functions</h2></td></tr>
 Related Symbols</h2></td></tr>
 <tr><td class="ititle" colspan="2"><p>(Note that these are not member symbols.) </p>
 </td></tr>
-<tr class="memitem:aff589031d53f879b5da40eaccb8439b3" id="r_aff589031d53f879b5da40eaccb8439b3"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
-<tr class="memitem:aff589031d53f879b5da40eaccb8439b3 template"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aff589031d53f879b5da40eaccb8439b3">isIntValue</a> ()</td></tr>
-<tr class="memdesc:aff589031d53f879b5da40eaccb8439b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time check function of whether a provided type is any variant of <a class="el" href="classcomms_1_1field_1_1IntValue.html" title="Field that represent integral value.">comms::field::IntValue</a>.  <br /></td></tr>
 <tr class="memitem:aa89775d2beb774c4dfa01349c33e3e71" id="r_aa89775d2beb774c4dfa01349c33e3e71"><td class="memTemplParams" colspan="2">template&lt;typename TFieldBase, typename T, typename... TOptions&gt; </td></tr>
 <tr class="memitem:aa89775d2beb774c4dfa01349c33e3e71 template"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa89775d2beb774c4dfa01349c33e3e71">operator!=</a> (const <a class="el" href="#a0c5f30a30a1117c8717a666c94e86c6c">IntValue</a>&lt; TFieldBase, T, TOptions... &gt; &amp;field1, const <a class="el" href="#a0c5f30a30a1117c8717a666c94e86c6c">IntValue</a>&lt; TFieldBase, T, TOptions... &gt; &amp;field2) noexcept</td></tr>
 <tr class="memdesc:aa89775d2beb774c4dfa01349c33e3e71"><td class="mdescLeft">&#160;</td><td class="mdescRight">Non-equality comparison operator.  <br /></td></tr>
@@ -336,14 +331,14 @@ Related Symbols</h2></td></tr>
 <tr class="memitem:a5f28a71d8fe5814386318710732aef04" id="r_a5f28a71d8fe5814386318710732aef04"><td class="memTemplParams" colspan="2">template&lt;typename TFieldBase, typename T, typename... TOptions&gt; </td></tr>
 <tr class="memitem:a5f28a71d8fe5814386318710732aef04 template"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5f28a71d8fe5814386318710732aef04">operator==</a> (const <a class="el" href="#a0c5f30a30a1117c8717a666c94e86c6c">IntValue</a>&lt; TFieldBase, T, TOptions... &gt; &amp;field1, const <a class="el" href="#a0c5f30a30a1117c8717a666c94e86c6c">IntValue</a>&lt; TFieldBase, T, TOptions... &gt; &amp;field2) noexcept</td></tr>
 <tr class="memdesc:a5f28a71d8fe5814386318710732aef04"><td class="mdescLeft">&#160;</td><td class="mdescRight">Equality comparison operator.  <br /></td></tr>
-<tr class="memitem:a5dfe3d33875bd94387dc4bb55611f41b" id="r_a5dfe3d33875bd94387dc4bb55611f41b"><td class="memTemplParams" colspan="2"><a id="a5dfe3d33875bd94387dc4bb55611f41b" name="a5dfe3d33875bd94387dc4bb55611f41b"></a>
+<tr class="memitem:aa63a3d3295092b9af94cecebb0badc41" id="r_aa63a3d3295092b9af94cecebb0badc41"><td class="memTemplParams" colspan="2"><a id="aa63a3d3295092b9af94cecebb0badc41" name="aa63a3d3295092b9af94cecebb0badc41"></a>
 template&lt;typename TFieldBase, typename T, typename... TOptions&gt; </td></tr>
-<tr class="memitem:a5dfe3d33875bd94387dc4bb55611f41b template"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="#a0c5f30a30a1117c8717a666c94e86c6c">IntValue</a>&lt; TFieldBase, T, TOptions... &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>toFieldBase</b> (const <a class="el" href="#a0c5f30a30a1117c8717a666c94e86c6c">IntValue</a>&lt; TFieldBase, T, TOptions... &gt; &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
-<tr class="memdesc:a5dfe3d33875bd94387dc4bb55611f41b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the field definition to its parent <a class="el" href="classcomms_1_1field_1_1IntValue.html" title="Field that represent integral value.">comms::field::IntValue</a> type in order to have access to its internal types. <br /></td></tr>
-<tr class="memitem:a1fd79a793b51f0a43e601f81673e2b22" id="r_a1fd79a793b51f0a43e601f81673e2b22"><td class="memTemplParams" colspan="2"><a id="a1fd79a793b51f0a43e601f81673e2b22" name="a1fd79a793b51f0a43e601f81673e2b22"></a>
+<tr class="memitem:aa63a3d3295092b9af94cecebb0badc41 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><b>toFieldBase</b> (const <a class="el" href="#a0c5f30a30a1117c8717a666c94e86c6c">IntValue</a>&lt; TFieldBase, T, TOptions... &gt; &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>) -&gt; decltype(<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
+<tr class="memdesc:aa63a3d3295092b9af94cecebb0badc41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the field definition to its parent <a class="el" href="classcomms_1_1field_1_1IntValue.html">comms::field::IntValue</a> type in order to have access to its internal types. <br /></td></tr>
+<tr class="memitem:add93423358050f7a9e500c9fe85c1f72" id="r_add93423358050f7a9e500c9fe85c1f72"><td class="memTemplParams" colspan="2"><a id="add93423358050f7a9e500c9fe85c1f72" name="add93423358050f7a9e500c9fe85c1f72"></a>
 template&lt;typename TFieldBase, typename T, typename... TOptions&gt; </td></tr>
-<tr class="memitem:a1fd79a793b51f0a43e601f81673e2b22 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a0c5f30a30a1117c8717a666c94e86c6c">IntValue</a>&lt; TFieldBase, T, TOptions... &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>toFieldBase</b> (<a class="el" href="#a0c5f30a30a1117c8717a666c94e86c6c">IntValue</a>&lt; TFieldBase, T, TOptions... &gt; &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
-<tr class="memdesc:a1fd79a793b51f0a43e601f81673e2b22"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the field definition to its parent <a class="el" href="classcomms_1_1field_1_1IntValue.html" title="Field that represent integral value.">comms::field::IntValue</a> type in order to have access to its internal types. <br /></td></tr>
+<tr class="memitem:add93423358050f7a9e500c9fe85c1f72 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><b>toFieldBase</b> (<a class="el" href="#a0c5f30a30a1117c8717a666c94e86c6c">IntValue</a>&lt; TFieldBase, T, TOptions... &gt; &amp;<a class="el" href="namespacecomms_1_1field.html">field</a>) -&gt; decltype(<a class="el" href="namespacecomms_1_1field.html">field</a>)</td></tr>
+<tr class="memdesc:add93423358050f7a9e500c9fe85c1f72"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upcast type of the field definition to its parent <a class="el" href="classcomms_1_1field_1_1IntValue.html">comms::field::IntValue</a> type in order to have access to its internal types. <br /></td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
 <a id="a3dfb54f69aa3c14ef9ddf721fdf80936" name="a3dfb54f69aa3c14ef9ddf721fdf80936"></a>
@@ -1243,42 +1238,6 @@ template&lt;typename TIter&gt; </div>
 </div>
 </div>
 <a name="doc-related-members" id="doc-related-members"></a><h2 id="header-doc-related-members" class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="aff589031d53f879b5da40eaccb8439b3" name="aff589031d53f879b5da40eaccb8439b3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aff589031d53f879b5da40eaccb8439b3">&#9670;&#160;</a></span>isIntValue()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;typename T&gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool isIntValue </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel related">related</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Compile time check function of whether a provided type is any variant of <a class="el" href="classcomms_1_1field_1_1IntValue.html" title="Field that represent integral value.">comms::field::IntValue</a>. </p>
-<dl class="tparams"><dt>Template Parameters</dt><dd>
-  <table class="tparams">
-    <tr><td class="paramname">T</td><td>Any type. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>true in case provided type is any variant of <a class="el" href="classcomms_1_1field_1_1IntValue.html">IntValue</a> </dd></dl>
-
-</div>
-</div>
 <a id="aa89775d2beb774c4dfa01349c33e3e71" name="aa89775d2beb774c4dfa01349c33e3e71"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa89775d2beb774c4dfa01349c33e3e71">&#9670;&#160;</a></span>operator!=()</h2>
 

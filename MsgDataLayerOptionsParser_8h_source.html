@@ -110,7 +110,7 @@ $(function() {
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    comms::field::ArrayList&lt;</div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>        comms::Field&lt;comms::option::def::BigEndian&gt;,</div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>        std::uint8_t,</div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>        comms::option::HasName</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>        comms::option::def::HasName</div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    &gt;</div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>{</div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="keyword">public</span>:</div>
@@ -128,7 +128,7 @@ $(function() {
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>{</div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> HasFieldType = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    <span class="keyword">using </span><a class="code hl_typedef" href="namespacecomms_1_1option.html#af373619dee2851e6b305eddf0a4ed0f7">FieldType</a> = MsgDataLayerField;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    <span class="keyword">using </span>FieldType = MsgDataLayerField;</div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>};</div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TField, <span class="keyword">typename</span>... TOptions&gt;</div>
@@ -137,7 +137,7 @@ $(function() {
 <div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>{</div>
 <div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> HasFieldType = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <span class="keyword">using </span><a class="code hl_typedef" href="namespacecomms_1_1option.html#af373619dee2851e6b305eddf0a4ed0f7">FieldType</a> = TField;</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <span class="keyword">using </span>FieldType = TField;</div>
 <div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>};</div>
 <div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span> </div>
 <div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span>... TOptions&gt;</div>
@@ -162,7 +162,6 @@ $(function() {
 <div class="ttc" id="aArrayList_8h_html"><div class="ttname"><a href="ArrayList_8h.html">ArrayList.h</a></div><div class="ttdoc">Contains definition of comms::field::ArrayList.</div></div>
 <div class="ttc" id="aField_8h_html"><div class="ttname"><a href="Field_8h.html">Field.h</a></div><div class="ttdoc">Contains definition of comms::Field class.</div></div>
 <div class="ttc" id="anamespacecomms_1_1frame_html"><div class="ttname"><a href="namespacecomms_1_1frame.html">comms::frame</a></div><div class="ttdoc">Namespace that contains definition of layers that can be used to wrap message data with transport dat...</div></div>
-<div class="ttc" id="anamespacecomms_1_1option_html_af373619dee2851e6b305eddf0a4ed0f7"><div class="ttname"><a href="namespacecomms_1_1option.html#af373619dee2851e6b305eddf0a4ed0f7">comms::option::FieldType</a></div><div class="ttdeci">comms::option::def::FieldType&lt; TMsg &gt; FieldType</div><div class="ttdoc">Same as comms::option::def::FieldType.</div><div class="ttdef"><b>Definition</b> options.h:1526</div></div>
 <div class="ttc" id="anamespacecomms_html"><div class="ttname"><a href="namespacecomms.html">comms</a></div><div class="ttdoc">Main namespace for all classes / functions of COMMS library.</div></div>
 <div class="ttc" id="aoptions_8h_html"><div class="ttname"><a href="options_8h.html">options.h</a></div><div class="ttdoc">Contains definition of all the options used by the COMMS library.</div></div>
 </div><!-- fragment --></div><!-- contents -->

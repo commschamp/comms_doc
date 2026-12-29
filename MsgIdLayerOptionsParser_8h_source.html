@@ -117,7 +117,7 @@ $(function() {
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keyword">static</span> <span class="keyword">const</span> <span class="keywordtype">bool</span> HasExtendingClass = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keyword">static</span> <span class="keyword">const</span> <span class="keywordtype">bool</span> HasMsgFactory = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <span class="keyword">using </span><a class="code hl_typedef" href="namespacecomms_1_1option.html#a567f42d3a3da81e57f2e26afcef2dd63">ExtendingClass</a> = void;</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <span class="keyword">using </span>ExtendingClass = void;</div>
 <div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <span class="keyword">using </span>FactoryOptions = std::tuple&lt;&gt;;</div>
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TInterface, <span class="keyword">typename</span> TAllMessages, <span class="keyword">typename</span>... TExtraOptions&gt;</div>
@@ -133,10 +133,10 @@ $(function() {
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>{</div>
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="keyword">static</span> <span class="keyword">const</span> <span class="keywordtype">bool</span> HasExtendingClass = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <span class="keyword">using </span><a class="code hl_typedef" href="namespacecomms_1_1option.html#a567f42d3a3da81e57f2e26afcef2dd63">ExtendingClass</a> = T;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <span class="keyword">using </span>ExtendingClass = T;</div>
 <div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
 <div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TLayer&gt;</div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="keyword">using </span>DefineExtendingClass = <a class="code hl_typedef" href="namespacecomms_1_1option.html#a567f42d3a3da81e57f2e26afcef2dd63">ExtendingClass</a>;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="keyword">using </span>DefineExtendingClass = ExtendingClass;</div>
 <div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>};</div>
 <div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
 <div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> TFactory, <span class="keyword">typename</span>... TOptions&gt;</div>
@@ -183,14 +183,14 @@ $(function() {
 <div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    <span class="keyword">using </span>BaseImpl = MsgIdLayerOptionsParser&lt;TOptions...&gt;;</div>
 <div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    <span class="keyword">using </span>FactoryOptions =</div>
-<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>        <span class="keyword">typename</span> std::decay&lt;</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>        std::decay_t&lt;</div>
 <div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>            <span class="keyword">decltype</span>(</div>
 <div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>                std::tuple_cat(</div>
 <div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>                    std::declval&lt;std::tuple&lt;T&gt; &gt;(),</div>
 <div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>                    std::declval&lt;typename BaseImpl::FactoryOptions&gt;()</div>
 <div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>                )</div>
 <div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>            )</div>
-<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>        &gt;::type;</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>        &gt;;</div>
 <div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span> </div>
 <div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    <span class="comment">// Ignoring all the options if MsgFactory is overriden</span></div>
 <div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TInterface, <span class="keyword">typename</span> TAllMessages, <span class="keyword">typename</span>... TExtraOptions&gt;</div>
@@ -210,7 +210,6 @@ $(function() {
 <div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>} <span class="comment">// namespace comms</span></div>
 <div class="ttc" id="aMsgFactory_8h_html"><div class="ttname"><a href="MsgFactory_8h.html">MsgFactory.h</a></div><div class="ttdoc">Contains definition of comms::MsgFactory class.</div></div>
 <div class="ttc" id="anamespacecomms_1_1frame_html"><div class="ttname"><a href="namespacecomms_1_1frame.html">comms::frame</a></div><div class="ttdoc">Namespace that contains definition of layers that can be used to wrap message data with transport dat...</div></div>
-<div class="ttc" id="anamespacecomms_1_1option_html_a567f42d3a3da81e57f2e26afcef2dd63"><div class="ttname"><a href="namespacecomms_1_1option.html#a567f42d3a3da81e57f2e26afcef2dd63">comms::option::ExtendingClass</a></div><div class="ttdeci">comms::option::def::ExtendingClass&lt; T &gt; ExtendingClass</div><div class="ttdoc">Same as comms::option::def::ExtendingClass.</div><div class="ttdef"><b>Definition</b> options.h:1983</div></div>
 <div class="ttc" id="anamespacecomms_html"><div class="ttname"><a href="namespacecomms.html">comms</a></div><div class="ttdoc">Main namespace for all classes / functions of COMMS library.</div></div>
 <div class="ttc" id="aoptions_8h_html"><div class="ttname"><a href="options_8h.html">options.h</a></div><div class="ttdoc">Contains definition of all the options used by the COMMS library.</div></div>
 <div class="ttc" id="atype__traits_8h_html"><div class="ttname"><a href="type__traits_8h.html">type_traits.h</a></div><div class="ttdoc">Replacement to some types from standard type_traits.</div></div>

@@ -123,20 +123,20 @@ $(function() {
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> HasNoValidImpl = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> HasNoLengthImpl = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> HasNoRefreshImpl = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_typedef" href="namespacecomms_1_1option.html#af87972f264735ef4589afc94b6449871">HasCustomRefresh</a> = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> HasCustomRefresh = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> HasVersionDependentFields = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> HasFieldsWithNonDefaultRefresh = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> HasNoDispatchImpl = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> HasStaticMsgId = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_typedef" href="namespacecomms_1_1option.html#a5a6e70f3084c035fa2bff8517a3efb48">HasDoGetId</a> = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> HasDoGetId = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> HasNoIdImpl = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_typedef" href="namespacecomms_1_1option.html#a1d14186e0cb8b54dc150cce90e8be146">HasName</a> = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> HasName = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> HasFailOnInvalid = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> HasReadAlign = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> HasWritePadAlign = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
 <div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="keyword">using </span>Fields = std::tuple&lt;&gt;;</div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="keyword">using </span><a class="code hl_typedef" href="namespacecomms_1_1option.html#a6e03c18fe079d844cb0fe530564f82c5">MsgType</a> = void;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="keyword">using </span>MsgType = void;</div>
 <div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> std::intmax_t MsgId = std::numeric_limits&lt;std::intmax_t&gt;::max();</div>
 <div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="keyword">using </span>FailOnInvalidStatusWrapper = MessageImplValueWrapper&lt;comms::ErrorStatus, comms::ErrorStatus::InvalidMsgData&gt;;</div>
 <div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span> </div>
@@ -419,7 +419,7 @@ $(function() {
 <div class="line"><a id="l00338" name="l00338"></a><span class="lineno">  338</span>{</div>
 <div class="line"><a id="l00339" name="l00339"></a><span class="lineno">  339</span>    <span class="keyword">using </span>BaseImpl = MessageImplOptionsParser&lt;TOptions...&gt;;</div>
 <div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00341" name="l00341"></a><span class="lineno">  341</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_typedef" href="namespacecomms_1_1option.html#af87972f264735ef4589afc94b6449871">HasCustomRefresh</a> = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00341" name="l00341"></a><span class="lineno">  341</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> HasCustomRefresh = <span class="keyword">true</span>;</div>
 <div class="line"><a id="l00342" name="l00342"></a><span class="lineno">  342</span> </div>
 <div class="line"><a id="l00343" name="l00343"></a><span class="lineno">  343</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TBase&gt;</div>
 <div class="line"><a id="l00344" name="l00344"></a><span class="lineno">  344</span>    <span class="keyword">using </span>BuildRefreshImpl =</div>
@@ -440,7 +440,7 @@ $(function() {
 <div class="line"><a id="l00359" name="l00359"></a><span class="lineno">  359</span>    <span class="keyword">using </span>BaseImpl = MessageImplOptionsParser&lt;TOptions...&gt;;</div>
 <div class="line"><a id="l00360" name="l00360"></a><span class="lineno">  360</span> </div>
 <div class="line"><a id="l00361" name="l00361"></a><span class="lineno">  361</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00362" name="l00362"></a><span class="lineno">  362</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_typedef" href="namespacecomms_1_1option.html#a1d14186e0cb8b54dc150cce90e8be146">HasName</a> = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00362" name="l00362"></a><span class="lineno">  362</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> HasName = <span class="keyword">true</span>;</div>
 <div class="line"><a id="l00363" name="l00363"></a><span class="lineno">  363</span> </div>
 <div class="line"><a id="l00364" name="l00364"></a><span class="lineno">  364</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TBase&gt;</div>
 <div class="line"><a id="l00365" name="l00365"></a><span class="lineno">  365</span>    <span class="keyword">using </span>BuildNameImpl =</div>
@@ -460,7 +460,7 @@ $(function() {
 <div class="line"><a id="l00379" name="l00379"></a><span class="lineno">  379</span>{</div>
 <div class="line"><a id="l00380" name="l00380"></a><span class="lineno">  380</span>    <span class="keyword">using </span>BaseImpl = MessageImplOptionsParser&lt;TOptions...&gt;;</div>
 <div class="line"><a id="l00381" name="l00381"></a><span class="lineno">  381</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00382" name="l00382"></a><span class="lineno">  382</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_typedef" href="namespacecomms_1_1option.html#a5a6e70f3084c035fa2bff8517a3efb48">HasDoGetId</a> = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00382" name="l00382"></a><span class="lineno">  382</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> HasDoGetId = <span class="keyword">true</span>;</div>
 <div class="line"><a id="l00383" name="l00383"></a><span class="lineno">  383</span> </div>
 <div class="line"><a id="l00384" name="l00384"></a><span class="lineno">  384</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TBase&gt;</div>
 <div class="line"><a id="l00385" name="l00385"></a><span class="lineno">  385</span>    <span class="keyword">using </span>BuildMsgIdImpl =</div>
@@ -486,7 +486,7 @@ $(function() {
 <div class="line"><a id="l00405" name="l00405"></a><span class="lineno">  405</span>        <span class="stringliteral">&quot;comms::option::def::MsgType option is used more than once&quot;</span>);</div>
 <div class="line"><a id="l00406" name="l00406"></a><span class="lineno">  406</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l00407" name="l00407"></a><span class="lineno">  407</span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> HasMsgType = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l00408" name="l00408"></a><span class="lineno">  408</span>    <span class="keyword">using </span><a class="code hl_typedef" href="namespacecomms_1_1option.html#a6e03c18fe079d844cb0fe530564f82c5">MsgType</a> = TMsgType;</div>
+<div class="line"><a id="l00408" name="l00408"></a><span class="lineno">  408</span>    <span class="keyword">using </span>MsgType = TMsgType;</div>
 <div class="line"><a id="l00409" name="l00409"></a><span class="lineno">  409</span> </div>
 <div class="line"><a id="l00410" name="l00410"></a><span class="lineno">  410</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TBase&gt;</div>
 <div class="line"><a id="l00411" name="l00411"></a><span class="lineno">  411</span>    <span class="keyword">using </span>BuildFailOnInvalidImpl =</div>
@@ -495,7 +495,7 @@ $(function() {
 <div class="line"><a id="l00414" name="l00414"></a><span class="lineno">  414</span>        &gt;::template Type&lt;</div>
 <div class="line"><a id="l00415" name="l00415"></a><span class="lineno">  415</span>            MessageImplFailOnInvalidBase,</div>
 <div class="line"><a id="l00416" name="l00416"></a><span class="lineno">  416</span>            comms::util::TypeDeepWrap,</div>
-<div class="line"><a id="l00417" name="l00417"></a><span class="lineno">  417</span>            TBase, <a class="code hl_typedef" href="namespacecomms_1_1option.html#a6e03c18fe079d844cb0fe530564f82c5">MsgType</a>, <span class="keyword">typename</span> BaseImpl::FailOnInvalidStatusWrapper</div>
+<div class="line"><a id="l00417" name="l00417"></a><span class="lineno">  417</span>            TBase, MsgType, <span class="keyword">typename</span> BaseImpl::FailOnInvalidStatusWrapper</div>
 <div class="line"><a id="l00418" name="l00418"></a><span class="lineno">  418</span>        &gt;;</div>
 <div class="line"><a id="l00419" name="l00419"></a><span class="lineno">  419</span> </div>
 <div class="line"><a id="l00420" name="l00420"></a><span class="lineno">  420</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TBase&gt;</div>
@@ -572,7 +572,7 @@ $(function() {
 <div class="line"><a id="l00491" name="l00491"></a><span class="lineno">  491</span>        &gt;::template Type&lt;</div>
 <div class="line"><a id="l00492" name="l00492"></a><span class="lineno">  492</span>            MessageImplPolymorhpicStaticNumIdBase,</div>
 <div class="line"><a id="l00493" name="l00493"></a><span class="lineno">  493</span>            comms::util::TypeDeepWrap,</div>
-<div class="line"><a id="l00494" name="l00494"></a><span class="lineno">  494</span>            TBase, <a class="code hl_typedef" href="namespacecomms_1_1option.html#a6e03c18fe079d844cb0fe530564f82c5">MsgType</a></div>
+<div class="line"><a id="l00494" name="l00494"></a><span class="lineno">  494</span>            TBase, MsgType</div>
 <div class="line"><a id="l00495" name="l00495"></a><span class="lineno">  495</span>        &gt;;</div>
 <div class="line"><a id="l00496" name="l00496"></a><span class="lineno">  496</span> </div>
 <div class="line"><a id="l00497" name="l00497"></a><span class="lineno">  497</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> TBase&gt;</div>
@@ -582,7 +582,7 @@ $(function() {
 <div class="line"><a id="l00501" name="l00501"></a><span class="lineno">  501</span>        &gt;::template Type&lt;</div>
 <div class="line"><a id="l00502" name="l00502"></a><span class="lineno">  502</span>            MessageImplNameBase,</div>
 <div class="line"><a id="l00503" name="l00503"></a><span class="lineno">  503</span>            comms::util::TypeDeepWrap,</div>
-<div class="line"><a id="l00504" name="l00504"></a><span class="lineno">  504</span>            TBase, <a class="code hl_typedef" href="namespacecomms_1_1option.html#a6e03c18fe079d844cb0fe530564f82c5">MsgType</a></div>
+<div class="line"><a id="l00504" name="l00504"></a><span class="lineno">  504</span>            TBase, MsgType</div>
 <div class="line"><a id="l00505" name="l00505"></a><span class="lineno">  505</span>        &gt;;</div>
 <div class="line"><a id="l00506" name="l00506"></a><span class="lineno">  506</span>};</div>
 <div class="line"><a id="l00507" name="l00507"></a><span class="lineno">  507</span> </div>
@@ -659,10 +659,6 @@ $(function() {
 <div class="line"><a id="l00578" name="l00578"></a><span class="lineno">  578</span> </div>
 <div class="line"><a id="l00579" name="l00579"></a><span class="lineno">  579</span>}  <span class="comment">// namespace comms</span></div>
 <div class="line"><a id="l00580" name="l00580"></a><span class="lineno">  580</span> </div>
-<div class="ttc" id="anamespacecomms_1_1option_html_a1d14186e0cb8b54dc150cce90e8be146"><div class="ttname"><a href="namespacecomms_1_1option.html#a1d14186e0cb8b54dc150cce90e8be146">comms::option::HasName</a></div><div class="ttdeci">comms::option::def::HasName HasName</div><div class="ttdoc">Same as comms::option::def::HasName.</div><div class="ttdef"><b>Definition</b> options.h:1938</div></div>
-<div class="ttc" id="anamespacecomms_1_1option_html_a5a6e70f3084c035fa2bff8517a3efb48"><div class="ttname"><a href="namespacecomms_1_1option.html#a5a6e70f3084c035fa2bff8517a3efb48">comms::option::HasDoGetId</a></div><div class="ttdeci">comms::option::def::HasDoGetId HasDoGetId</div><div class="ttdoc">Same as comms::option::def::HasDoGetId.</div><div class="ttdef"><b>Definition</b> options.h:1549</div></div>
-<div class="ttc" id="anamespacecomms_1_1option_html_a6e03c18fe079d844cb0fe530564f82c5"><div class="ttname"><a href="namespacecomms_1_1option.html#a6e03c18fe079d844cb0fe530564f82c5">comms::option::MsgType</a></div><div class="ttdeci">comms::option::def::MsgType&lt; TMsg &gt; MsgType</div><div class="ttdoc">Same as comms::option::def::MsgType.</div><div class="ttdef"><b>Definition</b> options.h:1521</div></div>
-<div class="ttc" id="anamespacecomms_1_1option_html_af87972f264735ef4589afc94b6449871"><div class="ttname"><a href="namespacecomms_1_1option.html#af87972f264735ef4589afc94b6449871">comms::option::HasCustomRefresh</a></div><div class="ttdeci">comms::option::def::HasCustomRefresh HasCustomRefresh</div><div class="ttdoc">Same as comms::option::def::HasCustomRefresh.</div><div class="ttdef"><b>Definition</b> options.h:1934</div></div>
 <div class="ttc" id="anamespacecomms_html"><div class="ttname"><a href="namespacecomms.html">comms</a></div><div class="ttdoc">Main namespace for all classes / functions of COMMS library.</div></div>
 <div class="ttc" id="anamespacecomms_html_a0a259a03d68bce98b4a129fb34aaa2e1"><div class="ttname"><a href="namespacecomms.html#a0a259a03d68bce98b4a129fb34aaa2e1">comms::ErrorStatus</a></div><div class="ttdeci">ErrorStatus</div><div class="ttdoc">Error statuses reported by the Communication module.</div><div class="ttdef"><b>Definition</b> ErrorStatus.h:19</div></div>
 <div class="ttc" id="aoptions_8h_html"><div class="ttname"><a href="options_8h.html">options.h</a></div><div class="ttdoc">Contains definition of all the options used by the COMMS library.</div></div>

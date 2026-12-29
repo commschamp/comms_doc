@@ -115,11 +115,9 @@ class comms::field::Bundle&lt; TFieldBase, TMembers, TOptions &gt;</div><p>Bundl
   </table>
   </dd>
 </dl>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="Field_8h.html#af74198f06b52d3f58c92e795b2ff7129" title="Provide names for member fields of composite fields, such as comms::field::Bundle or comms::field::Bi...">COMMS_FIELD_MEMBERS_NAMES()</a> </dd>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespacecomms_1_1field.html#a970ef22b56897f7c62f3df6f51cbe7fc">comms::field::isBundle()</a> </dd>
 <dd>
-<a class="el" href="Field_8h.html#a96226a2c000a3145a48ce074b6a7f847" title="Add convenience access enum and functions to the members of composite fields, such as comms::field::B...">COMMS_FIELD_MEMBERS_ACCESS()</a> </dd>
-<dd>
-<a class="el" href="Field_8h.html#a83dcd24efc7be6d3a95eadfb259a6b33" title="Similar to COMMS_FIELD_MEMBERS_ACCESS(), but dedicated for non-template classes.">COMMS_FIELD_MEMBERS_ACCESS_NOTEMPLATE()</a> </dd>
+<a class="el" href="Field_8h.html#af74198f06b52d3f58c92e795b2ff7129" title="Provide names for member fields of composite fields, such as comms::field::Bundle or comms::field::Bi...">COMMS_FIELD_MEMBERS_NAMES()</a> </dd>
 <dd>
 <a class="el" href="Field_8h.html#a7adc16bdcc59b3f0a646c106816c9cab" title="Generate convinience alias access member functions for other member fields.">COMMS_FIELD_ALIAS()</a> </dd></dl>
 </div><div class="dynheader">
@@ -158,12 +156,6 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>VersionType</b> = ty
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a1d92cbd0d7e192109edb5ce861507e93" id="r_a1d92cbd0d7e192109edb5ce861507e93"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1d92cbd0d7e192109edb5ce861507e93">Bundle</a> ()=default</td></tr>
 <tr class="memdesc:a1d92cbd0d7e192109edb5ce861507e93"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor.  <br /></td></tr>
-<tr class="memitem:a2c24185396c16efe9a3c2d8db3f931d9" id="r_a2c24185396c16efe9a3c2d8db3f931d9"><td class="memItemLeft" align="right" valign="top"><a id="a2c24185396c16efe9a3c2d8db3f931d9" name="a2c24185396c16efe9a3c2d8db3f931d9"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>Bundle</b> (const <a class="el" href="#a223f1e820818de256ae61bdb052500a3">ValueType</a> &amp;val)</td></tr>
-<tr class="memdesc:a2c24185396c16efe9a3c2d8db3f931d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor. <br /></td></tr>
-<tr class="memitem:aaeb6b2eade887be4b3ebc477412197d9" id="r_aaeb6b2eade887be4b3ebc477412197d9"><td class="memItemLeft" align="right" valign="top"><a id="aaeb6b2eade887be4b3ebc477412197d9" name="aaeb6b2eade887be4b3ebc477412197d9"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>Bundle</b> (<a class="el" href="#a223f1e820818de256ae61bdb052500a3">ValueType</a> &amp;&amp;val)</td></tr>
-<tr class="memdesc:aaeb6b2eade887be4b3ebc477412197d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor. <br /></td></tr>
 <tr class="memitem:aa5afd4bc0aa17f2e72b2ce1b4b3f90fd" id="r_aa5afd4bc0aa17f2e72b2ce1b4b3f90fd"><td class="memItemLeft" align="right" valign="top"><a id="aa5afd4bc0aa17f2e72b2ce1b4b3f90fd" name="aa5afd4bc0aa17f2e72b2ce1b4b3f90fd"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>canWrite</b> () const</td></tr>
 <tr class="memdesc:aa5afd4bc0aa17f2e72b2ce1b4b3f90fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check of whether the field has a consistent value for writing. <br /></td></tr>
@@ -342,9 +334,6 @@ Static Protected Member Functions</h2></td></tr>
 Related Symbols</h2></td></tr>
 <tr><td class="ititle" colspan="2"><p>(Note that these are not member symbols.) </p>
 </td></tr>
-<tr class="memitem:a3b34e5a990ca1f78e6cc2ff08bb4220f" id="r_a3b34e5a990ca1f78e6cc2ff08bb4220f"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
-<tr class="memitem:a3b34e5a990ca1f78e6cc2ff08bb4220f template"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3b34e5a990ca1f78e6cc2ff08bb4220f">isBundle</a> ()</td></tr>
-<tr class="memdesc:a3b34e5a990ca1f78e6cc2ff08bb4220f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compile time check function of whether a provided type is any variant of <a class="el" href="classcomms_1_1field_1_1Bundle.html" title="Bundles multiple fields into a single field.">comms::field::Bundle</a>.  <br /></td></tr>
 <tr class="memitem:afa24ca03c6cedbe4d6baf65093f8ec57" id="r_afa24ca03c6cedbe4d6baf65093f8ec57"><td class="memTemplParams" colspan="2">template&lt;typename TFieldBase, typename TMembers, typename... TOptions&gt; </td></tr>
 <tr class="memitem:afa24ca03c6cedbe4d6baf65093f8ec57 template"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afa24ca03c6cedbe4d6baf65093f8ec57">operator!=</a> (const <a class="el" href="#a1d92cbd0d7e192109edb5ce861507e93">Bundle</a>&lt; TFieldBase, TMembers, TOptions... &gt; &amp;field1, const <a class="el" href="#a1d92cbd0d7e192109edb5ce861507e93">Bundle</a>&lt; TFieldBase, TMembers, TOptions... &gt; &amp;field2) noexcept</td></tr>
 <tr class="memdesc:afa24ca03c6cedbe4d6baf65093f8ec57"><td class="mdescLeft">&#160;</td><td class="mdescRight">Non-equality comparison operator.  <br /></td></tr>
@@ -2018,42 +2007,6 @@ template&lt;std::size_t TUntilIdx, typename TIter&gt; </div>
 </div>
 </div>
 <a name="doc-related-members" id="doc-related-members"></a><h2 id="header-doc-related-members" class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="a3b34e5a990ca1f78e6cc2ff08bb4220f" name="a3b34e5a990ca1f78e6cc2ff08bb4220f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3b34e5a990ca1f78e6cc2ff08bb4220f">&#9670;&#160;</a></span>isBundle()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;typename T&gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool isBundle </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel related">related</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Compile time check function of whether a provided type is any variant of <a class="el" href="classcomms_1_1field_1_1Bundle.html" title="Bundles multiple fields into a single field.">comms::field::Bundle</a>. </p>
-<dl class="tparams"><dt>Template Parameters</dt><dd>
-  <table class="tparams">
-    <tr><td class="paramname">T</td><td>Any type. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>true in case provided type is any variant of <a class="el" href="classcomms_1_1field_1_1Bundle.html">Bundle</a> </dd></dl>
-
-</div>
-</div>
 <a id="afa24ca03c6cedbe4d6baf65093f8ec57" name="afa24ca03c6cedbe4d6baf65093f8ec57"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afa24ca03c6cedbe4d6baf65093f8ec57">&#9670;&#160;</a></span>operator!=()</h2>
 
